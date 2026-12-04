@@ -362,7 +362,7 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-03 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-04 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
@@ -380,7 +380,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.en.pdf?v=8d1bb9498713a9ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.pdf?v=35f5b25c5c778227>) · [arXiv](<https://arxiv.org/abs/2611.36464>) · [Code](<https://github.com/NJU-LINK/EmbodiedExploreGym>) · [HF](<https://huggingface.co/papers/2611.36464>) · 86 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.en.pdf?v=8d1bb9498713a9ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.pdf?v=35f5b25c5c778227>) · [arXiv](<https://arxiv.org/abs/2611.36464>) · [Code](<https://github.com/NJU-LINK/EmbodiedExploreGym>) · [HF](<https://huggingface.co/papers/2611.36464>) · 88 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -391,7 +391,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.en.pdf?v=4cb710b2e259f495>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.pdf?v=c541fc233e680422>) · [arXiv](<https://arxiv.org/abs/2611.37375>) · [Code](<https://github.com/LightDecision/lightdecision-1>) · [HF](<https://huggingface.co/papers/2611.37375>) · 50 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.en.pdf?v=4cb710b2e259f495>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.pdf?v=c541fc233e680422>) · [arXiv](<https://arxiv.org/abs/2611.37375>) · [Code](<https://github.com/LightDecision/lightdecision-1>) · [HF](<https://huggingface.co/papers/2611.37375>) · 51 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -402,7 +402,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **Mundo: Towards Customizable World Models**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37932_slides.en.pdf?v=7fdef0b580246cd1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37932_slides.pdf?v=9c9f9c79347aff6b>) · [arXiv](<https://arxiv.org/abs/2611.37932>) · [Code](<https://github.com/Luo-Yihang/Mundo>) · [HF](<https://huggingface.co/papers/2611.37932>) · 47 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37932_slides.en.pdf?v=7fdef0b580246cd1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37932_slides.pdf?v=9c9f9c79347aff6b>) · [arXiv](<https://arxiv.org/abs/2611.37932>) · [Code](<https://github.com/Luo-Yihang/Mundo>) · [HF](<https://huggingface.co/papers/2611.37932>) · 49 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -413,12 +413,34 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38268_slides.en.pdf?v=a0252ea3f75da953>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38268_slides.pdf?v=dd1929fde28b4a3c>) · [arXiv](<https://arxiv.org/abs/2611.38268>) · [Code](<https://github.com/ifm-ai/PAN2>) · [HF](<https://huggingface.co/papers/2611.38268>) · 39 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38268_slides.en.pdf?v=a0252ea3f75da953>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38268_slides.pdf?v=dd1929fde28b4a3c>) · [arXiv](<https://arxiv.org/abs/2611.38268>) · [Code](<https://github.com/ifm-ai/PAN2>) · [HF](<https://huggingface.co/papers/2611.38268>) · 40 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 PAN 2 has an off-the-shelf large language model (Kimi-K3) first write out, in structured, timestamped text, "what will happen in the world at the next moment" (the conceptual state), and then hands this to a 29B video diffusion model pretrained from scratch to depict "what it looks like" (the perceptual state), thereby yielding an open-source action-conditioned world model. Using their self-built "six-dimensional physical intelligence" tests and multi-step planning tests, the authors show that both parts are indispensable: removing either one causes the full-plan completion rate to drop to 0. PAN 2 has the highest point estimate of full-plan completion rate among the compared models (34.0%), but its single-action overall score is still lower than that of MiniMax-H3.
+
+</details>
+
+
+**EZCAM: Data, Benchmark, and Policy for Embodied Photography**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.40699_slides.en.pdf?v=2755f3ee092466fd>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.40699_slides.pdf?v=097ae46c7fe775ab>) · [arXiv](<https://arxiv.org/abs/2611.40699>) · [Code](<https://github.com/SHAILAB-IPEC/EZCAM>) · [HF](<https://huggingface.co/papers/2611.40699>) · 34 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+The paper defines "finding a camera position to take a good photo" as an \*\*embodied photography\*\* task: using only first-person RGB and its own executed actions, the agent outputs continuous 6-DoF camera motion in 3D space in closed loop to push up the aesthetic score. To this end, the authors build three things: 440,000 camera trajectories in which "the aesthetic score generally increases," an interactive 3DGS benchmark of 49 scenes, and a flow-matching DiT policy that predicts 32-step action chunks (EZCAM-Policy). This policy outperforms VLN-adapted baselines on multiple aesthetic scorers not used in training; in 1,590 blind tests, humans chose it 93.8% of the time against the best-performing baseline in each scene; it also transfers zero-shot to a real-time game engine and a DJI M30T drone.
+
+</details>
+
+
+**ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36517_slides.en.pdf?v=a78e38d9ba2a7153>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36517_slides.pdf?v=16bef96315166e0b>) · [arXiv](<https://arxiv.org/abs/2611.36517>) · [Code](<https://github.com/OpenMOSS/MOSS-ZETA>) · [HF](<https://huggingface.co/papers/2611.36517>) · 33 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+ZETA uses roughly 4,000 hours of human gamepad recordings to train Qwen3.5-9B into a policy model (System 1) that directly outputs gamepad commands at 5 Hz, with Kimi-K3 attached externally for stage planning and memory maintenance (System 2), plus dual-path inference that precisely reconstructs the KV cache and keeps latency under 200 ms. On 47 subtasks split out of 10 main-story missions in GTA V, its success rate is 66.0% (pass@1) / 80.9% (pass@5); across all 69 main-story missions and 394 subtasks, its single-attempt success rate is 60.7%.
 
 </details>
 
@@ -445,19 +467,8 @@ PAN 2 has an off-the-shelf large language model (Kimi-K3) first write out, in st
 </details>
 
 
-**ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36517_slides.en.pdf?v=a78e38d9ba2a7153>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36517_slides.pdf?v=16bef96315166e0b>) · [arXiv](<https://arxiv.org/abs/2611.36517>) · [Code](<https://github.com/OpenMOSS/MOSS-ZETA>) · [HF](<https://huggingface.co/papers/2611.36517>) · 31 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-ZETA uses roughly 4,000 hours of human gamepad recordings to train Qwen3.5-9B into a policy model (System 1) that directly outputs gamepad commands at 5 Hz, with Kimi-K3 attached externally for stage planning and memory maintenance (System 2), plus dual-path inference that precisely reconstructs the KV cache and keeps latency under 200 ms. On 47 subtasks split out of 10 main-story missions in GTA V, its success rate is 66.0% (pass@1) / 80.9% (pass@5); across all 69 main-story missions and 394 subtasks, its single-attempt success rate is 60.7%.
-
-</details>
-
-
 **LeanWAM: Lean Imagination for Efficient World Action Model Training**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.en.pdf?v=2ea927fccf6e1606>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.pdf?v=7bfc73578c992dab>) · [arXiv](<https://arxiv.org/abs/2612.02077>) · [Code](<https://github.com/Lexie-YU/LeanWAM>) · [HF](<https://huggingface.co/papers/2612.02077>) · 28 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.en.pdf?v=2ea927fccf6e1606>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.pdf?v=7bfc73578c992dab>) · [arXiv](<https://arxiv.org/abs/2612.02077>) · [Code](<https://github.com/Lexie-YU/LeanWAM>) · [HF](<https://huggingface.co/papers/2612.02077>) · 31 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -468,7 +479,7 @@ LeanWAM lets the "future-frame tokens" in a world action model (WAM) participate
 
 
 **SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29912_slides.en.pdf?v=6f6902c15a1d7d75>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29912_slides.pdf?v=b1074c0bf15e8d76>) · [arXiv](<https://arxiv.org/abs/2611.29912>) · [Code](<https://github.com/zju3dv/SuperNav>) · [HF](<https://huggingface.co/papers/2611.29912>) · 27 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29912_slides.en.pdf?v=6f6902c15a1d7d75>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29912_slides.pdf?v=b1074c0bf15e8d76>) · [arXiv](<https://arxiv.org/abs/2611.29912>) · [Code](<https://github.com/zju3dv/SuperNav>) · [HF](<https://huggingface.co/papers/2611.29912>) · 28 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -478,19 +489,8 @@ SuperNav-1.5 lets a large-model agent choose for itself where to place "memory p
 </details>
 
 
-**LEAP: Lean as Policy for Verifiable Robot Control**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.36564_slides.en.pdf?v=ac3bdf8e828a136a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.36564_slides.pdf?v=e4fe3b0efc4048c3>) · [arXiv](<https://arxiv.org/abs/2611.36564>) · [Code](<https://github.com/WeichenFan/LEAP>) · [HF](<https://huggingface.co/papers/2611.36564>) · 27 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-Instead of having the model directly output a single action, LEAP has a language-model agent use Lean 4 to write out the task's \*\*feasible action set\*\* on top of a library of physical laws (three types of constraints: goal, physics, and embodiment; perceptual uncertainties are represented as intervals, and user preferences are placed separately into the objective function). A model-free solver then selects one action from the set, which is verified before execution using exact interval arithmetic (optionally with Lean kernel theorems). Following this "first define the valid actions, then pick one" approach, the same Claude Opus 5.5 raises its success rate on LIBERO-PRO from 48.0% to 95.0%, reaches 73.8% on RoboDojo, and reaches 90.1% on RoboCasa365.
-
-</details>
-
-
 **MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.en.pdf?v=33b7168f7f329cb7>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.pdf?v=54197a2b9c0d4b61>) · [arXiv](<https://arxiv.org/abs/2611.35688>) · [Code](<https://github.com/jhq1234/MemJev>) · [HF](<https://huggingface.co/papers/2611.35688>) · 24 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.en.pdf?v=33b7168f7f329cb7>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.pdf?v=54197a2b9c0d4b61>) · [arXiv](<https://arxiv.org/abs/2611.35688>) · [Code](<https://github.com/jhq1234/MemJev>) · [HF](<https://huggingface.co/papers/2611.35688>) · 28 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -537,7 +537,7 @@ Since GPT-6 Astra, \*\*Embodied System 2\*\*, composed of "foundation model + em
 
 
 **VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.08449_slides.en.pdf?v=533e65ad6f97bdce>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.08449_slides.pdf?v=fc535a35f7aedecd>) · [arXiv](<https://arxiv.org/abs/2611.08449>) · [Code](<https://github.com/NVlabs/Eagle>) · [HF](<https://huggingface.co/papers/2611.08449>) · 123 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.08449_slides.en.pdf?v=533e65ad6f97bdce>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.08449_slides.pdf?v=fc535a35f7aedecd>) · [arXiv](<https://arxiv.org/abs/2611.08449>) · [Code](<https://github.com/NVlabs/Eagle>) · [HF](<https://huggingface.co/papers/2611.08449>) · 124 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -592,7 +592,7 @@ WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLM
 
 
 **EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.en.pdf?v=8d1bb9498713a9ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.pdf?v=35f5b25c5c778227>) · [arXiv](<https://arxiv.org/abs/2611.36464>) · [Code](<https://github.com/NJU-LINK/EmbodiedExploreGym>) · [HF](<https://huggingface.co/papers/2611.36464>) · 86 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.en.pdf?v=8d1bb9498713a9ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.pdf?v=35f5b25c5c778227>) · [arXiv](<https://arxiv.org/abs/2611.36464>) · [Code](<https://github.com/NJU-LINK/EmbodiedExploreGym>) · [HF](<https://huggingface.co/papers/2611.36464>) · 88 HF upvotes
 
 <details>
 <summary>Summary</summary>
