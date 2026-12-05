@@ -362,7 +362,7 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-04 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-05 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
@@ -391,7 +391,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.en.pdf?v=4cb710b2e259f495>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.pdf?v=c541fc233e680422>) · [arXiv](<https://arxiv.org/abs/2611.37375>) · [Code](<https://github.com/LightDecision/lightdecision-1>) · [HF](<https://huggingface.co/papers/2611.37375>) · 51 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.en.pdf?v=4cb710b2e259f495>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.pdf?v=c541fc233e680422>) · [arXiv](<https://arxiv.org/abs/2611.37375>) · [Code](<https://github.com/LightDecision/lightdecision-1>) · [HF](<https://huggingface.co/papers/2611.37375>) · 52 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -402,7 +402,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **Mundo: Towards Customizable World Models**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37932_slides.en.pdf?v=7fdef0b580246cd1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37932_slides.pdf?v=9c9f9c79347aff6b>) · [arXiv](<https://arxiv.org/abs/2611.37932>) · [Code](<https://github.com/Luo-Yihang/Mundo>) · [HF](<https://huggingface.co/papers/2611.37932>) · 49 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37932_slides.en.pdf?v=7fdef0b580246cd1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37932_slides.pdf?v=9c9f9c79347aff6b>) · [arXiv](<https://arxiv.org/abs/2611.37932>) · [Code](<https://github.com/Luo-Yihang/Mundo>) · [HF](<https://huggingface.co/papers/2611.37932>) · 51 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -413,7 +413,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38268_slides.en.pdf?v=a0252ea3f75da953>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38268_slides.pdf?v=dd1929fde28b4a3c>) · [arXiv](<https://arxiv.org/abs/2611.38268>) · [Code](<https://github.com/ifm-ai/PAN2>) · [HF](<https://huggingface.co/papers/2611.38268>) · 40 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38268_slides.en.pdf?v=a0252ea3f75da953>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38268_slides.pdf?v=dd1929fde28b4a3c>) · [arXiv](<https://arxiv.org/abs/2611.38268>) · [Code](<https://github.com/ifm-ai/PAN2>) · [HF](<https://huggingface.co/papers/2611.38268>) · 41 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -457,7 +457,7 @@ ZETA uses roughly 4,000 hours of human gamepad recordings to train Qwen3.5-9B in
 
 
 **WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34043_slides.en.pdf?v=2e8284c8ca6a3c13>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34043_slides.pdf?v=3e35435ae2aee725>) · [arXiv](<https://arxiv.org/abs/2611.34043>) · Code · [HF](<https://huggingface.co/papers/2611.34043>) · 31 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34043_slides.en.pdf?v=2e8284c8ca6a3c13>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34043_slides.pdf?v=3e35435ae2aee725>) · [arXiv](<https://arxiv.org/abs/2611.34043>) · Code · [HF](<https://huggingface.co/papers/2611.34043>) · 32 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -468,12 +468,23 @@ ZETA uses roughly 4,000 hours of human gamepad recordings to train Qwen3.5-9B in
 
 
 **LeanWAM: Lean Imagination for Efficient World Action Model Training**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.en.pdf?v=2ea927fccf6e1606>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.pdf?v=7bfc73578c992dab>) · [arXiv](<https://arxiv.org/abs/2612.02077>) · [Code](<https://github.com/Lexie-YU/LeanWAM>) · [HF](<https://huggingface.co/papers/2612.02077>) · 31 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.en.pdf?v=2ea927fccf6e1606>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.pdf?v=7bfc73578c992dab>) · [arXiv](<https://arxiv.org/abs/2612.02077>) · [Code](<https://github.com/Lexie-YU/LeanWAM>) · [HF](<https://huggingface.co/papers/2612.02077>) · 32 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 LeanWAM lets the "future-frame tokens" in a world action model (WAM) participate in computation only in the \*\*first 2 layers and the last K−2 layers\*\* of the video backbone (5 out of 30 layers in total); the intermediate layers are skipped and the tokens are carried through unchanged, and at the end they read the observation representations that have already been fully refined. This change adds no parameters and does not alter the training objective, yet it reduces training FLOPs by up to \*\*2.04×\*\*, makes each training step about 1.9× faster, and saves about 1.7× in GPU memory. On LIBERO, RoboTwin 2.0, and real-robot tasks, success rates match or slightly exceed the full-depth baseline.
+
+</details>
+
+
+**MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.en.pdf?v=33b7168f7f329cb7>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.pdf?v=54197a2b9c0d4b61>) · [arXiv](<https://arxiv.org/abs/2611.35688>) · [Code](<https://github.com/jhq1234/MemJev>) · [HF](<https://huggingface.co/papers/2611.35688>) · 30 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+MemJev compresses the robot's entire observation history into a \*\*fixed-size Gated DeltaNet recurrent state\*\*, then uses a "multiple-choice-style" decision VLM (an open-source vision-language variant of Jev) to \*\*score candidate subgoals and target objects in a single forward pass\*\*, handing the selected grounded subgoal to a \*\*fully frozen\*\* π0.5 low-level policy for execution. On the 16 tasks of RoboMME, it reaches an average success rate of 57.3%, compared with 42.5% for MemER and 33.8% for Qwen-VL subgoals under the same frozen policy; the median per-decision time is 158 ms, while both baselines exceed 1 s; moreover, the decision overhead does not grow as episodes get longer.
 
 </details>
 
@@ -485,17 +496,6 @@ LeanWAM lets the "future-frame tokens" in a world action model (WAM) participate
 <summary>Summary</summary>
 
 SuperNav-1.5 lets a large-model agent choose for itself where to place "memory pins" (name, description, fact records, plus SLAM pose) on a 2D SLAM occupancy grid map, complemented by automatically generated "unvisited region descriptions," relocalization in which the agent first points out the rough region and then geometric matching is performed, and an A\* geometric navigation tool. In this way, semantic memory can be turned directly into executable routes, markedly shortening paths in multi-goal, demand-driven, and cross-session navigation (with the largest gains in SPL): multi-goal SPL rises from 0.139 to 0.249, and demand-driven navigation SPL rises from 0.180 to 0.387.
-
-</details>
-
-
-**MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.en.pdf?v=33b7168f7f329cb7>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.pdf?v=54197a2b9c0d4b61>) · [arXiv](<https://arxiv.org/abs/2611.35688>) · [Code](<https://github.com/jhq1234/MemJev>) · [HF](<https://huggingface.co/papers/2611.35688>) · 28 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-MemJev compresses the robot's entire observation history into a \*\*fixed-size Gated DeltaNet recurrent state\*\*, then uses a "multiple-choice-style" decision VLM (an open-source vision-language variant of Jev) to \*\*score candidate subgoals and target objects in a single forward pass\*\*, handing the selected grounded subgoal to a \*\*fully frozen\*\* π0.5 low-level policy for execution. On the 16 tasks of RoboMME, it reaches an average success rate of 57.3%, compared with 42.5% for MemER and 33.8% for Qwen-VL subgoals under the same frozen policy; the median per-decision time is 158 ms, while both baselines exceed 1 s; moreover, the decision overhead does not grow as episodes get longer.
 
 </details>
 
@@ -515,7 +515,7 @@ MemJev compresses the robot's entire observation history into a \*\*fixed-size G
 
 
 **Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.en.pdf?v=72b34e92d820f938>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.pdf?v=a361044dd83c084b>) · [arXiv](<https://arxiv.org/abs/2611.18397>) · [Code](<https://github.com/RainBowLuoCS/Gamer>) · [HF](<https://huggingface.co/papers/2611.18397>) · 173 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.en.pdf?v=72b34e92d820f938>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.pdf?v=a361044dd83c084b>) · [arXiv](<https://arxiv.org/abs/2611.18397>) · [Code](<https://github.com/RainBowLuoCS/Gamer>) · [HF](<https://huggingface.co/papers/2611.18397>) · 174 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -624,13 +624,13 @@ When commanded to run into a wall, most existing interactive video world models 
 </details>
 
 
-**From Pixels to Actions - Towards Native Vision-Language-Action Policies**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.06918_slides.en.pdf?v=66ee679282f33d97>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.06918_slides.pdf?v=599bbe7743578d4e>) · [arXiv](<https://arxiv.org/abs/2611.06918>) · [Code](<https://github.com/EvolvingLMMs-Lab/NEO>) · [HF](<https://huggingface.co/papers/2611.06918>) · 59 HF upvotes
+**BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.14815_slides.en.pdf?v=e70a278ce699966c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.14815_slides.pdf?v=31bac8f189992df0>) · [arXiv](<https://arxiv.org/abs/2611.14815>) · Code · [HF](<https://huggingface.co/papers/2611.14815>) · 57 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
-NEO-VLA removes the vision encoder: pixels are patchified via convolution and fed together with language into a 2B native backbone, while an action expert reads the KV layer by layer. It finds that control-critical visual information often peaks in early layers; even with the backbone frozen, it outperforms encoder-based models, reaching 89.7 on LIBERO-plus and 69.4 on RoboTwin with randomization.
+BirdDreams no longer treats the scene layout (map, surrounding vehicles' trajectories) as an external input, but instead makes it something the model must predict: using two causal video diffusion Transformers coupled through joint attention, it starts from a single front-view image and simultaneously generates a front-view camera video and a metric-scale schematic BEV video, then translates and rotates the latest BEV frame according to the input ego trajectory to serve as the action condition. As a result, the ego trajectory is followed more accurately, and surrounding vehicles can also react more plausibly to counterfactual ego actions.
 
 </details>
 
