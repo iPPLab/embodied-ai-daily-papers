@@ -87,7 +87,7 @@ The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving l
 </details>
 
 **GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.en.pdf?v=8c63380790a6c71c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.pdf?v=dffec0e82d0d2f34>) · [arXiv](<https://arxiv.org/abs/2612.02290>) · Code · [HF](<https://huggingface.co/papers/2612.02290>)
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.en.pdf?v=8c63380790a6c71c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.pdf?v=dffec0e82d0d2f34>) · [arXiv](<https://arxiv.org/abs/2612.02290>) · [Code](<https://github.com/CognitiveAISystems/GigaEvo-Robotics>) · [HF](<https://huggingface.co/papers/2612.02290>)
 
 <details>
 <summary>Summary</summary>
@@ -868,14 +868,14 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-08 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-09 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
 
 
 **Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 102 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 153 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -886,12 +886,23 @@ The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving l
 
 
 **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 96 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 114 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows into a traffic simulator, in which an LLM server agent writes natural-language "what if..." requests as executable programs, while LLM client agents drive the surrounding vehicles based only on local observations. A video diffusion model conditioned on both the simulation state and street-view imagery then renders the results as realistic street-scene videos from any vehicle at any moment. The paper also proposes Consensus Cache, which makes independently generated viewpoints look like the same world. As a result, a real-city world model no longer stops at "looking like" the city; "how" the traffic moves is also grounded in real data.
+
+</details>
+
+
+**ManyUp: Multi-View Any Feature Upsampling**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10935_slides.en.pdf?v=8a409f21c4b983d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10935_slides.pdf?v=6e6288356fd086bc>) · [arXiv](<https://arxiv.org/abs/2612.10935>) · [Code](<https://github.com/cvlab-kaist/ManyUp>) · [HF](<https://huggingface.co/papers/2612.10935>) · 49 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+ManyUp uses 3D pointmaps predicted by a geometry model so that each pixel attends to the nearest feature patches across all views, performing upsampling and cross-view alignment of frozen vision foundation model features simultaneously in a single forward pass. It can be applied zero-shot to new models and outperforms existing methods on tasks such as segmentation, grasping, and robot policies.
 
 </details>
 
@@ -908,23 +919,12 @@ USDCraft v2 has a coding agent write "physics-typed" part programs: each part is
 
 
 **From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05163_slides.en.pdf?v=b17ecc5c5aea4907>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05163_slides.pdf?v=48242f5d3dd4e3b3>) · [arXiv](<https://arxiv.org/abs/2612.05163>) · Code · [HF](<https://huggingface.co/papers/2612.05163>) · 42 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05163_slides.en.pdf?v=b17ecc5c5aea4907>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05163_slides.pdf?v=48242f5d3dd4e3b3>) · [arXiv](<https://arxiv.org/abs/2612.05163>) · Code · [HF](<https://huggingface.co/papers/2612.05163>) · 43 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 EviPilot lets a VLM call perception and geometry tools by writing code in a persistent Python workspace. It is first given a cold-start SFT on teacher trajectories and then trained with GRPO, and the training data consists only of static visual question answering (fixed input images, verifiable answers). The learned evidence-use strategy of "when to gather evidence, how to compose tools, and how to fix errors" transfers to closed-loop embodied execution without any simulator rollouts at all: the average score across 12 visual benchmarks goes from 61.05 to 73.44, VIGIL Score from 30.2 to 50.5, EB-ALF success rate from 50.7 to 70.7, and EB-HAB from 46.0 to 63.7.
-
-</details>
-
-
-**ManyUp: Multi-View Any Feature Upsampling**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10935_slides.en.pdf?v=8a409f21c4b983d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10935_slides.pdf?v=6e6288356fd086bc>) · [arXiv](<https://arxiv.org/abs/2612.10935>) · [Code](<https://github.com/cvlab-kaist/ManyUp>) · [HF](<https://huggingface.co/papers/2612.10935>) · 42 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-ManyUp uses 3D pointmaps predicted by a geometry model so that each pixel attends to the nearest feature patches across all views, performing upsampling and cross-view alignment of frozen vision foundation model features simultaneously in a single forward pass. It can be applied zero-shot to new models and outperforms existing methods on tasks such as segmentation, grasping, and robot policies.
 
 </details>
 
@@ -940,13 +940,13 @@ WBench-Long is a first-person navigation benchmark with durations from 1 minute 
 </details>
 
 
-**EZCAM: Data, Benchmark, and Policy for Embodied Photography**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.40699_slides.en.pdf?v=2755f3ee092466fd>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.40699_slides.pdf?v=097ae46c7fe775ab>) · [arXiv](<https://arxiv.org/abs/2611.40699>) · [Code](<https://github.com/SHAILAB-IPEC/EZCAM>) · [HF](<https://huggingface.co/papers/2611.40699>) · 34 HF upvotes
+**ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11007_slides.en.pdf?v=580c4dafc0961003>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11007_slides.pdf?v=18f231b6eceeb89d>) · [arXiv](<https://arxiv.org/abs/2612.11007>) · [Code](<https://github.com/DAGroup-PKU/ReEmbody>) · [HF](<https://huggingface.co/papers/2612.11007>) · 35 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
-The paper defines "finding a camera position to take a good photo" as an \*\*embodied photography\*\* task: using only first-person RGB and its own executed actions, the agent outputs continuous 6-DoF camera motion in 3D space in closed loop to push up the aesthetic score. To this end, the authors build three things: 440,000 camera trajectories in which "the aesthetic score generally increases," an interactive 3DGS benchmark of 49 scenes, and a flow-matching DiT policy that predicts 32-step action chunks (EZCAM-Policy). This policy outperforms VLN-adapted baselines on multiple aesthetic scorers not used in training; in 1,590 blind tests, humans chose it 93.8% of the time against the best-performing baseline in each scene; it also transfers zero-shot to a real-time game engine and a DJI M30T drone.
+ReEmbody first reconstructs the source robot's demonstrations in simulation, then uses manually predefined "task relation contracts" (which relations must be satisfied and in what order), together with contact and timing evidence obtained by replaying the source demonstrations, to guide an LLM agent in writing a controller for the new robot and iteratively revising it based on physical feedback. Execution trajectories that pass the checks are rendered from the target robot's real camera viewpoints and used as policy training data. The entire process requires no task demonstrations collected on the target robot: on two real robots, pi0.5 policies trained only on this data reach average success rates of 78.3-85.0%.
 
 </details>
 
@@ -962,41 +962,8 @@ Without any active-perception training and without attaching an external explora
 </details>
 
 
-**LeanWAM: Lean Imagination for Efficient World Action Model Training**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.en.pdf?v=2ea927fccf6e1606>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02077_slides.pdf?v=7bfc73578c992dab>) · [arXiv](<https://arxiv.org/abs/2612.02077>) · [Code](<https://github.com/Lexie-YU/LeanWAM>) · [HF](<https://huggingface.co/papers/2612.02077>) · 32 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-LeanWAM lets the "future-frame tokens" in a world action model (WAM) participate in computation only in the \*\*first 2 layers and the last K−2 layers\*\* of the video backbone (5 out of 30 layers in total); the intermediate layers are skipped and the tokens are carried through unchanged, and at the end they read the observation representations that have already been fully refined. This change adds no parameters and does not alter the training objective, yet it reduces training FLOPs by up to \*\*2.04×\*\*, makes each training step about 1.9× faster, and saves about 1.7× in GPU memory. On LIBERO, RoboTwin 2.0, and real-robot tasks, success rates match or slightly exceed the full-depth baseline.
-
-</details>
-
-
-**MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.en.pdf?v=33b7168f7f329cb7>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.35688_slides.pdf?v=54197a2b9c0d4b61>) · [arXiv](<https://arxiv.org/abs/2611.35688>) · [Code](<https://github.com/jhq1234/MemJev>) · [HF](<https://huggingface.co/papers/2611.35688>) · 31 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-MemJev compresses the robot's entire observation history into a \*\*fixed-size Gated DeltaNet recurrent state\*\*, then uses a "multiple-choice-style" decision VLM (an open-source vision-language variant of Jev) to \*\*score candidate subgoals and target objects in a single forward pass\*\*, handing the selected grounded subgoal to a \*\*fully frozen\*\* π0.5 low-level policy for execution. On the 16 tasks of RoboMME, it reaches an average success rate of 57.3%, compared with 42.5% for MemER and 33.8% for Qwen-VL subgoals under the same frozen policy; the median per-decision time is 158 ms, while both baselines exceed 1 s; moreover, the decision overhead does not grow as episodes get longer.
-
-</details>
-
-
-**ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11007_slides.en.pdf?v=580c4dafc0961003>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11007_slides.pdf?v=18f231b6eceeb89d>) · [arXiv](<https://arxiv.org/abs/2612.11007>) · [Code](<https://github.com/DAGroup-PKU/ReEmbody>) · [HF](<https://huggingface.co/papers/2612.11007>) · 30 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-ReEmbody first reconstructs the source robot's demonstrations in simulation, then uses manually predefined "task relation contracts" (which relations must be satisfied and in what order), together with contact and timing evidence obtained by replaying the source demonstrations, to guide an LLM agent in writing a controller for the new robot and iteratively revising it based on physical feedback. Execution trajectories that pass the checks are rendered from the target robot's real camera viewpoints and used as policy training data. The entire process requires no task demonstrations collected on the target robot: on two real robots, pi0.5 policies trained only on this data reach average success rates of 78.3-85.0%.
-
-</details>
-
-
 **GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.en.pdf?v=8c63380790a6c71c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.pdf?v=dffec0e82d0d2f34>) · [arXiv](<https://arxiv.org/abs/2612.02290>) · Code · [HF](<https://huggingface.co/papers/2612.02290>) · 28 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.en.pdf?v=8c63380790a6c71c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.pdf?v=dffec0e82d0d2f34>) · [arXiv](<https://arxiv.org/abs/2612.02290>) · [Code](<https://github.com/CognitiveAISystems/GigaEvo-Robotics>) · [HF](<https://huggingface.co/papers/2612.02290>) · 31 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1006,11 +973,44 @@ GigaEvo-Robotics has a coding agent evolve complete controller programs based on
 </details>
 
 
+**AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05439_slides.en.pdf?v=8e07551be7c510d5>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05439_slides.pdf?v=2fce7b7459ddf36b>) · [arXiv](<https://arxiv.org/abs/2612.05439>) · [Code](<https://github.com/rileyluolan/AirViewCars>) · [HF](<https://huggingface.co/papers/2612.05439>) · 27 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+The authors build AirViewCars: drone footage of 1,998 parked vehicles, covering 315 car models and 138,897 cropped images, each annotated with a metric camera position in the vehicle's coordinate frame. They first analyze which aerial viewpoints are useful for recognizing car models, then propose an active recognition framework of "shared recognizer + reinforcement-learning viewpoint selection + brand-specific switching of expert policies." In replay evaluation, the framework sees only the coordinates of candidate camera positions, not the images, when deciding where to capture next. It clearly outperforms random capture when very few views are available, reaching about 74% car-model accuracy with 16 images.
+
+</details>
+
+
+**ABot-World-0.5: Reliable Physical Intelligence via Scaling**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05986_slides.en.pdf?v=7ab50a6d53f63d7e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05986_slides.pdf?v=9931d4b05dd8784c>) · [arXiv](<https://arxiv.org/abs/2612.05986>) · [Code](<https://github.com/amap-cvlab/ABot-World>) · [HF](<https://huggingface.co/papers/2612.05986>) · 25 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+ABot-World-0.5 centers on the "causal chain," combining PhysTracer data, EventAlign audio-video training, physics-oriented self-improvement, and real-time distillation. Scaling data from 150K to 1.2M doubles the physics score; local contact is filled in by data, while multi-agent behavior and long-term memory depend on model capacity.
+
+</details>
+
+
+**What Transfers to Action: Linking VLM Capabilities to VLA Performance**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05699_slides.en.pdf?v=349c791298af27ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05699_slides.pdf?v=2e9878755e03397d>) · [arXiv](<https://arxiv.org/abs/2612.05699>) · Code · [HF](<https://huggingface.co/papers/2612.05699>) · 22 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+The authors built a manipulation-oriented VLM capability benchmark (VLM-VLA-Bench, with 11,376 multiple-choice questions, 10 tasks, and four input types: single-view, multi-view, temporal, and multi-view temporal), then trained 10 VLA policies from 5 backbones under the same training recipe and evaluated them in closed loop on 50 RoboTwin tasks. The results show that the higher a backbone scores on the VQA subset "matching the policy's input type," the higher the VLA closed-loop success rate generally is (Spearman rho of 0.8-0.9). Activation patching and channel alignment experiments also provide some evidence that the VLM's relevant representations continue to influence action prediction after fine-tuning. However, the sample includes only 5 backbones, the correlation is not statistically significant, and the mechanistic evidence has weak effects, so it can only be considered "partial support."
+
+</details>
+
+
 ### Last 30 Days
 
 
 **Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.en.pdf?v=4a00de0ee349d7ef>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.pdf?v=78c2fa9663041e57>) · [arXiv](<https://arxiv.org/abs/2611.29897>) · [Code](<https://github.com/AIGeeksGroup/MotionMamba2.0>) · [HF](<https://huggingface.co/papers/2611.29897>) · 234 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.en.pdf?v=4a00de0ee349d7ef>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.pdf?v=78c2fa9663041e57>) · [arXiv](<https://arxiv.org/abs/2611.29897>) · [Code](<https://github.com/AIGeeksGroup/MotionMamba2.0>) · [HF](<https://huggingface.co/papers/2611.29897>) · 235 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1021,12 +1021,23 @@ GigaEvo-Robotics has a coding agent evolve complete controller programs based on
 
 
 **Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.en.pdf?v=72b34e92d820f938>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.pdf?v=a361044dd83c084b>) · [arXiv](<https://arxiv.org/abs/2611.18397>) · [Code](<https://github.com/RainBowLuoCS/Gamer>) · [HF](<https://huggingface.co/papers/2611.18397>) · 174 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.en.pdf?v=72b34e92d820f938>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.pdf?v=a361044dd83c084b>) · [arXiv](<https://arxiv.org/abs/2611.18397>) · [Code](<https://github.com/RainBowLuoCS/Gamer>) · [HF](<https://huggingface.co/papers/2611.18397>) · 175 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 \*\*Gamer looks only at screen pixels and outputs only native keyboard and mouse actions. It uses a three-stage pipeline of "continued pretraining on cross-game keyboard-and-mouse trajectories -&gt; multi-level instruction fine-tuning with sparse thinking and memory summaries -&gt; temporally aware GRPO online reinforcement learning segmented by memory", together with an in-house low-latency inference engine, Streaming-vLLM (which cuts per-step latency from 1.31 s to 65 ms), to train Qwen3-VL-8B into an agent that can complete long-horizon tasks in real time in Honkai: Star Rail: it reaches milestone accuracies of 80.0% and 83.6% on two held-out side quests and a macro average of 49.7% across 7 categories of mini-games, all clearly higher than the various general-purpose large model baselines.\*\*
+
+</details>
+
+
+**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 153 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
 
 </details>
 
@@ -1053,6 +1064,17 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 </details>
 
 
+**Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 114 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows into a traffic simulator, in which an LLM server agent writes natural-language "what if..." requests as executable programs, while LLM client agents drive the surrounding vehicles based only on local observations. A video diffusion model conditioned on both the simulation state and street-view imagery then renders the results as realistic street-scene videos from any vehicle at any moment. The paper also proposes Consensus Cache, which makes independently generated viewpoints look like the same world. As a result, a real-city world model no longer stops at "looking like" the city; "how" the traffic moves is also grounded in real data.
+
+</details>
+
+
 **Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.31201_slides.en.pdf?v=e4c12c69ecca8775>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.31201_slides.pdf?v=30409e46b4ab120d>) · [arXiv](<https://arxiv.org/abs/2611.31201>) · [Code](<https://github.com/DravenALG/Embo-Harness>) · [HF](<https://huggingface.co/papers/2611.31201>) · 109 HF upvotes
 
@@ -1075,30 +1097,8 @@ LingBot-Touch unifies three types of tactile sensors into a standard fingertip c
 </details>
 
 
-**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 102 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
-
-</details>
-
-
-**Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 96 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows into a traffic simulator, in which an LLM server agent writes natural-language "what if..." requests as executable programs, while LLM client agents drive the surrounding vehicles based only on local observations. A video diffusion model conditioned on both the simulation state and street-view imagery then renders the results as realistic street-scene videos from any vehicle at any moment. The paper also proposes Consensus Cache, which makes independently generated viewpoints look like the same world. As a result, a real-city world model no longer stops at "looking like" the city; "how" the traffic moves is also grounded in real data.
-
-</details>
-
-
 **WorldLeague: Benchmarking Physical Agency**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.en.pdf?v=818c3ccc9ded286c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.pdf?v=2b5726befa6c8747>) · [arXiv](<https://arxiv.org/abs/2611.30989>) · [Code](<https://github.com/xyangzhou/WorldLeague>) · [HF](<https://huggingface.co/papers/2611.30989>) · 88 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.en.pdf?v=818c3ccc9ded286c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.pdf?v=2b5726befa6c8747>) · [arXiv](<https://arxiv.org/abs/2611.30989>) · [Code](<https://github.com/xyangzhou/WorldLeague>) · [HF](<https://huggingface.co/papers/2611.30989>) · 89 HF upvotes
 
 <details>
 <summary>Summary</summary>
