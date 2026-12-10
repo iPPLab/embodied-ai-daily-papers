@@ -31,14 +31,23 @@ jobs:
           mkdir -p state
           cp ../public/data/catalog.json state/catalog.json
           python -u -m pipeline.author_policy --inspect-slides
-      - name: Save author audit and original matching sources
+      - name: Report public author metadata only
         if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: author-policy-audit
-          retention-days: 14
-          include-hidden-files: true
-          path: |
-            engine/state/catalog.json
-            engine/state/author-policy-report.json
-            engine/.work/author-policy/*/source*.pptx
+        working-directory: engine
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          path = Path('state/catalog.json')
+          if path.exists():
+              for paper in json.loads(path.read_text())['papers']:
+                  if paper.get('authors_version'):
+                      public = {key: paper[key] for key in ('id', 'authors', 'last_author', 'authors_source', 'authors_version', 'authors_checked_at')}
+                      print('PUBLIC_AUTHOR_METADATA ' + json.dumps(public, ensure_ascii=False))
+          report = Path('state/author-policy-report.json')
+          if report.exists():
+              for paper in json.loads(report.read_text())['matches']:
+                  print('PUBLIC_AUTHOR_MATCH ' + json.dumps({'id': paper['id'], 'title': paper['title'],
+                      'last_author': paper['last_author'], 'flags': {language: len(data['flagged'])
+                      for language, data in paper['languages'].items()}}, ensure_ascii=False))
+          PY
