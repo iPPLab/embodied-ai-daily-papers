@@ -1,0 +1,44 @@
+name: Audit last-author presentation policy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out published catalog
+        uses: actions/checkout@v6
+        with:
+          path: public
+      - name: Check out private engine
+        uses: actions/checkout@v6
+        with:
+          repository: ${{ vars.SOURCE_REPOSITORY }}
+          ssh-key: ${{ secrets.SOURCE_READ_KEY }}
+          persist-credentials: false
+          path: engine
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Inspect ordered authors and matching PPTX text
+        working-directory: engine
+        run: |
+          mkdir -p state
+          cp ../public/data/catalog.json state/catalog.json
+          python -u -m pipeline.author_policy --inspect-slides
+      - name: Save author audit and original matching sources
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: author-policy-audit
+          retention-days: 14
+          include-hidden-files: true
+          path: |
+            engine/state/catalog.json
+            engine/state/author-policy-report.json
+            engine/.work/author-policy/*/source*.pptx
