@@ -63,7 +63,21 @@
           "sha256": "97a76221a022cb4f75e2ddd800a869f70b45ccd8892bf70954a41ff35b94c0e4"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Shihao Wang",
+        "Zhiyuan Qi",
+        "Xinyu Wei",
+        "Yanjun Guo",
+        "Pengfei Wang",
+        "Xuyang Liu",
+        "Zhiding Yu",
+        "Lei Zhang"
+      ],
+      "last_author": "Lei Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2612.11709",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:10.835008+08:00"
     },
     {
       "id": "2612.11222",
@@ -127,7 +141,22 @@
           "sha256": "f428149b6d27b811f160c45bb065e67e7fea80b8141c2d446f619cf7642bedf5"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Hyunwook Choi",
+        "Jungho Lee",
+        "Hyunsung Kim",
+        "Dahyun Chung",
+        "Geon Yeong Park",
+        "Seungryong Kim",
+        "Jin-Hwa Kim",
+        "Dongyoon Han",
+        "Sangdoo Yun"
+      ],
+      "last_author": "Sangdoo Yun",
+      "authors_source": "https://huggingface.co/api/papers/2612.11222",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:10.838257+08:00"
     },
     {
       "id": "2612.11007",
@@ -191,7 +220,25 @@
           "sha256": "2a322716118b11a6cb5467595315a8640d2dc08a6cddf8ee0676293067190be8"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Yichen Liu",
+        "Guodong Lv",
+        "Yintianrun Zhang",
+        "Quanwei Zhang",
+        "Shilong Li",
+        "Hongyu Zhang",
+        "Kewei Zhang",
+        "Zhengzhe Chen",
+        "Jiaming Liu",
+        "Leixing Wang",
+        "Feixiang Ruan",
+        "Daquan Zhou"
+      ],
+      "last_author": "Daquan Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2612.11007",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:10.827950+08:00"
     },
     {
       "id": "2612.10944",
@@ -255,7 +302,17 @@
           "sha256": "89633bf11cab80488e1099a022501638f1fd45eb436bc930d0dfebd8193d9e3c"
         }
       },
-      "slide_count": 13
+      "slide_count": 13,
+      "authors": [
+        "Yanxu Meng",
+        "Yibin Yan",
+        "Ya Zhang",
+        "Weidi Xie"
+      ],
+      "last_author": "Weidi Xie",
+      "authors_source": "https://huggingface.co/api/papers/2612.10944",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:10.915333+08:00"
     },
     {
       "id": "2612.10935",
@@ -319,7 +376,23 @@
           "sha256": "9f0fbc17b45ce078f3997f48ee78655d455b1fd84440c2fec287b2a940bde15d"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Hyeonseo Yu",
+        "Hyunah Ko",
+        "Mungyeom Kim",
+        "Jaewoo Jung",
+        "Honggyu An",
+        "Minseop Kwak",
+        "Jisang Han",
+        "Yeji Choi",
+        "Minkyeong Jeon",
+        "Seungryong Kim"
+      ],
+      "last_author": "Seungryong Kim",
+      "authors_source": "https://huggingface.co/api/papers/2612.10935",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:10.925063+08:00"
     },
     {
       "id": "2612.07980",
@@ -383,7 +456,17 @@
           "sha256": "6d2203da30b6e80520e62366ae045cdec879f99c86fc089fc991928580081e56"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
+      ],
+      "last_author": "Shraman Pramanick",
+      "authors_source": "https://huggingface.co/api/papers/2612.07980",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:10.919568+08:00"
     },
     {
       "id": "2612.05701",
@@ -447,7 +530,71 @@
           "sha256": "c82230835921d92133086b34d7f23dddb19e87f40204f8fc0bcc287bdddc28d1"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Shiyu Huang",
+        "Junjie He",
+        "Lianrui Fan",
+        "Qize Yu",
+        "Zetian Song",
+        "Wenxuan Song",
+        "Ieng Hou U",
+        "Peiyan Li",
+        "Yifan Xie",
+        "Jinkun Liu",
+        "Wen-Tse Chen",
+        "Huixuan Cheng",
+        "Ji Xie",
+        "Yue Chen",
+        "Yuran Wang",
+        "Kaixuan Wang",
+        "Hongming Chen",
+        "Jiadi You",
+        "Yiming Qin",
+        "Bowen Ping",
+        "Qiao Sun",
+        "Weijie Wang",
+        "Wenbo Zhang",
+        "Feng Chen",
+        "Akide Liu",
+        "Biao Wu",
+        "Haoxiao Wang",
+        "Chenyangguang Zhang",
+        "Feng Tian",
+        "Huichi Zhou",
+        "Yuxuan Huang",
+        "Lihui Niu",
+        "Jiangyou Zhu",
+        "Junjia Xu",
+        "Shuai Chen",
+        "Hanwu Liu",
+        "Jiaqi Zhang",
+        "Zeyu Zhang",
+        "Chang Liu",
+        "Zexi Li",
+        "Yifei Sun",
+        "Zizhe Xu",
+        "Jie Hu",
+        "Donny Y. Chen",
+        "Jiawang Bian",
+        "Chenjia Bai",
+        "Mengdi Xu",
+        "Yan Huang",
+        "Bin Fang",
+        "Yao Mu",
+        "Zhongyu Li",
+        "Xinhu Zheng",
+        "Haoang Li",
+        "Hongsheng Li",
+        "Jeff Schneider",
+        "Wenbo Ding",
+        "Ping Luo",
+        "Baoqiu Cui"
+      ],
+      "last_author": "Baoqiu Cui",
+      "authors_source": "https://huggingface.co/api/papers/2612.05701",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.004222+08:00"
     },
     {
       "id": "2612.02290",
@@ -511,7 +658,30 @@
           "sha256": "1e34edd1b726bdd2c7c9de1fe4ca02922d27d0d2a0b4342d2127d1e452ffea7f"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Egor Cherepanov",
+        "Nikita Kachaev",
+        "Aleksandr Ermakov",
+        "Aleksei Staroverov",
+        "Anatoly Onishchenko",
+        "Damir Shodiev",
+        "Artem Pshenitsyn",
+        "Andrei Spiridonov",
+        "Konstantin Soshin",
+        "Alexander Krapukhin",
+        "Viktoriia Zinkovich",
+        "Victoria Smirnova",
+        "Vlad Shakhuro",
+        "Dmitry Yudin",
+        "Aleksandr I. Panov",
+        "Alexey K. Kovalev",
+        "Tatiana Zemskova"
+      ],
+      "last_author": "Tatiana Zemskova",
+      "authors_source": "https://huggingface.co/api/papers/2612.02290",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:10.994057+08:00"
     },
     {
       "id": "2612.00957",
@@ -575,7 +745,27 @@
           "sha256": "f242b869b3469d1cce0c9c5d8542f6736444050fb3913c3d08f6e0d8274010ff"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Bingxuan Li",
+        "Siqi Song",
+        "Rui Yang",
+        "Jiarui Yao",
+        "Yizhuo Wu",
+        "Hanyang Chen",
+        "Chenyu Wan",
+        "Ziwen Chen",
+        "Mingru Zhu",
+        "Chinar Deshpande",
+        "Nan Huang",
+        "Yifan Shen",
+        "Huan Zhang",
+        "Tong Zhang"
+      ],
+      "last_author": "Tong Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2612.00957",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.006542+08:00"
     },
     {
       "id": "2611.39809",
@@ -639,7 +829,38 @@
           "sha256": "f0f188cda47f03938910f699811cb76a53fcc160dd73a4d715ae7c1f943a224b"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Chang Dong",
+        "Jiatong Xia",
+        "Wenxuan Song",
+        "Lishan Yang",
+        "Jiajun Liu",
+        "King Hang Wong",
+        "Fuhao Li",
+        "Yikai Qin",
+        "Wenze Wang",
+        "Mingjian Liang",
+        "Junlin Hao",
+        "Yue Chen",
+        "Yutao Ouyang",
+        "Wenbo Zhang",
+        "Huazhe Xu",
+        "Chao Yu",
+        "Hao Dong",
+        "Flood Sung",
+        "Xionghui Chen",
+        "Haoang Li",
+        "Shiyu Huang",
+        "Feras Dayoub",
+        "Minh Hoai",
+        "Lingqiao Liu",
+        "Mengdi Xu"
+      ],
+      "last_author": "Mengdi Xu",
+      "authors_source": "https://huggingface.co/api/papers/2611.39809",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.088049+08:00"
     },
     {
       "id": "2611.37676",
@@ -703,7 +924,21 @@
           "sha256": "672cab1801aa0fa093dbca9401df2bbf6e0d17816788c35f78339883fcf94249"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Hanjun Yoo",
+        "Kelvin Li",
+        "Kian Hosseinkhani",
+        "Kaito Suzuki",
+        "Youngwoon Lee",
+        "Ke Li",
+        "Trevor Darrell",
+        "Roei Herzig"
+      ],
+      "last_author": "Roei Herzig",
+      "authors_source": "https://huggingface.co/api/papers/2611.37676",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.081526+08:00"
     },
     {
       "id": "2611.35389",
@@ -767,7 +1002,19 @@
           "sha256": "2fe5c4e2042987f9f82ff3b9eb3762be839a1aa2fc53c669c5012b93860532b7"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Shuaijun Liu",
+        "Feiyang You",
+        "Chenglong Zhang",
+        "Shuyang Hao",
+        "Chengyu Wu",
+        "Ningxin Su"
+      ],
+      "last_author": "Ningxin Su",
+      "authors_source": "https://huggingface.co/api/papers/2611.35389",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.082278+08:00"
     },
     {
       "id": "2612.07985",
@@ -831,7 +1078,18 @@
           "sha256": "2c6bfed2370fdc0ee19ca2504e37f67ffed9293c8f7d6790b879e08909393995"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Dingxi Zhang",
+        "Alexey Gavryushin",
+        "Bernt Schiele",
+        "Marc Pollefeys",
+        "Haofei Xu"
+      ],
+      "last_author": "Haofei Xu",
+      "authors_source": "https://huggingface.co/api/papers/2612.07985",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.169676+08:00"
     },
     {
       "id": "2612.07941",
@@ -895,7 +1153,20 @@
           "sha256": "00eca41b7fee3660aa3ac6bb30e6909dba20c691fd1bbe2fb949db6492578ce6"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Dongwon Kim",
+        "Yeho Gwon",
+        "Gawon Seo",
+        "Ying Wang",
+        "Gaoyue Zhou",
+        "Jeany Son",
+        "Suha Kwak"
+      ],
+      "last_author": "Suha Kwak",
+      "authors_source": "https://huggingface.co/api/papers/2612.07941",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.160387+08:00"
     },
     {
       "id": "2612.07087",
@@ -959,7 +1230,20 @@
           "sha256": "3361a535ec101f4fc407d76bdb8a28f5d38c6553b0ab00e3762fcf77c3a63459"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Jiangyong Huang",
+        "Yubin Hu",
+        "Mengya Liu",
+        "Song-Chun Zhu",
+        "Baoxiong Jia",
+        "Siyuan Huang",
+        "Nan Xue"
+      ],
+      "last_author": "Nan Xue",
+      "authors_source": "https://huggingface.co/api/papers/2612.07087",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.165893+08:00"
     },
     {
       "id": "2612.07080",
@@ -1023,7 +1307,24 @@
           "sha256": "f0eea919b06eba07a4eaf7aab9f6545c571f5955079ab05707d99cb58ae4ba85"
         }
       },
-      "slide_count": 20
+      "slide_count": 20,
+      "authors": [
+        "Zheng Sun",
+        "Ge Wang",
+        "Mingkai Jia",
+        "Ziyue Zhu",
+        "Rui Zhang",
+        "Qiang He",
+        "Zhiqi Xiao",
+        "Yi Zhong",
+        "Quanxing Pan",
+        "Ye Tian",
+        "Lin Shao"
+      ],
+      "last_author": "Lin Shao",
+      "authors_source": "https://huggingface.co/api/papers/2612.07080",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.234183+08:00"
     },
     {
       "id": "2612.06252",
@@ -1087,7 +1388,21 @@
           "sha256": "33dcd13911476dd9a8b0ba53bd1a9f0e16bcd99170a6cd3c8b36befdf782e617"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Xinyue Zhu",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Uksang Yoo",
+        "Yuke Zhu",
+        "Linxi Fan",
+        "Spencer Huang",
+        "Ken Goldberg"
+      ],
+      "last_author": "Ken Goldberg",
+      "authors_source": "https://huggingface.co/api/papers/2612.06252",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.261965+08:00"
     },
     {
       "id": "2612.05699",
@@ -1151,7 +1466,26 @@
           "sha256": "2bbdf79fa594df278e2dbf9f5837d312f5b4d438feafe7e53a0a05185d4687f9"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Pengyu Yan",
+        "Yichen Zhu",
+        "Kaixuan Wang",
+        "Zecong Tang",
+        "Shaojia Xing",
+        "Yechi Liu",
+        "Haoran Li",
+        "Lingyi Meng",
+        "Songkai Cheng",
+        "Tianjian Gao",
+        "Bolin Zhang",
+        "Ping Luo",
+        "Yu Zhang"
+      ],
+      "last_author": "Yu Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2612.05699",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.260018+08:00"
     },
     {
       "id": "2612.05284",
@@ -1215,7 +1549,23 @@
           "sha256": "e955045147d6515d5ee9f27c5b198adfa7b48e6d3f0f94e3e59568ad1e1d46ff"
         }
       },
-      "slide_count": 13
+      "slide_count": 13,
+      "authors": [
+        "Zeyu Lou",
+        "Yanhong Zeng",
+        "Shaohan Yu",
+        "Yong Wang",
+        "Ken Li",
+        "Jiazhe Wei",
+        "Wende Tan",
+        "Yujun Shen",
+        "Yukang Cao",
+        "Chenyang Si"
+      ],
+      "last_author": "Chenyang Si",
+      "authors_source": "https://huggingface.co/api/papers/2612.05284",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.308791+08:00"
     },
     {
       "id": "2612.04896",
@@ -1279,7 +1629,22 @@
           "sha256": "2dd163c775fa7fadbe33a7c0b580c30222a6e72a73416862279d887a0e8df516"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Juyi Lin",
+        "Siyuan Ma",
+        "Yu Qi",
+        "Jingwu Luo",
+        "Xiaomeng Yang",
+        "Chence Yang",
+        "Sen Fang",
+        "Geng Yuan",
+        "Yanzhi Wang"
+      ],
+      "last_author": "Yanzhi Wang",
+      "authors_source": "https://huggingface.co/api/papers/2612.04896",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.336124+08:00"
     },
     {
       "id": "2612.01730",
@@ -1343,7 +1708,40 @@
           "sha256": "381e51dd2d7d55819f76251959bfdc6c0a0f385ba9769420170f1488258c8a3b"
         }
       },
-      "slide_count": 22
+      "slide_count": 22,
+      "authors": [
+        "Xinghang Li",
+        "Jiahang Cao",
+        "Jun Guo",
+        "Jingen Qu",
+        "Jiaxi Song",
+        "Hang Lai",
+        "Qiwei Li",
+        "Long Qian",
+        "Yingbo Tang",
+        "Hongyu Yan",
+        "Xiaoshen Han",
+        "Xi Chen",
+        "Knagchen Lv",
+        "Yueze Wang",
+        "Zhengshen Zhang",
+        "Nan Sun",
+        "Jiayi Chen",
+        "Futeng Liu",
+        "Mengzhen Liu",
+        "Wanli Peng",
+        "Yunhong Wang",
+        "Caoyu Xia",
+        "Diyun Xiang",
+        "Hangjun Ye",
+        "Heng Qu",
+        "Huaping Liu",
+        "Tao Kong"
+      ],
+      "last_author": "Tao Kong",
+      "authors_source": "https://huggingface.co/api/papers/2612.01730",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.353035+08:00"
     },
     {
       "id": "2611.40739",
@@ -1407,7 +1805,46 @@
           "sha256": "2d6384d413e256046c28fe46e24e5c05d79d112fe6d5b6220be78c2a0504cdef"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Angyuan Ma",
+        "Boyuan Wang",
+        "Bingyao Yu",
+        "Chaojun Ni",
+        "Fengnian Zhang",
+        "Guan Huang",
+        "Guo Li",
+        "Guosheng Zhao",
+        "Hao Huang",
+        "Haoyun Li",
+        "Jiwen Lu",
+        "Jiangnan Shao",
+        "Lingfeng Wang",
+        "Mingxuan Ma",
+        "Peng Li",
+        "Qiuping Deng",
+        "Songling Liu",
+        "Wentao Tan",
+        "Xinze Chen",
+        "Xiaojie Jin",
+        "Xiaoyu Tian",
+        "Xiaofeng Wang",
+        "Xinyu Zhou",
+        "Yifan Chang",
+        "Yanping Fu",
+        "Yiquan Gao",
+        "Yang Wang",
+        "Yun Ye",
+        "Zongyan Deng",
+        "Zihan Guan",
+        "Zhanqian Wu",
+        "Zhekai Wang",
+        "Zheng Zhu"
+      ],
+      "last_author": "Zheng Zhu",
+      "authors_source": "https://huggingface.co/api/papers/2611.40739",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.393075+08:00"
     },
     {
       "id": "2611.39249",
@@ -1471,7 +1908,19 @@
           "sha256": "0c49da1bc406aa7d06484199260948659b7424a3d326b0fa34e25954c2b20056"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Ahmet Berke Gokmen",
+        "Atakan Topcu",
+        "Fiona Ryan",
+        "Yutong Bai",
+        "Sergey Levine",
+        "Trevor Darrell"
+      ],
+      "last_author": "Trevor Darrell",
+      "authors_source": "https://huggingface.co/api/papers/2611.39249",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.407953+08:00"
     },
     {
       "id": "2611.38824",
@@ -1535,7 +1984,18 @@
           "sha256": "42384fb997b3593e4919e91dcb7c835661a009442bf89af96b013acb919b2749"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Jack Yu",
+        "Jiangtao Hu",
+        "Jamie",
+        "Leo Fung",
+        "Zhao Wang"
+      ],
+      "last_author": "Zhao Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.38824",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.439099+08:00"
     },
     {
       "id": "2611.38651",
@@ -1599,7 +2059,17 @@
           "sha256": "4d723b724f2454e9c5fda227aa2bbf84342e96ca32ab903cddc8f9ef8f457577"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Jamie",
+        "Leo Fung",
+        "Jack Yu",
+        "Zhao Wang"
+      ],
+      "last_author": "Zhao Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.38651",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.462819+08:00"
     },
     {
       "id": "2611.38624",
@@ -1663,7 +2133,17 @@
           "sha256": "30099940c30ad4a7b4a97c892be758f7b0c0bc68290e52f6d5aa6e2da48d2a1a"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Leo Fung",
+        "Jamie",
+        "Jack Yu",
+        "Zhao Wang"
+      ],
+      "last_author": "Zhao Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.38624",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.485416+08:00"
     },
     {
       "id": "2611.36923",
@@ -1727,7 +2207,19 @@
           "sha256": "474deced68ab4edbd6226f3e9ea1d61dc7f7f084acd6308d5eab2a783ccd1689"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Suyun Lee",
+        "Minsoo Choi",
+        "Jihwan Gong",
+        "Unghui Nam",
+        "Minji Bae",
+        "Byonghyo Shim"
+      ],
+      "last_author": "Byonghyo Shim",
+      "authors_source": "https://huggingface.co/api/papers/2611.36923",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.515534+08:00"
     },
     {
       "id": "2612.06090",
@@ -1791,7 +2283,37 @@
           "sha256": "36e34097f142dbb3794527ba837a80153167f3cae7a2835a888329932181862a"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Haoxiang Ma",
+        "Jiahao Jiang",
+        "Liqun He",
+        "Xiaoxu Xu",
+        "Yuxiang Zhou",
+        "Ziyan He",
+        "Jiafei Cao",
+        "Jiaqi Peng",
+        "Hangxu Liu",
+        "Guosheng Li",
+        "Zhaxizhuoma",
+        "Hongtao Zhang",
+        "Yili Tang",
+        "Yunsong Zhou",
+        "Yang Tian",
+        "Junhao Cai",
+        "Yangkun Zhu",
+        "Yuan Gao",
+        "Xing Gao",
+        "Dongzhan Zhou",
+        "Ming Zhou",
+        "Chunhua Shen",
+        "Yao Mu",
+        "Weinan Zhang"
+      ],
+      "last_author": "Weinan Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2612.06090",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.556469+08:00"
     },
     {
       "id": "2612.05986",
@@ -1855,7 +2377,42 @@
           "sha256": "9165cbd5cdfa6bd5e490ed8012605596d460a52f14fe727a0c4c5641b16960dc"
         }
       },
-      "slide_count": 22
+      "slide_count": 22,
+      "authors": [
+        "Fan Jiang",
+        "Zhaoxu Sun",
+        "Mengchao Wang",
+        "Ziyu Zhu",
+        "Chiyu Wang",
+        "Yunpeng Zhang",
+        "Xue Zheng",
+        "Wenlin Liu",
+        "Yuhong Zhang",
+        "Yun Wang",
+        "Junfeng Ni",
+        "Mingju Gao",
+        "Hongyu Pan",
+        "Yilun Chen",
+        "Zhongxu Sun",
+        "Yandan Yang",
+        "Mingchao Sun",
+        "Yu Liu",
+        "Yongchang Zhang",
+        "Zhicheng Liu",
+        "Tingbing Xu",
+        "Jiacheng Sui",
+        "Junnan Lai",
+        "Nianfei Fan",
+        "Shufeng Liu",
+        "Yuan Liu",
+        "Fei Lu",
+        "Mu Xu",
+        "Ning Guo"
+      ],
+      "last_author": "Ning Guo",
+      "authors_source": "https://huggingface.co/api/papers/2612.05986",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.571701+08:00"
     },
     {
       "id": "2612.05501",
@@ -1919,7 +2476,17 @@
           "sha256": "36dddf90ba7aee3a593b9c6020ab389a15a92ccf82317110c3b7565277748dad"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Merav Keidar",
+        "Tzofi Klinghoffer",
+        "Tomer Borreda",
+        "Or Litany"
+      ],
+      "last_author": "Or Litany",
+      "authors_source": "https://huggingface.co/api/papers/2612.05501",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.589458+08:00"
     },
     {
       "id": "2612.05439",
@@ -1983,7 +2550,20 @@
           "sha256": "0e8c13a193b6d576cd11456e186df3f00bbc19374b93b0dfa3da6c7dad77ad07"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Lan Luo",
+        "Haojia Wei",
+        "Jue Chen",
+        "Ziqi Ye",
+        "Xue Jiang",
+        "Zhihang Zhong",
+        "Yue Zhou"
+      ],
+      "last_author": "Yue Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2612.05439",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.628279+08:00"
     },
     {
       "id": "2612.05396",
@@ -2047,7 +2627,19 @@
           "sha256": "180cd65329025d0930b0018281d8c50b21fa6ae6af168d740b8c058438ec43ea"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Kaining Ying",
+        "Hengrui Hu",
+        "Siyu Ren",
+        "Fengjiao Chen",
+        "Xuezhi Cao",
+        "Henghui Ding"
+      ],
+      "last_author": "Henghui Ding",
+      "authors_source": "https://huggingface.co/api/papers/2612.05396",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.662190+08:00"
     },
     {
       "id": "2612.05210",
@@ -2111,7 +2703,19 @@
           "sha256": "e6339611a3c752c97c715c0702313a55f0f83c9d395e3e20f5734b31359c9aa3"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Yuye Li",
+        "Liulei Li",
+        "Ruoyu Qi",
+        "Guanghui Ren",
+        "Wei-Shi Zheng",
+        "Wenguan Wang"
+      ],
+      "last_author": "Wenguan Wang",
+      "authors_source": "https://huggingface.co/api/papers/2612.05210",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.678921+08:00"
     },
     {
       "id": "2612.05163",
@@ -2175,7 +2779,23 @@
           "sha256": "0ba566682cd23f4303e9d96242d783563de3f859fc3541f8b64a4e278f4590f6"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Zhe Hu",
+        "Rui Jiang",
+        "Ying Chen",
+        "Zhifeng Gu",
+        "Chunyu Sun",
+        "Weizhen Li",
+        "Lei Yi",
+        "Wenwei Zhang",
+        "Jing Li",
+        "Yixiao Ge"
+      ],
+      "last_author": "Yixiao Ge",
+      "authors_source": "https://huggingface.co/api/papers/2612.05163",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.717566+08:00"
     },
     {
       "id": "2612.04415",
@@ -2239,7 +2859,23 @@
           "sha256": "2c400fb40c23624e5e06d7f4a48e3d9d0dddf0ca1734059896a451cbcf272358"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Junwei Yu",
+        "Tsung-Han Wu",
+        "Zirui Wang",
+        "Fangzhou Zhao",
+        "Guanyou Li",
+        "Joseph E. Gonzalez",
+        "Adam Yala",
+        "David M. Chan",
+        "XuDong Wang",
+        "Trevor Darrell"
+      ],
+      "last_author": "Trevor Darrell",
+      "authors_source": "https://huggingface.co/api/papers/2612.04415",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.756473+08:00"
     },
     {
       "id": "2612.03699",
@@ -2303,7 +2939,18 @@
           "sha256": "109c4e54e62a84c3ff2df7634ae087f29bc22669a7b5318b23f9a5a5a090741b"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Tsun-Yi Yang",
+        "Ishan Khatri",
+        "Michael Arthur Leopold Pearce",
+        "Jarrod Lewis Williams",
+        "Thomas J. Cashman"
+      ],
+      "last_author": "Thomas J. Cashman",
+      "authors_source": "https://huggingface.co/api/papers/2612.03699",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.766972+08:00"
     },
     {
       "id": "2612.03578",
@@ -2367,7 +3014,19 @@
           "sha256": "e227db4ac79084951cefbc27f6042da4185bba4574b69f8c2796bec51110fefe"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Zirui Wang",
+        "Weikai Huang",
+        "Jieyu Zhang",
+        "Xiang Li",
+        "James M. Rehg",
+        "Zhongzheng Ren"
+      ],
+      "last_author": "Zhongzheng Ren",
+      "authors_source": "https://huggingface.co/api/papers/2612.03578",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.797804+08:00"
     },
     {
       "id": "2612.03411",
@@ -2431,7 +3090,20 @@
           "sha256": "f08441ae7b706d40e7fdb9f65793fc30cc66bc2d6f765174597cf65c12fcebdb"
         }
       },
-      "slide_count": 20
+      "slide_count": 20,
+      "authors": [
+        "Chuanrui Zhang",
+        "Duomin Wang",
+        "Zaijia Yang",
+        "Lu Shi",
+        "Daquan Zhou",
+        "Ruihua Zhang",
+        "Ziwei Wang"
+      ],
+      "last_author": "Ziwei Wang",
+      "authors_source": "https://huggingface.co/api/papers/2612.03411",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.854995+08:00"
     },
     {
       "id": "2612.03306",
@@ -2495,7 +3167,16 @@
           "sha256": "b84fcb763ac7f44aa9aae346d06c81b5892e193f8ed1b532ad8be920155535ba"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Sangoh Lee",
+        "Sangwoo Mo",
+        "Wook-Shin Han"
+      ],
+      "last_author": "Wook-Shin Han",
+      "authors_source": "https://huggingface.co/api/papers/2612.03306",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.856135+08:00"
     },
     {
       "id": "2612.03276",
@@ -2559,7 +3240,22 @@
           "sha256": "86804e399bdaa7f70ae5b9ac4cc025880871716280a50a775a58772dfa4cc206"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Zhifeng Gu",
+        "Ying Chen",
+        "Zhe Hu",
+        "Rui Jiang",
+        "Zhengjie Zhang",
+        "Lei Yi",
+        "Wenwei Zhang",
+        "Yixiao Ge",
+        "Bing Wang"
+      ],
+      "last_author": "Bing Wang",
+      "authors_source": "https://huggingface.co/api/papers/2612.03276",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.873946+08:00"
     },
     {
       "id": "2612.02329",
@@ -2623,7 +3319,20 @@
           "sha256": "4d29fd641244d3b62cb8d2520407b82962d0951bbb838e4373428693d02bde7f"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Binzhu Xie",
+        "Sicheng Zhang",
+        "Hao Xu",
+        "Donghao Zhou",
+        "Muzammal Naseer",
+        "Pheng-Ann Heng",
+        "Shi Qiu"
+      ],
+      "last_author": "Shi Qiu",
+      "authors_source": "https://huggingface.co/api/papers/2612.02329",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.934543+08:00"
     },
     {
       "id": "2612.02243",
@@ -2687,7 +3396,18 @@
           "sha256": "8b0c83cba239258b1187504e6f565a5de004631c9c14c917b7468dcb04525d26"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Jinghua Hou",
+        "Zhe Liu",
+        "Yuxiang Lu",
+        "Zhenya Yang",
+        "Hengshuang Zhao"
+      ],
+      "last_author": "Hengshuang Zhao",
+      "authors_source": "https://huggingface.co/api/papers/2612.02243",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.936417+08:00"
     },
     {
       "id": "2612.01893",
@@ -2751,7 +3471,35 @@
           "sha256": "a6a820d1c8cc37d772ea77e5ba86916d269b6a5192d4bf6278d6adad4e8b1037"
         }
       },
-      "slide_count": 21
+      "slide_count": 21,
+      "authors": [
+        "Chunyang Zhang",
+        "Chenxu Wang",
+        "Yehang Zhang",
+        "Haojian Huang",
+        "Wenqian Li",
+        "Dan Qiao",
+        "Zhenqiu Zhou",
+        "Ruize Gao",
+        "Binghui Xie",
+        "Peiran Dong",
+        "Yingjie Xu",
+        "Leyi Wu",
+        "Bohan Zhou",
+        "Shiyuan Deng",
+        "Haozhi Wang",
+        "Han Yang",
+        "Chunchun Yang",
+        "Yangkai Wei",
+        "Tianyi Zhang",
+        "Kaiwen Zhou",
+        "Zexi Li",
+        "Yinchuan Li"
+      ],
+      "last_author": "Yinchuan Li",
+      "authors_source": "https://huggingface.co/api/papers/2612.01893",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:11.946432+08:00"
     },
     {
       "id": "2612.00725",
@@ -2815,7 +3563,16 @@
           "sha256": "73056e2382401c9cf75b3e34bbfc564f763ccc6c36560e94ddf76cd64cd0f6f4"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Ran Chen",
+        "Haodong Wang",
+        "Haojian Huang"
+      ],
+      "last_author": "Haojian Huang",
+      "authors_source": "https://huggingface.co/api/papers/2612.00725",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.009281+08:00"
     },
     {
       "id": "2611.41695",
@@ -2879,7 +3636,24 @@
           "sha256": "69108363d91c9b4e787bec87db6ab1dd6a35a3a9a9daab30efa109108f16a19d"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Runyu Chen",
+        "Peiwei Lin",
+        "Gaohui Liang",
+        "Li Luo",
+        "Liang Fan",
+        "Rongxin Gao",
+        "Xiaotong Tu",
+        "Yue Huang",
+        "Yuzhi Huang",
+        "Xinghao Ding",
+        "Kairun Wen"
+      ],
+      "last_author": "Kairun Wen",
+      "authors_source": "https://huggingface.co/api/papers/2611.41695",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.024330+08:00"
     },
     {
       "id": "2611.38866",
@@ -2943,7 +3717,14 @@
           "sha256": "a11103cc60e713373a095fe05841d65a7858a1ada31145c2a008888b1e0c795d"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Geewook Kim"
+      ],
+      "last_author": "Geewook Kim",
+      "authors_source": "https://huggingface.co/api/papers/2611.38866",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.031491+08:00"
     },
     {
       "id": "2611.34778",
@@ -3007,7 +3788,25 @@
           "sha256": "97980d8f66fd69c916ddd75137712dec8c890ab8354c7c30a7e8b88b715fbc4a"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Yuxiang Lai",
+        "Jike Zhong",
+        "Yu-Jhe Li",
+        "Lan Wang",
+        "Chengzhi Liu",
+        "Youbao Tang",
+        "Ming Li",
+        "Xi Xiao",
+        "Xiaofeng Yang",
+        "Liang Zhao",
+        "Zheda Mai",
+        "Ruixi Fan"
+      ],
+      "last_author": "Ruixi Fan",
+      "authors_source": "https://huggingface.co/api/papers/2611.34778",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.102453+08:00"
     },
     {
       "id": "2611.33145",
@@ -3071,7 +3870,21 @@
           "sha256": "2872f98e9bce72c25754632ecdcdd56359404a1ab0510d75298e4e35a413e687"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Zehan Zheng",
+        "Yanyuan Chen",
+        "Deming Li",
+        "Yutao Tang",
+        "Jianwen Xie",
+        "Alan Yuille",
+        "Jieneng Chen",
+        "Cheng Peng"
+      ],
+      "last_author": "Cheng Peng",
+      "authors_source": "https://huggingface.co/api/papers/2611.33145",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.117499+08:00"
     },
     {
       "id": "2611.28177",
@@ -3135,7 +3948,16 @@
           "sha256": "7a04020cd63d83a16aa7514f23f924b2702fd782cceb35796179c8aac9de5f03"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Willi Poh",
+        "Kevin Rösch",
+        "Christoph Stiller"
+      ],
+      "last_author": "Christoph Stiller",
+      "authors_source": "https://huggingface.co/api/papers/2611.28177",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.114038+08:00"
     },
     {
       "id": "2611.25460",
@@ -3199,7 +4021,14 @@
           "sha256": "5921ae6369c7d2d502a36dc7b59162461c86f6cbbc6b17a33405f5b0302ae979"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "LoongForge Team"
+      ],
+      "last_author": "LoongForge Team",
+      "authors_source": "https://huggingface.co/api/papers/2611.25460",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.188854+08:00"
     },
     {
       "id": "2612.02077",
@@ -3263,7 +4092,21 @@
           "sha256": "25739cb52d35b36896bdf172da72059fcda8bffcef56d7834a489d7bb5bc0f65"
         }
       },
-      "slide_count": 13
+      "slide_count": 13,
+      "authors": [
+        "Ruonan Yu",
+        "Junyi Hu",
+        "Zigeng Chen",
+        "Zhenxiong Tan",
+        "Heshuai Li",
+        "Weihao Yu",
+        "Songhua Liu",
+        "Xinchao Wang"
+      ],
+      "last_author": "Xinchao Wang",
+      "authors_source": "https://huggingface.co/api/papers/2612.02077",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.202104+08:00"
     },
     {
       "id": "2612.02012",
@@ -3327,7 +4170,22 @@
           "sha256": "1b377603883eedf93ec6b08051467317520c3c881f6479f20d1b9f41cf838fba"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Kaining Ying",
+        "Lihong Lin",
+        "Haonan Han",
+        "Zhiquan Wu",
+        "Junyan He",
+        "Chen Xin",
+        "Guanglu Wan",
+        "Jie Hu",
+        "Henghui Ding"
+      ],
+      "last_author": "Henghui Ding",
+      "authors_source": "https://huggingface.co/api/papers/2612.02012",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.188050+08:00"
     },
     {
       "id": "2612.01958",
@@ -3391,7 +4249,20 @@
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.01958_slides.en.pdf?v=fa0d086e95800ac3",
       "slides_en_source": "19cede80e0ac3c781764644342838da011c2c3b9ca37eca289e3523e704cf794",
       "slides_en_revision": null,
-      "slides_en_version": "text-only-v1"
+      "slides_en_version": "text-only-v1",
+      "authors": [
+        "Bahri Batuhan Bilecen",
+        "Korrawe Karunratanakul",
+        "Vasileios Choutas",
+        "Thabo Beeler",
+        "Bernt Schiele",
+        "Jan Eric Lenssen",
+        "Siyu Tang"
+      ],
+      "last_author": "Siyu Tang",
+      "authors_source": "https://huggingface.co/api/papers/2612.01958",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.273622+08:00"
     },
     {
       "id": "2612.01696",
@@ -3455,7 +4326,17 @@
           "sha256": "02b83931fb631857b0dc82bec713453901382dcdb8d13505783fa1d40eb1ef7c"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Haotian Meng",
+        "Ting Huang",
+        "Mingju Gao",
+        "Hao Tang"
+      ],
+      "last_author": "Hao Tang",
+      "authors_source": "https://huggingface.co/api/papers/2612.01696",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.280728+08:00"
     },
     {
       "id": "2612.01380",
@@ -3519,7 +4400,18 @@
           "sha256": "dc85e9d21a7a03df32a916372e3db7c23bb3fb9e52e4f565316e6bdd9fd225f4"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Jaeyoon Lee",
+        "Hojoon Jung",
+        "Woohyeon Kim",
+        "Jihyong Oh",
+        "Jongwon Choi"
+      ],
+      "last_author": "Jongwon Choi",
+      "authors_source": "https://huggingface.co/api/papers/2612.01380",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.283431+08:00"
     },
     {
       "id": "2612.01153",
@@ -3583,7 +4475,19 @@
           "sha256": "574d886881713d41c2bb0e273587ff9145d222a7f4a4259eec5858d4301c42f9"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Heng-Zhuang Li",
+        "Zhen Xu",
+        "Hao-Run Cai",
+        "Si-Yang Liu",
+        "Jun-Peng Jiang",
+        "Han-Jia Ye"
+      ],
+      "last_author": "Han-Jia Ye",
+      "authors_source": "https://huggingface.co/api/papers/2612.01153",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.347266+08:00"
     },
     {
       "id": "2612.01086",
@@ -3647,7 +4551,21 @@
           "sha256": "e780d99b7c74bf9090b023b232b5eef74a527ac6b33bcdf08ac4547333a5c7a7"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Arman Akbari",
+        "Fan Zhang",
+        "Christopher Hazard",
+        "Haoming Li",
+        "Mahimana Bhatt",
+        "Cheng Fei",
+        "Yu Ding",
+        "Jian Zheng"
+      ],
+      "last_author": "Jian Zheng",
+      "authors_source": "https://huggingface.co/api/papers/2612.01086",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.366242+08:00"
     },
     {
       "id": "2612.00917",
@@ -3711,7 +4629,21 @@
           "sha256": "e7d2667922cb50bb9538a40eb44031a40584d76ab0d26211c956cd2f337cc831"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Ryo Hachiuma",
+        "Arun George Zachariah",
+        "Barnaby Simkin",
+        "Jibin Rajan Varghese",
+        "Fu-En Yang",
+        "Chi-Pin Huang",
+        "Yu-Chiang Frank Wang",
+        "Yusuke Hirota"
+      ],
+      "last_author": "Yusuke Hirota",
+      "authors_source": "https://huggingface.co/api/papers/2612.00917",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.358012+08:00"
     },
     {
       "id": "2611.41797",
@@ -3775,7 +4707,18 @@
           "sha256": "13bfa26d42cd9d3cb0dde4d2ddd4c66d6db814bac2768db653b0bec2c8c4ddd7"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Siyuan Hu",
+        "Haiwen Diao",
+        "Kairui Hu",
+        "Weichen Fan",
+        "Ziwei Liu"
+      ],
+      "last_author": "Ziwei Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.41797",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.439082+08:00"
     },
     {
       "id": "2611.41757",
@@ -3839,7 +4782,23 @@
           "sha256": "d162dad128c73068a83fe6159a245e810085bac5d22258dfdf4d7afa14467af8"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Chengzhi Wang",
+        "Yuke Zhao",
+        "Zanyang Huang",
+        "Zeyu Zhang",
+        "Shiyuan Zhang",
+        "Weijie Wang",
+        "Akide Liu",
+        "Jiasheng Tang",
+        "Yinghao Yu",
+        "Bohan Zhuang"
+      ],
+      "last_author": "Bohan Zhuang",
+      "authors_source": "https://huggingface.co/api/papers/2611.41757",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.440095+08:00"
     },
     {
       "id": "2611.40699",
@@ -3903,7 +4862,19 @@
           "sha256": "4b3453ee074c93adc979eceea90460400e8d0648bb36089a776dcb62ac7ec3da"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Guanzhou Lan",
+        "Xukun Qin",
+        "Pingrui Zhang",
+        "Yuqi Yang",
+        "Zhigang Wang",
+        "Bin Zhao"
+      ],
+      "last_author": "Bin Zhao",
+      "authors_source": "https://huggingface.co/api/papers/2611.40699",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.444408+08:00"
     },
     {
       "id": "2611.40556",
@@ -3967,7 +4938,25 @@
           "sha256": "a65574b5654607c4d72d973efb8a46771dc67f0a7b8335b4a82fc9eed78acb7d"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Jiayi Xu",
+        "Zekai Gu",
+        "Yingshuang Zou",
+        "Jiahao Lu",
+        "Ziang Li",
+        "Tianyu Liu",
+        "Haiping Wang",
+        "Wei Wu",
+        "Sai-Kit Yeung",
+        "Maosheng Ye",
+        "Tongyi Cao",
+        "Yuan Liu"
+      ],
+      "last_author": "Yuan Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.40556",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.519878+08:00"
     },
     {
       "id": "2611.35793",
@@ -4031,7 +5020,21 @@
           "sha256": "9f40e2b4a90e31d21b6069d9bdbcc24d10b58525a3230f5273627f34a71c6b5b"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Mingzhe Ye",
+        "Xiao Xia",
+        "Congsheng Xu",
+        "Zhongxi Chen",
+        "Jianbo Zhou",
+        "Wenchao Yue",
+        "Xinjun Sheng",
+        "Zhijie Deng"
+      ],
+      "last_author": "Zhijie Deng",
+      "authors_source": "https://huggingface.co/api/papers/2611.35793",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.523493+08:00"
     },
     {
       "id": "2611.35688",
@@ -4095,7 +5098,17 @@
           "sha256": "19676cbc992361e56153369e5e49353fa4a6a61587606e155bd2880b7a03c9e1"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Jangho Park",
+        "Beomsu Kim",
+        "Gihyun Kwon",
+        "Jong Chul Ye"
+      ],
+      "last_author": "Jong Chul Ye",
+      "authors_source": "https://huggingface.co/api/papers/2611.35688",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.525425+08:00"
     },
     {
       "id": "2611.34115",
@@ -4159,7 +5172,19 @@
           "sha256": "5bcaf23535b1a344d392f832cb3a9c5313c9cca21ac7ea930e2aaf6ff015d388"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Jitai Hao",
+        "Liangxing Yang",
+        "Zhenyang Li",
+        "Fan Liu",
+        "Qiang Huang",
+        "Jun Yu"
+      ],
+      "last_author": "Jun Yu",
+      "authors_source": "https://huggingface.co/api/papers/2611.34115",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.616549+08:00"
     },
     {
       "id": "2611.23855",
@@ -4223,7 +5248,17 @@
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.23855_slides.en.pdf?v=d8888ad84a27539c",
       "slides_en_source": "f3091b5437782acb8f6d9ce2ee8d1e812b656a6eee3966d5bed7879d5783479c",
       "slides_en_revision": null,
-      "slides_en_version": "text-only-v1"
+      "slides_en_version": "text-only-v1",
+      "authors": [
+        "Ghadi Nehme",
+        "Dahyun Nam",
+        "Akshay Govind Srinivasan",
+        "Faez Ahmed"
+      ],
+      "last_author": "Faez Ahmed",
+      "authors_source": "https://huggingface.co/api/papers/2611.23855",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.597821+08:00"
     },
     {
       "id": "2611.41846",
@@ -4287,7 +5322,31 @@
           "sha256": "88013bc2a1ca6564fa32ba3910e6ee06f310de403eeda94800f1815c60e2cf46"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Zekai Li",
+        "Jiayi Yu",
+        "Jinlu Zhang",
+        "Leyao Wei",
+        "Xinze Liu",
+        "Zekun Qi",
+        "Yuxuan Wan",
+        "Luyang Niu",
+        "Sikai Liang",
+        "Ruixi Yu",
+        "Xuchuan Chen",
+        "Zhuo Cao",
+        "Dairu Liu",
+        "Yintianrun Zhang",
+        "YingSheng Zhang",
+        "He Wang",
+        "Yizhou Wang",
+        "Li Yi"
+      ],
+      "last_author": "Li Yi",
+      "authors_source": "https://huggingface.co/api/papers/2611.41846",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.604054+08:00"
     },
     {
       "id": "2611.41803",
@@ -4351,7 +5410,21 @@
           "sha256": "f9ab3f78b1dec46b54360de619d8ebfd408d9c46fa843368d5e6c77d6bf1c8da"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Hang Ye",
+        "Yuan Xu",
+        "Baiting Zhan",
+        "Jinlu Zhang",
+        "Tianshu Wu",
+        "Qin Xu",
+        "Hao Dong",
+        "Yizhou Wang"
+      ],
+      "last_author": "Yizhou Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.41803",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.681333+08:00"
     },
     {
       "id": "2611.41771",
@@ -4415,7 +5488,15 @@
           "sha256": "ca760b8b69587a43a2cad20d68c79dde7876992a6803d2c3c2d5669f79e01c4a"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Matthias Heyrman",
+        "Marco Hutter"
+      ],
+      "last_author": "Marco Hutter",
+      "authors_source": "https://huggingface.co/api/papers/2611.41771",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.683736+08:00"
     },
     {
       "id": "2611.39655",
@@ -4479,7 +5560,31 @@
           "sha256": "ac455a51527cc6e8923ae93b0442e3acdebbbb318f7751c95f5ca9e98ef7f6b5"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Xinze Du",
+        "Haokai Zhang",
+        "Chi Zhang",
+        "Yunze Zhang",
+        "Zichong Shi",
+        "Linhao Zhong",
+        "Kaijun Wang",
+        "Changtao Miao",
+        "Chenchen Jing",
+        "Yuhang Ding",
+        "Liyang Li",
+        "Muzhi Zhu",
+        "Zhiyue Zhao",
+        "Zongze Du",
+        "Hao Zhong",
+        "Yuling Xi",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "last_author": "Chunhua Shen",
+      "authors_source": "https://huggingface.co/api/papers/2611.39655",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.709291+08:00"
     },
     {
       "id": "2611.39434",
@@ -4543,7 +5648,21 @@
           "sha256": "a7e1de05e47b03e100add50772150c1671b77ce3c4fdcb8f250ed374e85008fc"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Chen Lin",
+        "Tu Yiyang",
+        "Jiacheng Zhou",
+        "Haotian Pu",
+        "Bin Li",
+        "Longtai Zhang",
+        "Shuangkang Fang",
+        "Hongwei Wang"
+      ],
+      "last_author": "Hongwei Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.39434",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.771921+08:00"
     },
     {
       "id": "2611.39431",
@@ -4607,7 +5726,64 @@
           "sha256": "8a69bf557bca354698147eaadb00533cbbd0f61fdb509637cc7a5979231ffc51"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Jingxiang Guo",
+        "Jiaqi Bai",
+        "Weize Li",
+        "Yujie Zang",
+        "Haoyuan Deng",
+        "Haichao Liu",
+        "Puming Jiang",
+        "Huang Huang",
+        "Peiqi Yu",
+        "Zihan Ding",
+        "Quanyi Li",
+        "Zeyi Li",
+        "Jiayi Li",
+        "Yanzhe Chen",
+        "Yiyuan Pan",
+        "Shangtao Li",
+        "Siyuan Cen",
+        "Haoyi Duan",
+        "Chen Gao",
+        "Jindou Jia",
+        "Jiachen Li",
+        "Zhigen Zhao",
+        "Kaixin Li",
+        "Kevin Qinghong Lin",
+        "Kevin Yuchen Ma",
+        "Anxing Xiao",
+        "Cunjun Yu",
+        "Kaiyuan Chen",
+        "Yongxi Lai",
+        "Shuangyu Xie",
+        "Xiaopan Zhang",
+        "Haoyu Zhao",
+        "Uksang Yoo",
+        "Zehao Wang",
+        "Yuhang Zheng",
+        "Xinyue Zhu",
+        "Kaichen Zhou",
+        "Zhenyu Wei",
+        "Mike Zheng Shou",
+        "Ziwei Wang",
+        "Yan Wu",
+        "Mingyu Ding",
+        "Zhuo Xu",
+        "Jiachen Li",
+        "Yilun Du",
+        "Yuke Zhu",
+        "Jiajun Wu",
+        "David Hsu",
+        "Ken Goldberg",
+        "Jianfei Yang",
+        "Shuicheng Yan"
+      ],
+      "last_author": "Shuicheng Yan",
+      "authors_source": "https://huggingface.co/api/papers/2611.39431",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.770527+08:00"
     },
     {
       "id": "2611.38945",
@@ -4671,7 +5847,20 @@
           "sha256": "ee67506440c971fc343e52939c5e21833a87bbd9587ed9a5ede6f1de8987eff4"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Jiasong Feng",
+        "Chen Liu",
+        "Zhanjie Zhang",
+        "Yimeng Li",
+        "Mofan Zhou",
+        "Kun Zhan",
+        "Qilong Wang"
+      ],
+      "last_author": "Qilong Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.38945",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.786064+08:00"
     },
     {
       "id": "2611.38517",
@@ -4735,7 +5924,24 @@
           "sha256": "1e6e7611932ec86555c322f77174090466fe25a578ca97a5d302586ef3e002bb"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Guangyu Huang",
+        "Ye Lin",
+        "Mingyu Liu",
+        "Yue Hu",
+        "Haokai Zhang",
+        "Jinze Lu",
+        "Hengyu Zhao",
+        "Liyang Li",
+        "Jing Liu",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "last_author": "Chunhua Shen",
+      "authors_source": "https://huggingface.co/api/papers/2611.38517",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.854223+08:00"
     },
     {
       "id": "2611.38268",
@@ -4799,7 +6005,44 @@
           "sha256": "337a3360b06f2a5d42293515297f35a52a671e4326a315035b5961aaaeb769e7"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "PAN Team",
+        "Jiuhai Chen",
+        "Mingkai Deng",
+        "Zeyu Feng",
+        "Yi Gu",
+        "Matt Gwilliam",
+        "Guangyi Liu",
+        "Hongyi Xu",
+        "Zhiyang Xu",
+        "Ben Caffee",
+        "Xin Gao",
+        "Yingqing Guo",
+        "Ligong Han",
+        "Guowei He",
+        "Yiyan Hu",
+        "Mingjia Huo",
+        "Jeff Lai",
+        "Xuezhi Liang",
+        "Tingting Liao",
+        "William Lin",
+        "Zihan Liu",
+        "Kartik Patwari",
+        "Phu Pham",
+        "Mohammad Areeb Qazi",
+        "Junda Su",
+        "Prateksha Udhayanan",
+        "Dequan Yang",
+        "Tianle Yu",
+        "Yuheng Zha",
+        "Zhengzhong Liu",
+        "Eric P. Xing"
+      ],
+      "last_author": "Eric P. Xing",
+      "authors_source": "https://huggingface.co/api/papers/2611.38268",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.857292+08:00"
     },
     {
       "id": "2611.37932",
@@ -4863,7 +6106,28 @@
           "sha256": "83e07f9480041aa1874af0f6ace400dda7d5093a84b40617fa9199183e700300"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Yihang Luo",
+        "Zunnan Xu",
+        "Shangchen Zhou",
+        "Yushi Lan",
+        "Kang Liao",
+        "Zerui Gong",
+        "Xiao-Ming Wu",
+        "Qingyi Tao",
+        "Zhonghua Wu",
+        "Bixuan Jin",
+        "Fei Wang",
+        "Zhi Hou",
+        "Xiaogang Wang",
+        "Xingang Pan",
+        "Chen Change Loy"
+      ],
+      "last_author": "Chen Change Loy",
+      "authors_source": "https://huggingface.co/api/papers/2611.37932",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.878506+08:00"
     },
     {
       "id": "2611.37268",
@@ -4927,7 +6191,19 @@
           "sha256": "26250004e522837cd9eba3a5dbf5c6f1eb5808ae3535e134b0e70b9617e19548"
         }
       },
-      "slide_count": 20
+      "slide_count": 20,
+      "authors": [
+        "Qiuchen Wang",
+        "Shunyu Liu",
+        "Junjie Zhang",
+        "Yilun Kong",
+        "Zheng Zhang",
+        "Dacheng Tao"
+      ],
+      "last_author": "Dacheng Tao",
+      "authors_source": "https://huggingface.co/api/papers/2611.37268",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.927653+08:00"
     },
     {
       "id": "2611.37247",
@@ -4991,7 +6267,22 @@
           "sha256": "2e257f2776be33cf785d38d5c156a68bd876e60b05c96d33b66b051b1b7541c8"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Songyao Jin",
+        "Kun Zhou",
+        "Xinyue Wang",
+        "Lukun He",
+        "Jinglin Cao",
+        "Lingjun Mao",
+        "Wenpeng Xu",
+        "Fan Feng",
+        "Biwei Huang"
+      ],
+      "last_author": "Biwei Huang",
+      "authors_source": "https://huggingface.co/api/papers/2611.37247",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.933006+08:00"
     },
     {
       "id": "2611.37211",
@@ -5055,7 +6346,22 @@
           "sha256": "ae8267e8e434ae4718e599bf30a3ba1bee32f0124d52d4bb45cf877c367fa9a0"
         }
       },
-      "slide_count": 12
+      "slide_count": 12,
+      "authors": [
+        "Christian Bianchi",
+        "Mehdi Amlal",
+        "Alessio Palma",
+        "Matteo Gioia",
+        "Edoardo Ensoli",
+        "Alessio Sampieri",
+        "Andrea Roberti",
+        "Fabio Galasso",
+        "Luca Franco"
+      ],
+      "last_author": "Luca Franco",
+      "authors_source": "https://huggingface.co/api/papers/2611.37211",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:12.966820+08:00"
     },
     {
       "id": "2611.36517",
@@ -5119,7 +6425,22 @@
           "sha256": "d62c1e9fd6fcd9a4aaf75a28a20dcab6ac7b1e62ea2bec3adfccfa45688d6ed4"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Jiahao Lu",
+        "Shicheng Fang",
+        "Jiajun Chen",
+        "Chuanyuan Tan",
+        "Chunbiao Feng",
+        "JingJing Gong",
+        "Yining Zheng",
+        "Yuxin Wang",
+        "Xipeng Qiu"
+      ],
+      "last_author": "Xipeng Qiu",
+      "authors_source": "https://huggingface.co/api/papers/2611.36517",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.031555+08:00"
     },
     {
       "id": "2611.36464",
@@ -5183,7 +6504,32 @@
           "sha256": "592def2dc2b9f7c1f180e99a636adaf4853b0922fbd987b4a2e05b39fa84c02c"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Yiyan Ji",
+        "Ziteng Feng",
+        "Jiayi Tian",
+        "Qianqian Xie",
+        "wang jingbo",
+        "Jiaming Wang",
+        "Hang Zhang",
+        "Fei Wang",
+        "Yuting Xu",
+        "Tianlin Zhang",
+        "Xu Hu",
+        "Xiuxian Li",
+        "Wei Zhang",
+        "Mingyang Yin",
+        "Jia Lu",
+        "Junran Peng",
+        "Zhaoxiang Zhang",
+        "Mu Xu",
+        "Jiaheng Liu"
+      ],
+      "last_author": "Jiaheng Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.36464",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.029133+08:00"
     },
     {
       "id": "2611.34067",
@@ -5247,7 +6593,20 @@
           "sha256": "bff4805782ccab2fd83f289df5e7ccc4905a3e10277d7b41fd5de8a9ad3a124f"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Wenting Luan",
+        "Weilong Yan",
+        "Siqi Lu",
+        "Ming Li",
+        "Beibei Lin",
+        "Yongbin Zheng",
+        "Robby T. Tan"
+      ],
+      "last_author": "Robby T. Tan",
+      "authors_source": "https://huggingface.co/api/papers/2611.34067",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.048915+08:00"
     },
     {
       "id": "2611.32622",
@@ -5311,7 +6670,21 @@
           "sha256": "3807633c28379f2f92a03203bf8cef881e43ae192e83e8ff83ebcbb0fd15af20"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Yushi Long",
+        "Juzhan Xu",
+        "Haibin Huang",
+        "Chi Zhang",
+        "Yin Chen",
+        "Sida Peng",
+        "Ruizhen Hu",
+        "Xiaowei Zhou"
+      ],
+      "last_author": "Xiaowei Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.32622",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.122369+08:00"
     },
     {
       "id": "2611.31098",
@@ -5375,7 +6748,28 @@
           "sha256": "ed9bcf72d90ddbdadbff6c599292d4a455c8eadd4ad480bb4ac7d611570980d4"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Jinzhong Gu",
+        "Jiakai Chen",
+        "Xinyi Cao",
+        "Yan Shen",
+        "Hangke Sui",
+        "Shutian Zheng",
+        "Xiang Xiao",
+        "Haoran Lu",
+        "Fan Xu",
+        "Lu Shi",
+        "Daochen Shi",
+        "Ruihua Zhang",
+        "Wei Zhan",
+        "Masayoshi Tomizuka",
+        "Ruihai Wu"
+      ],
+      "last_author": "Ruihai Wu",
+      "authors_source": "https://huggingface.co/api/papers/2611.31098",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.121232+08:00"
     },
     {
       "id": "2611.37854",
@@ -5439,7 +6833,23 @@
           "sha256": "f5b3a60c18ff7b4f19d8df929a43e70a5acc4590b372b2a9f8d92e817c2d78de"
         }
       },
-      "slide_count": 13
+      "slide_count": 13,
+      "authors": [
+        "Cao Zhuo",
+        "Zhang Yingsheng",
+        "Qi Zekun",
+        "Chen Xuchuan",
+        "Li Zekai",
+        "Liu Dairu",
+        "Yu Ruixi",
+        "Niu Luyang",
+        "Wang He",
+        "Yi Li"
+      ],
+      "last_author": "Yi Li",
+      "authors_source": "https://huggingface.co/api/papers/2611.37854",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.145699+08:00"
     },
     {
       "id": "2611.37375",
@@ -5503,7 +6913,24 @@
           "sha256": "305741bc4bbeab4ea622719a04867f51197ea9f9a470be3d2bd20b9f0e8c9ac8"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "1 Team",
+        "Junhao Shen",
+        "Mingqi Gao",
+        "Zishan Xu",
+        "Enjun Du",
+        "Zirong Chen",
+        "Xinye Li",
+        "Jinyang Huang",
+        "Zhanqiu Zhang",
+        "Yiwen Guo",
+        "Hong Cheng"
+      ],
+      "last_author": "Hong Cheng",
+      "authors_source": "https://huggingface.co/api/papers/2611.37375",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.200026+08:00"
     },
     {
       "id": "2611.36564",
@@ -5567,7 +6994,20 @@
           "sha256": "728ead942f938baaf23e350de9630008bd63a45a6abce4a0c360c21b34484616"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Weichen Fan",
+        "Kairui Hu",
+        "Haiwen Diao",
+        "Siyuan Hu",
+        "Ziyi Wang",
+        "Ziqi Huang",
+        "Ziwei Liu"
+      ],
+      "last_author": "Ziwei Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.36564",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.227364+08:00"
     },
     {
       "id": "2611.36394",
@@ -5631,7 +7071,17 @@
           "sha256": "e6748a6c24fe0bd16e14f407445587f674665d924e0a7cb888cb13c0d7e03703"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Jim Yun-Jin Li",
+        "Benjamin Bogenberger",
+        "Niklas Schlüter",
+        "Angela P. Schoellig"
+      ],
+      "last_author": "Angela P. Schoellig",
+      "authors_source": "https://huggingface.co/api/papers/2611.36394",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.225429+08:00"
     },
     {
       "id": "2611.36361",
@@ -5695,7 +7145,20 @@
           "sha256": "e928b81fb4250f00c3124050b1a9bd2184402bbb3ff2b7381f13ab3aef3bb3b1"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Ruiqi Xie",
+        "Tianchen Zhao",
+        "Yiran Shi",
+        "Feng Gao",
+        "Chao Yu",
+        "Qingmin Liao",
+        "Yu Wang"
+      ],
+      "last_author": "Yu Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.36361",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.290055+08:00"
     },
     {
       "id": "2611.36327",
@@ -5759,7 +7222,27 @@
           "sha256": "1f666591f12904d71f3cc3f9c967b2e9f52312a227a7c583930abe4831492660"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Zihan Guo",
+        "Yuanyi Song",
+        "Yuan Yuan",
+        "Zicai Cui",
+        "Chenxi Zeng",
+        "Shuai Shao",
+        "Haoyuan Li",
+        "Qihang Cao",
+        "Zunnan Xu",
+        "Dongzhan Zhou",
+        "Ming Zhou",
+        "Jianghao Lin",
+        "Yang Li",
+        "Weinan Zhang"
+      ],
+      "last_author": "Weinan Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.36327",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.305461+08:00"
     },
     {
       "id": "2611.36203",
@@ -5823,7 +7306,21 @@
           "sha256": "1a07430e973d90bc166437f1df71ed3c22323fd8d3bcd0e9303931ce12a5663b"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Kerui Ren",
+        "Linning Xu",
+        "Tenghui Wang",
+        "Weipeng Zhong",
+        "Kaiwen Song",
+        "Mulin Yu",
+        "Tao Lu",
+        "Bo Dai"
+      ],
+      "last_author": "Bo Dai",
+      "authors_source": "https://huggingface.co/api/papers/2611.36203",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.304449+08:00"
     },
     {
       "id": "2611.35690",
@@ -5887,7 +7384,25 @@
           "sha256": "f080ce87cc69f2c9806335d26cef6b0cdd3748c9cdda53a6ef51d86effea2648"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Zerui Gong",
+        "Marina Barannikov",
+        "Zhonghua Wu",
+        "Shanshan Lu",
+        "Junjie Gao",
+        "Zhe Yang",
+        "Jinglin He",
+        "Quanzhou Li",
+        "Weijie Qiao",
+        "Qinyue Li",
+        "Qingyi Tao",
+        "Chen Change Loy"
+      ],
+      "last_author": "Chen Change Loy",
+      "authors_source": "https://huggingface.co/api/papers/2611.35690",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.365879+08:00"
     },
     {
       "id": "2611.35375",
@@ -5951,7 +7466,19 @@
           "sha256": "4df0b5990bb9c1ddde6cb6de31e98993712f4755c00cade03586ab441ed2adad"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Shoubin Yu",
+        "Daeun Lee",
+        "Zun Wang",
+        "Han Lin",
+        "Yue Zhang",
+        "Mohit Bansal"
+      ],
+      "last_author": "Mohit Bansal",
+      "authors_source": "https://huggingface.co/api/papers/2611.35375",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.395515+08:00"
     },
     {
       "id": "2611.35119",
@@ -6015,7 +7542,25 @@
           "sha256": "63ae0e04c32a52d90cda83d148dab67b5d8afa59f9ad9306f555ab91db2769c3"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Di Liu",
+        "Xuweiyi Chen",
+        "Cheng Zhang",
+        "Adam Harley",
+        "Zhao Dong",
+        "Tanner Schmidt",
+        "David Caruso",
+        "Pierre Moulon",
+        "Shugao Ma",
+        "Zezhou Cheng",
+        "Richard Newcombe",
+        "Jakob Julian Engel"
+      ],
+      "last_author": "Jakob Julian Engel",
+      "authors_source": "https://huggingface.co/api/papers/2611.35119",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.404254+08:00"
     },
     {
       "id": "2611.35081",
@@ -6079,7 +7624,28 @@
           "sha256": "7149ac876546eff3c322802feba5dc15794e07ab95b91d4fd5941ae477299164"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Mingxiao Li",
+        "Zhijian Shu",
+        "Wei Yin",
+        "Jiawei Xu",
+        "Mingkai Jia",
+        "Alan Liang",
+        "Zhizhou Zhong",
+        "Shiyao Li",
+        "Dongyue Lu",
+        "Liang Yue",
+        "Zeyuan Xu",
+        "Kaicheng Zhang",
+        "Xiao-Xiao Long",
+        "Lingdong Kong",
+        "Qian Zhang"
+      ],
+      "last_author": "Qian Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.35081",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.451817+08:00"
     },
     {
       "id": "2611.34043",
@@ -6143,7 +7709,26 @@
           "sha256": "9cdec7c2ba6df8a29f82ddf4899a45840f4a33fefc81d83eb93aed8fd5ed01be"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Kwunhang Wong",
+        "Yang Bai",
+        "Qingyang Bao",
+        "Liudi Yang",
+        "Chenzhi Liu",
+        "Jiehong Lin",
+        "Wei Huang",
+        "Lin Li",
+        "Ziyuan Liu",
+        "Yujie Yang",
+        "Gitta Kutyniok",
+        "Zhongrui Wang",
+        "Xiaojuan Qi"
+      ],
+      "last_author": "Xiaojuan Qi",
+      "authors_source": "https://huggingface.co/api/papers/2611.34043",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.469149+08:00"
     },
     {
       "id": "2611.33560",
@@ -6207,7 +7792,18 @@
           "sha256": "b16faf8809fc759f58f053bff3cb3b0536f55e35fd921aae6630bad8fe0f779b"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Wenfang Sun",
+        "Jianghao Deng",
+        "Wenzhe Yin",
+        "Yingjun Du",
+        "Cees G. M. Snoek"
+      ],
+      "last_author": "Cees G. M. Snoek",
+      "authors_source": "https://huggingface.co/api/papers/2611.33560",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.489180+08:00"
     },
     {
       "id": "2611.32016",
@@ -6271,7 +7867,24 @@
           "sha256": "265f8bbc12da93345ced435fa30d5fc4ec96a9ac4907e8c9de2ee37fb060f818"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Liyang Li",
+        "Mingyu Liu",
+        "Xiaoman Li",
+        "Zhiyue Zhao",
+        "Jin-Chuan Shi",
+        "Canyu Zhao",
+        "Haokai Zhang",
+        "Jinyuan Tian",
+        "Linhao Zhong",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "last_author": "Chunhua Shen",
+      "authors_source": "https://huggingface.co/api/papers/2611.32016",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.523781+08:00"
     },
     {
       "id": "2611.31740",
@@ -6335,7 +7948,17 @@
           "sha256": "b10055e954a54ba67d9abcc4b61de3e4b6dc310277dfb240689bb5ab78ddc0be"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Shaolong Li",
+        "Hongze Fu",
+        "Joyce Chai",
+        "Yinpei Dai"
+      ],
+      "last_author": "Yinpei Dai",
+      "authors_source": "https://huggingface.co/api/papers/2611.31740",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.552675+08:00"
     },
     {
       "id": "2611.29912",
@@ -6399,7 +8022,21 @@
           "sha256": "897f5205b780e0138885725a54308855816d60a36767633a8c49a4fbcded05cd"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Jiarui Guo",
+        "Jinkai Zhang",
+        "Yuanhong Yu",
+        "Yongchen Zai",
+        "Futang Zhu",
+        "Ruizhen Hu",
+        "Sida Peng",
+        "Xiaowei Zhou"
+      ],
+      "last_author": "Xiaowei Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.29912",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.566886+08:00"
     },
     {
       "id": "2611.03850",
@@ -6463,7 +8100,24 @@
           "sha256": "8509334a3013e3cbb431aaa54dcf9a8316672ec96c73f6a1b5aa059ee026d67c"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Deng-Ke Wu",
+        "Yifan Jin",
+        "Yida Yang",
+        "Lei Qian",
+        "Zhaoye Zhou",
+        "Hongru Zhang",
+        "Kai Ye",
+        "Shuyuan Hu",
+        "Yiran Mao",
+        "Zewei Ye",
+        "Bo Zhao"
+      ],
+      "last_author": "Bo Zhao",
+      "authors_source": "https://huggingface.co/api/papers/2611.03850",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.603005+08:00"
     },
     {
       "id": "2611.32238",
@@ -6527,7 +8181,19 @@
           "sha256": "f49f1be0d9684a61858abb7dd8e2e781950d6028ee9142c9d6562f8168ca32b7"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Kaipeng Fang",
+        "Yuhao Wang",
+        "Ji Zhang",
+        "Yunsong Zhou",
+        "Jingkuan Song",
+        "Lianli Gao"
+      ],
+      "last_author": "Lianli Gao",
+      "authors_source": "https://huggingface.co/api/papers/2611.32238",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.623876+08:00"
     },
     {
       "id": "2611.34849",
@@ -6591,7 +8257,26 @@
           "sha256": "e342d4e4af6582663171493dab5cab9b26008159d54c4e412bb78ecdcf023114"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Yongchang Zhang",
+        "Jie Huang",
+        "Yunhe Ni",
+        "Ningyu Zhou",
+        "Guangyu Zhao",
+        "Ruixun Liu",
+        "Rui Huang",
+        "Yidi Wu",
+        "TianZe Zhang",
+        "Zixiang Jiang",
+        "Xiang Li",
+        "Kevin Shen",
+        "Yiwu Zhong"
+      ],
+      "last_author": "Yiwu Zhong",
+      "authors_source": "https://huggingface.co/api/papers/2611.34849",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.645194+08:00"
     },
     {
       "id": "2611.34811",
@@ -6607,20 +8292,20 @@
       "model": "claude-opus-5-5-medium",
       "summary": "HOG-WAM 在 FastWAM 这类\"世界-动作模型\"上，训练时额外加一个只在训练中使用的 HOG DiT 分支，让它通过非对称注意力读取 RGB 特征、去预测**未来帧的方向梯度直方图（HOG）**。这个确定性的结构监督会反向塑造控制所用的 RGB 表征；推理时整个分支直接删除，架构和参数量都不变。效果上，抗噪声这一项提升最明显：RoboTwin 混合噪声下 78.86%→82.86%，LIBERO Plus 传感器噪声下 74.14%→78.89%。真机 Franka 上的增益更大，平均成功率无噪 40%→59%、有噪 17%→24%。",
       "downloads": {
-        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34811_slides.pdf?v=1fc76ce37e39e5e0",
-        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-11/2611.34811_slides.f006fdc534e132f4.pptx"
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34811_slides.pdf?v=b4b74e4b8b97e7ee",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-11/2611.34811_slides.d96e73a1422bad1a.pptx"
       },
       "summary_en": "HOG-WAM builds on \"world-action models\" such as FastWAM by adding, during training, an extra HOG DiT branch used only in training, which reads RGB features via asymmetric attention to predict the **histogram of oriented gradients (HOG) of future frames**. This deterministic structural supervision in turn shapes the RGB representation used for control; at inference the entire branch is removed outright, leaving the architecture and parameter count unchanged. In terms of results, the improvement is most pronounced in noise robustness: 78.86%->82.86% under RoboTwin mixed noise, and 74.14%->78.89% under LIBERO Plus sensor noise. The gains are larger on a real Franka robot, where average success rate rises from 40%->59% without noise and from 17%->24% with noise.",
       "summary_en_source": "d55d6653e6182aa9a4a90ae63a7a4a2484939a3017b5cc8e1b6241fbfca072f6",
       "code_url": "https://github.com/iPPLab/HOG-WAM",
       "code_checked_at": "2026-12-09",
-      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34811_slides.en.pdf?v=4995c844b69ea333",
-      "slides_en_source": "f006fdc534e132f4309a325d23a4decf7e17a4ecee692a0cd7edaaa699077428",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34811_slides.en.pdf?v=def22c9d0f8bbf16",
+      "slides_en_source": "d96e73a1422bad1afd7f46e1b30a980be580af138f1bf3a648dc7f6be2ce9d38",
       "slides_en_revision": null,
       "slides_en_version": "text-only-v1",
       "downloads_en": {
-        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34811_slides.en.pdf?v=4995c844b69ea333",
-        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-11/2611.34811_slides.en.e318499baf886fe9.pptx"
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34811_slides.en.pdf?v=def22c9d0f8bbf16",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-11/2611.34811_slides.en.3363655a5184766d.pptx"
       },
       "pdf_archive": {
         "owner": "bjipppp",
@@ -6628,34 +8313,55 @@
         "zh": {
           "repository": "paper-pdfs-2026-11",
           "file": "pdfs/2611.34811_slides.pdf",
-          "bytes": 1150960,
-          "sha256": "1fc76ce37e39e5e0ecc2a9a52b38cfda06703e68667478c89a7e927f3bbe0cc8"
+          "bytes": 948619,
+          "sha256": "b4b74e4b8b97e7ee5d3fb3e25bc3253a53294fdf9847bc24e59a9317cbcbfaf3"
         },
         "en": {
           "repository": "paper-pdfs-2026-11",
           "file": "pdfs/2611.34811_slides.en.pdf",
-          "bytes": 932483,
-          "sha256": "4995c844b69ea3331234f4a9118210cd150b507829004a1a97eb9705a6ec6b6a"
+          "bytes": 741558,
+          "sha256": "def22c9d0f8bbf16e57f52a553a4c4d5112ac1c49e280b0d83fd140c44d4951e"
         }
       },
-      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34811_slides.pdf?v=1fc76ce37e39e5e0",
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.34811_slides.pdf?v=b4b74e4b8b97e7ee",
       "pptx_archive": {
         "owner": "bjipppp",
         "repository": "paper-slide-sources",
         "zh": {
           "tag": "slides-2026-11",
-          "file": "2611.34811_slides.f006fdc534e132f4.pptx",
-          "bytes": 1214221,
-          "sha256": "f006fdc534e132f4309a325d23a4decf7e17a4ecee692a0cd7edaaa699077428"
+          "file": "2611.34811_slides.d96e73a1422bad1a.pptx",
+          "bytes": 1213612,
+          "sha256": "d96e73a1422bad1afd7f46e1b30a980be580af138f1bf3a648dc7f6be2ce9d38"
         },
         "en": {
           "tag": "slides-2026-11",
-          "file": "2611.34811_slides.en.e318499baf886fe9.pptx",
-          "bytes": 1212115,
-          "sha256": "e318499baf886fe9b9916028ed043c870faaaf53ab60d53a08a3ab686ff13747"
+          "file": "2611.34811_slides.en.3363655a5184766d.pptx",
+          "bytes": 1211526,
+          "sha256": "3363655a5184766d00d190a4b47f65fe42647f7353a356bffdab425e43620716"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Boxuan Dong",
+        "Yupeng Qian",
+        "Ying Wu",
+        "Heshuai Li",
+        "Junhao Tan",
+        "Zhenxiong Tan",
+        "Weijia Wu",
+        "Weihao Yu"
+      ],
+      "last_author": "Weihao Yu",
+      "authors_source": "https://huggingface.co/api/papers/2611.34811",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.671968+08:00",
+      "author_presentation_policy": {
+        "version": "contributions-v1",
+        "last_author": "Weihao Yu",
+        "origin": "reviewed-text-recovery",
+        "zh_sha256": "d96e73a1422bad1afd7f46e1b30a980be580af138f1bf3a648dc7f6be2ce9d38",
+        "en_sha256": "3363655a5184766d00d190a4b47f65fe42647f7353a356bffdab425e43620716"
+      }
     },
     {
       "id": "2611.34750",
@@ -6719,7 +8425,21 @@
           "sha256": "c08f943991e36e48b82e9e146e812e1b044443b62c58b17bb27cb33e99f3e935"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Xiang Li",
+        "Hongyu Zhou",
+        "Ya-Li Li",
+        "Tao Li",
+        "Rui Zhang",
+        "Junjie Lai",
+        "Weihua Zhang",
+        "Shengjin Wang"
+      ],
+      "last_author": "Shengjin Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.34750",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.700529+08:00"
     },
     {
       "id": "2611.34675",
@@ -6783,7 +8503,25 @@
           "sha256": "4d31b70b7ff48527ad51cc42f498461c57bfc9cdc65f5fcb90d710d7878f6c3b"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Chenzhi Liu",
+        "Jiehong Lin",
+        "Wei Huang",
+        "Xuzhao Huang",
+        "Haoyuan Li",
+        "Yang Zhang",
+        "Junchao Huang",
+        "Chenyeyang Cai",
+        "Bo Wang",
+        "Kazuhiro Kosuge",
+        "Zhongrui Wang",
+        "Xiaojuan Qi"
+      ],
+      "last_author": "Xiaojuan Qi",
+      "authors_source": "https://huggingface.co/api/papers/2611.34675",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.721179+08:00"
     },
     {
       "id": "2611.34671",
@@ -6847,7 +8585,19 @@
           "sha256": "4e03d76a7f93f3fc548d039987e91ee3489a0e688c43acd33b409b60bcfd6c4b"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Ruixiang Wang",
+        "Xinyue Yao",
+        "Xuanning Zhou",
+        "Yueci Deng",
+        "Yongyi Su",
+        "Kui Jia"
+      ],
+      "last_author": "Kui Jia",
+      "authors_source": "https://huggingface.co/api/papers/2611.34671",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.753861+08:00"
     },
     {
       "id": "2611.34347",
@@ -6911,7 +8661,24 @@
           "sha256": "bcb481dbe24fa82381cd7a5a50a19badd049dddcb91a3d8c64fc60ee1ce9dcca"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Yuchen Zhou",
+        "Hongsheng Wu",
+        "Jiayu Tang",
+        "Yunxuan Mao",
+        "Hanjing Ye",
+        "Shenghao Zhang",
+        "Jing Tang",
+        "Chun-Kai Fan",
+        "Yufei Huang",
+        "Yonggen Ling",
+        "He Zhang"
+      ],
+      "last_author": "He Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.34347",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.788512+08:00"
     },
     {
       "id": "2611.33925",
@@ -6975,7 +8742,23 @@
           "sha256": "d941608e19cc13eabc1b8161c60c201391f7705cc5a3b6bfc8226abbe40e2925"
         }
       },
-      "slide_count": 13
+      "slide_count": 13,
+      "authors": [
+        "Zhiyue Zhao",
+        "Mingyu Liu",
+        "Bolin Zhang",
+        "Liyang Li",
+        "Guangyu Huang",
+        "Canyu Zhao",
+        "Jinchuan Shi",
+        "Haokai Zhang",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "last_author": "Chunhua Shen",
+      "authors_source": "https://huggingface.co/api/papers/2611.33925",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.805615+08:00"
     },
     {
       "id": "2611.33922",
@@ -7039,7 +8822,17 @@
           "sha256": "0ff10ad8b6c4be5b2740909da9c45c7a43c64b4b3a5f7472695041b9bf6002fc"
         }
       },
-      "slide_count": 13
+      "slide_count": 13,
+      "authors": [
+        "Lisiyu Pan",
+        "Ting Huang",
+        "Zeyu Zhang",
+        "Hao Tang"
+      ],
+      "last_author": "Hao Tang",
+      "authors_source": "https://huggingface.co/api/papers/2611.33922",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.824274+08:00"
     },
     {
       "id": "2611.33915",
@@ -7103,7 +8896,29 @@
           "sha256": "23fc5da3c28c7241cafc55cd176a721f1d7ce6274340c7fcf6575bede9b21359"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Zeyang Guan",
+        "Qihao Zhao",
+        "Rui Gong",
+        "Zhang Haitian",
+        "Yalun Dai",
+        "Yangyu Huang",
+        "Lingao Xiao",
+        "Haozhe Du",
+        "Xuehui Yu",
+        "Ye Lu",
+        "Jianjun Gao",
+        "Ruoyu Wang",
+        "Haowen Bai",
+        "Hao Li",
+        "Scarlett Li",
+        "Kim-Hui Yap"
+      ],
+      "last_author": "Kim-Hui Yap",
+      "authors_source": "https://huggingface.co/api/papers/2611.33915",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.876578+08:00"
     },
     {
       "id": "2611.33579",
@@ -7167,7 +8982,19 @@
           "sha256": "e72ed55a52b1a0861f893e75f27a68c2ef0f016ef4bbe707cd38b3b6cd7ee135"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Wongyun Yu",
+        "Honggeun Kim",
+        "Donguk Lee",
+        "Minchan Kim",
+        "Kyoung Whan Choe",
+        "Minsu Cho"
+      ],
+      "last_author": "Minsu Cho",
+      "authors_source": "https://huggingface.co/api/papers/2611.33579",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.901250+08:00"
     },
     {
       "id": "2611.33144",
@@ -7231,7 +9058,33 @@
           "sha256": "3548d34ee5190f6f71bd85fefdd86142c3769adb696f62f23e1f9876331d3bde"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Feixiang Ruan",
+        "Guodong Lv",
+        "Kewei Zhang",
+        "Wenbo Huang",
+        "Yintianrun Zhang",
+        "Qiang Wang",
+        "Ruiyang Si",
+        "Shunyu Yang",
+        "Shulong Jiang",
+        "Weicheng Duan",
+        "Rui Ni",
+        "Jianxin Bi",
+        "Lekai Wang",
+        "Yuze Fan",
+        "Haobo Li",
+        "Zeliang Fu",
+        "Jiankun Zhang",
+        "Duomin Wang",
+        "Enze Xie",
+        "Daquan Zhou"
+      ],
+      "last_author": "Daquan Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.33144",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.902331+08:00"
     },
     {
       "id": "2611.33143",
@@ -7295,7 +9148,23 @@
           "sha256": "89ae6229cf9c25301bf6fb7773733dd124a037218c5f2b73a2d152b117c45340"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Xingjian Ran",
+        "Xiaoye Mo",
+        "Sihao Liu",
+        "Li Luo",
+        "Taiqiang Wu",
+        "Ji Zhao",
+        "Wenqi Shao",
+        "Hongyang Li",
+        "Jiaqi Wang",
+        "Bo Dai"
+      ],
+      "last_author": "Bo Dai",
+      "authors_source": "https://huggingface.co/api/papers/2611.33143",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.958278+08:00"
     },
     {
       "id": "2611.32786",
@@ -7359,7 +9228,19 @@
           "sha256": "26513a73591837634e07198e1f1df66954ba2a14b02221f6976f225151f1041b"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Tingting Liao",
+        "Mingjia Huo",
+        "Hao Li",
+        "Zhengzhong Liu",
+        "Eric P. Xing",
+        "Guangyi Liu"
+      ],
+      "last_author": "Guangyi Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.32786",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.981208+08:00"
     },
     {
       "id": "2611.32473",
@@ -7423,7 +9304,17 @@
           "sha256": "9e949c2613921b5c5a4e2fda72186fe0f96d22fe0710c8ef20cab372ee73a17b"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Zhilu Zhang",
+        "Xiaoyu Liu",
+        "Wenxi Liu",
+        "Shengfeng He"
+      ],
+      "last_author": "Shengfeng He",
+      "authors_source": "https://huggingface.co/api/papers/2611.32473",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:13.977292+08:00"
     },
     {
       "id": "2611.32335",
@@ -7487,7 +9378,24 @@
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.32335_slides.en.pdf?v=15b30b64c0ee4be4",
       "slides_en_source": "8b362ba948fe2eb2b1189cc0cfa710d68dc00411d764c906ff4f0d8ad130dafa",
       "slides_en_revision": null,
-      "slides_en_version": "text-only-v1"
+      "slides_en_version": "text-only-v1",
+      "authors": [
+        "Weicong Zhang",
+        "Yuan Huang",
+        "Yu Zheng",
+        "Lin Chenxiao",
+        "Yingying Li",
+        "Lilong Fan",
+        "Liangdong Zhuang",
+        "Yufan Chen",
+        "Ruiping Liu",
+        "Junwei Zheng",
+        "Jiaming Zhang"
+      ],
+      "last_author": "Jiaming Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.32335",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.036744+08:00"
     },
     {
       "id": "2611.29969",
@@ -7551,7 +9459,17 @@
           "sha256": "ba655b00daebeff985da62be02199f3c5e8fb62d5776fdfbba0fcdef0be5508a"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Xiaoqian Hu",
+        "Ruihong Qiu",
+        "Yanran Tang",
+        "Sen Wang"
+      ],
+      "last_author": "Sen Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.29969",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.063818+08:00"
     },
     {
       "id": "2611.28732",
@@ -7615,7 +9533,23 @@
           "sha256": "8ccd25de0d8d4040ef525e72fc6c7b28e931d84bc5e9421f38f82c0da7ccd86e"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Chendong Xiang",
+        "Chengwen Zhang",
+        "Ruowen Zhao",
+        "Zeyuan Wang",
+        "Shuhe Huang",
+        "Rongxu Cui",
+        "Min Zhao",
+        "Fan Bao",
+        "Hengkai Tan",
+        "Jun Zhu"
+      ],
+      "last_author": "Jun Zhu",
+      "authors_source": "https://huggingface.co/api/papers/2611.28732",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.072056+08:00"
     },
     {
       "id": "2611.33010",
@@ -7631,20 +9565,20 @@
       "model": "claude-opus-5-5-medium",
       "summary": "RoboDojo-Mirror只给场景加镜子，5种机器人操作策略成功率全部下降，平均降10.8–56.7个百分点；哑光面板对照显示多数失败与碰撞无关，而是把倒影当目标或定位错真实物体，真机亦然。",
       "downloads": {
-        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.33010_slides.pdf?v=7334424657218e76",
-        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-11/2611.33010_slides.a6e8a650f1504fa5.pptx"
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.33010_slides.pdf?v=2a45f6ba441a349e",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-11/2611.33010_slides.df5a19415b072072.pptx"
       },
       "summary_en": "RoboDojo-Mirror only adds a mirror to the scene, yet the success rates of all 5 robot manipulation policies drop, with average decreases of 10.8-56.7 percentage points; a matte-panel control shows that most failures are unrelated to collisions and instead come from treating the reflection as the target or mislocalizing the real object, and the same holds on real robots.",
       "summary_en_source": "37887be521bb69648070d18882712cae65af20d24bfbf258cd14e8e1d0df7b82",
       "code_url": "https://github.com/iPPLab/robodojo-mirror",
       "code_checked_at": "2026-12-09",
-      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.33010_slides.en.pdf?v=df0c4a38b763fac2",
-      "slides_en_source": "a6e8a650f1504fa5c2eff248b8bb8158fe4cf280013274badfc82bbadaedf75b",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.33010_slides.en.pdf?v=c6e71794feda153f",
+      "slides_en_source": "df5a19415b07207241b7d2daa3e3a3e12e0347b30da07b03fd3ea5ea1728ce8d",
       "slides_en_revision": null,
       "slides_en_version": "text-only-v1",
       "downloads_en": {
-        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.33010_slides.en.pdf?v=df0c4a38b763fac2",
-        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-11/2611.33010_slides.en.b08e8be98f70408c.pptx"
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.33010_slides.en.pdf?v=c6e71794feda153f",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-11/2611.33010_slides.en.f247220c622d6b23.pptx"
       },
       "pdf_archive": {
         "owner": "bjipppp",
@@ -7652,34 +9586,55 @@
         "zh": {
           "repository": "paper-pdfs-2026-11",
           "file": "pdfs/2611.33010_slides.pdf",
-          "bytes": 1637530,
-          "sha256": "7334424657218e76edbe16eed4bacac1696f60e7fb19824ed0f58c9f0ee439c3"
+          "bytes": 1470106,
+          "sha256": "2a45f6ba441a349edff3682e5635d743b7385d2b9474a9901881515b83766643"
         },
         "en": {
           "repository": "paper-pdfs-2026-11",
           "file": "pdfs/2611.33010_slides.en.pdf",
-          "bytes": 1431180,
-          "sha256": "df0c4a38b763fac2b8618eabdb7a99bb446e8fdcc3bf064ae279218ea200b993"
+          "bytes": 1272003,
+          "sha256": "c6e71794feda153f512e59dfef910b9ba97649de7152d28319408bcf10a53746"
         }
       },
-      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.33010_slides.pdf?v=7334424657218e76",
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.33010_slides.pdf?v=2a45f6ba441a349e",
       "pptx_archive": {
         "owner": "bjipppp",
         "repository": "paper-slide-sources",
         "zh": {
           "tag": "slides-2026-11",
-          "file": "2611.33010_slides.a6e8a650f1504fa5.pptx",
-          "bytes": 4398318,
-          "sha256": "a6e8a650f1504fa5c2eff248b8bb8158fe4cf280013274badfc82bbadaedf75b"
+          "file": "2611.33010_slides.df5a19415b072072.pptx",
+          "bytes": 4398065,
+          "sha256": "df5a19415b07207241b7d2daa3e3a3e12e0347b30da07b03fd3ea5ea1728ce8d"
         },
         "en": {
           "tag": "slides-2026-11",
-          "file": "2611.33010_slides.en.b08e8be98f70408c.pptx",
-          "bytes": 4396257,
-          "sha256": "b08e8be98f70408c8e22c5ce51cd8bc16b6d4fb97be5a5439154c0ec03f43598"
+          "file": "2611.33010_slides.en.f247220c622d6b23.pptx",
+          "bytes": 4396032,
+          "sha256": "f247220c622d6b2313bf587a25fbf4de29a968f26837a93c11b1bf4895b923af"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Xuanchen Liu",
+        "Hejun Zhang",
+        "Boxuan Dong",
+        "Ying Wu",
+        "Heshuai Li",
+        "Wen Gao",
+        "Yonghong Tian",
+        "Weihao Yu"
+      ],
+      "last_author": "Weihao Yu",
+      "authors_source": "https://huggingface.co/api/papers/2611.33010",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.116632+08:00",
+      "author_presentation_policy": {
+        "version": "contributions-v1",
+        "last_author": "Weihao Yu",
+        "origin": "reviewed-text-recovery",
+        "zh_sha256": "df5a19415b07207241b7d2daa3e3a3e12e0347b30da07b03fd3ea5ea1728ce8d",
+        "en_sha256": "f247220c622d6b2313bf587a25fbf4de29a968f26837a93c11b1bf4895b923af"
+      }
     },
     {
       "id": "2611.32649",
@@ -7743,7 +9698,23 @@
           "sha256": "62520eca0f1a5376f431bdea164afe4182e7f6d9e6b115139c7b0d4029f04a62"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Qingle Liu",
+        "Jieming Li",
+        "Pei-lin Li",
+        "Shenghan Zheng",
+        "Ruize Yang",
+        "Sunqi Fan",
+        "Deyao Hong",
+        "Huan-ang Gao",
+        "Meng-Hao Guo",
+        "Shuojin Yang"
+      ],
+      "last_author": "Shuojin Yang",
+      "authors_source": "https://huggingface.co/api/papers/2611.32649",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.137619+08:00"
     },
     {
       "id": "2611.32639",
@@ -7807,7 +9778,22 @@
           "sha256": "e72d11131ed3f828af4d6bb47c2ce1b04717d3bc2d15f0ab587534b57adcdafe"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Haoyuan Li",
+        "Wei Huang",
+        "Jiehong Lin",
+        "Shengrong Zhang",
+        "Chenzhi Liu",
+        "Shengchao Zhou",
+        "Hehe Fan",
+        "Xiaojuan Qi",
+        "Yi Yang"
+      ],
+      "last_author": "Yi Yang",
+      "authors_source": "https://huggingface.co/api/papers/2611.32639",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.145498+08:00"
     },
     {
       "id": "2611.32351",
@@ -7871,7 +9857,23 @@
           "sha256": "637cb17ede6c7c1bbc1f1c11d6b20d4a91018cc7f6a04cc192b6bd79402a4432"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Jiayu Tang",
+        "Yuchen Zhou",
+        "Hongsheng Wu",
+        "Hanjing Ye",
+        "Ke Huang",
+        "Cheng Wang",
+        "Yuqin Dai",
+        "Yufei Huang",
+        "Yonggen Ling",
+        "Chao Gou"
+      ],
+      "last_author": "Chao Gou",
+      "authors_source": "https://huggingface.co/api/papers/2611.32351",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.205209+08:00"
     },
     {
       "id": "2611.32094",
@@ -7935,7 +9937,19 @@
           "sha256": "bd2bed0ea6f3fc7b9854b424e022606b915526c15647f76f8ce0278466e6e07e"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "Yang Bai",
+        "Yingzhi Xia",
+        "Ling Lin",
+        "Jun Cheng",
+        "Lin Fu",
+        "Huazhu Fu"
+      ],
+      "last_author": "Huazhu Fu",
+      "authors_source": "https://huggingface.co/api/papers/2611.32094",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.232445+08:00"
     },
     {
       "id": "2611.31205",
@@ -7999,7 +10013,19 @@
           "sha256": "443e79b1eb00627f49bc89bf2afecffae78183311a188f65433c7959a516fad7"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Zexin He",
+        "Rui Li",
+        "Yushi Lan",
+        "Chengkai Jin",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "last_author": "Xingang Pan",
+      "authors_source": "https://huggingface.co/api/papers/2611.31205",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.238280+08:00"
     },
     {
       "id": "2611.30963",
@@ -8063,7 +10089,26 @@
           "sha256": "8b99fa2a4737a318b0802e543cf666a8edd7dd6f5f91ec6b42f07659d6ca2d88"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Mishuo Han",
+        "Zhixuan Liang",
+        "Zhaoyuan Wan",
+        "Wendi Chen",
+        "Jiarui Chen",
+        "Xinkai Wang",
+        "Yue Ma",
+        "Yu Zhou",
+        "Junting Chen",
+        "Yao Mu",
+        "Jun Lv",
+        "Chuan Wen",
+        "Cewu Lu"
+      ],
+      "last_author": "Cewu Lu",
+      "authors_source": "https://huggingface.co/api/papers/2611.30963",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.279986+08:00"
     },
     {
       "id": "2611.30149",
@@ -8127,7 +10172,21 @@
           "sha256": "b48f1b1f7ee877bb788048897f31bd51bf8c5e0cca5c662eaeb4e7568b9eeffe"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Tianle Zeng",
+        "Hanjing Ye",
+        "Bingyi Xia",
+        "Yuchen Zhou",
+        "Zibo Zhang",
+        "Yufei Huang",
+        "Yonggen Ling",
+        "Hong Zhang"
+      ],
+      "last_author": "Hong Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.30149",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.308353+08:00"
     },
     {
       "id": "2611.28649",
@@ -8191,7 +10250,28 @@
           "sha256": "37e8faab8e3b0e1d067ac4fa3506825334cf4194582c65fbf434f0bf138d62e4"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Muxin Fu",
+        "Peike Yu",
+        "Guibin Zhang",
+        "Wenrui Zhou",
+        "Runze Liu",
+        "Lang Feng",
+        "Fuchao Yang",
+        "Feng Chen",
+        "Yixuan Li",
+        "Mengao Zhang",
+        "Shiying Zhang",
+        "Wen Shen",
+        "Ling Pan",
+        "Shuicheng Yan",
+        "Bo An"
+      ],
+      "last_author": "Bo An",
+      "authors_source": "https://huggingface.co/api/papers/2611.28649",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.313046+08:00"
     },
     {
       "id": "2611.25946",
@@ -8255,7 +10335,21 @@
           "sha256": "cf075004a653a4bfbd162d6b2e7957d0afcb2642a8cfb801dc2c089742386171"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Dong An",
+        "Tianyu Liu",
+        "Haoran Ding",
+        "Wen Yang",
+        "Anqing Duan",
+        "Zhengzhong Liu",
+        "Eric P. Xing",
+        "Guangyi Liu"
+      ],
+      "last_author": "Guangyi Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.25946",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.360748+08:00"
     },
     {
       "id": "2611.25595",
@@ -8319,7 +10413,18 @@
           "sha256": "75698488d1924e7230ad8b25f0875d409c0b7d4b3927b220eaf8ab6005502388"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Anh Dao",
+        "Xinxin Liu",
+        "Hang Yu",
+        "Jeffrey A Chan Santiago",
+        "Yuzhang Shang"
+      ],
+      "last_author": "Yuzhang Shang",
+      "authors_source": "https://huggingface.co/api/papers/2611.25595",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.380297+08:00"
     },
     {
       "id": "2611.31201",
@@ -8383,7 +10488,28 @@
           "sha256": "4f33d3578ca19d0fac9dff1d41c7d44f0d0ecd289bd3b0b8ad703848066e432c"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Xiao-Ming Wu",
+        "Kang Liao",
+        "Yuexiao Ma",
+        "Taolin Zhang",
+        "Mingqian Zhou",
+        "Nuo Chen",
+        "Ziming Li",
+        "Yihang Luo",
+        "Rui Li",
+        "Zhonghua Wu",
+        "Tianyu Xie",
+        "Xiawu Zheng",
+        "Zhongang Cai",
+        "Zhi Hou",
+        "Chen Change Loy"
+      ],
+      "last_author": "Chen Change Loy",
+      "authors_source": "https://huggingface.co/api/papers/2611.31201",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.389131+08:00"
     },
     {
       "id": "2611.31126",
@@ -8447,7 +10573,19 @@
           "sha256": "6e47fe538bd57a9235c51f303a9720a01215495ee65511ab9bda2d1544d9f8c5"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Zien Wang",
+        "Yuhao Pan",
+        "Yunfeng Fan",
+        "Nan Cheng",
+        "Xin Xia",
+        "Wenchao Xu"
+      ],
+      "last_author": "Wenchao Xu",
+      "authors_source": "https://huggingface.co/api/papers/2611.31126",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.454808+08:00"
     },
     {
       "id": "2611.31115",
@@ -8511,7 +10649,24 @@
           "sha256": "30dcf681dc5f50411ea48751321ac4c4e66f6af792da32128182950802b2f5ed"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Yanzhe Chen",
+        "Zhijun Cao",
+        "Zechen Bai",
+        "Wenzheng Zeng",
+        "Kevin Yuchen Ma",
+        "Yiqi Lin",
+        "Guoqiang Liang",
+        "Xiaokang Liu",
+        "Ke Sun",
+        "Kevin Qinghong Lin",
+        "Mike Zheng Shou"
+      ],
+      "last_author": "Mike Zheng Shou",
+      "authors_source": "https://huggingface.co/api/papers/2611.31115",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.459851+08:00"
     },
     {
       "id": "2611.31053",
@@ -8575,7 +10730,22 @@
           "sha256": "f297b71050c9807decc659d9d623b8aded62270af80f2c5363a0ec33a3e3cc23"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Yicheng Xu",
+        "Wencan Jiang",
+        "Zihao Zhu",
+        "Keru Zhou",
+        "Chang Zhou",
+        "Li Liu",
+        "Maoqing Yao",
+        "Yong Liu",
+        "Jiangning Zhang"
+      ],
+      "last_author": "Jiangning Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.31053",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.471505+08:00"
     },
     {
       "id": "2611.30989",
@@ -8639,7 +10809,16 @@
           "sha256": "9aa9b0c2883552247c4154373b28249eaf94491673fa2cc1aa821170ea7e8559"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Xinyang Zhou",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "last_author": "Xinchao Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.30989",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.535247+08:00"
     },
     {
       "id": "2611.30900",
@@ -8703,7 +10882,19 @@
           "sha256": "a222b745f88bff3f475388077499e8ae590a4550c741809b9e600c5e565acf9c"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Anh Dao",
+        "Quan-Dung Pham",
+        "Danh Vinh Le",
+        "Tuyen Pham Le",
+        "Quan Nguyen",
+        "Yuzhang Shang"
+      ],
+      "last_author": "Yuzhang Shang",
+      "authors_source": "https://huggingface.co/api/papers/2611.30900",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.549235+08:00"
     },
     {
       "id": "2611.30898",
@@ -8767,7 +10958,23 @@
           "sha256": "a0a094cdf25106b96bcd03bf8ab4b1a228459363687b8f623eaa02eb4ee2f844"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Qinyue Li",
+        "Weijie Qiao",
+        "Qingyi Tao",
+        "Zerui Gong",
+        "Zhe Yang",
+        "Quanzhou Li",
+        "Taolin Zhang",
+        "Jinglin He",
+        "Zhonghua Wu",
+        "Chen Change Loy"
+      ],
+      "last_author": "Chen Change Loy",
+      "authors_source": "https://huggingface.co/api/papers/2611.30898",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.555912+08:00"
     },
     {
       "id": "2611.30813",
@@ -8831,7 +11038,29 @@
           "sha256": "23b4b6a34694daf4a27fde34246fd6aadef0141c9c3992597f1950fefc4422dc"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Qiwei Liang",
+        "Zhengtu Liang",
+        "Minghao Lai",
+        "Yikeng Chen",
+        "Yiming Wang",
+        "Boyang Cai",
+        "Yuetong Fang",
+        "Taowen Wang",
+        "Baiqiao Yin",
+        "Tianxing Chen",
+        "Yue Chen",
+        "Jiaming Liang",
+        "Guangyu Chen",
+        "Shaolong Zhu",
+        "Daolin Ma",
+        "Renjing Xu"
+      ],
+      "last_author": "Renjing Xu",
+      "authors_source": "https://huggingface.co/api/papers/2611.30813",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.611176+08:00"
     },
     {
       "id": "2611.30637",
@@ -8895,7 +11124,18 @@
           "sha256": "4c856e84c51015dc0daa4bef7d3b0ae44bed88f5551314aade148d6c8d4f3d5e"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Hiroaki Honda",
+        "Koya Sakamoto",
+        "Shu Morikuni",
+        "Yusuke Iwasawa",
+        "Taiki Miyanishi"
+      ],
+      "last_author": "Taiki Miyanishi",
+      "authors_source": "https://huggingface.co/api/papers/2611.30637",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.627463+08:00"
     },
     {
       "id": "2611.30597",
@@ -8959,7 +11199,24 @@
           "sha256": "76c4d211c6a0a683e8b11b050694213f114805d12b772f4dc1c477bfb5b025c1"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Yuxi Wang",
+        "Yufei Liu",
+        "Chengkai Jin",
+        "Qingyue Chen",
+        "Wenqi Ouyang",
+        "Tianyi Wei",
+        "Kerui Ren",
+        "Siyuan Huang",
+        "Zhiqi Shen",
+        "Hongsheng Li",
+        "Xingang Pan"
+      ],
+      "last_author": "Xingang Pan",
+      "authors_source": "https://huggingface.co/api/papers/2611.30597",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.632951+08:00"
     },
     {
       "id": "2611.30573",
@@ -9023,7 +11280,23 @@
           "sha256": "6bdaaf6cb10b5d276dd84172d79df49ac85259d1813dbd2a8517a524c58db315"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "authors": [
+        "ZiAn Wang",
+        "Tianyi Wang",
+        "Zhihao Chen",
+        "Manni Cui",
+        "Junkai Chen",
+        "ZhiJin Chen",
+        "Ruiqi Liu",
+        "Junfei Wu",
+        "Huanyu Zhang",
+        "Shu Wu"
+      ],
+      "last_author": "Shu Wu",
+      "authors_source": "https://huggingface.co/api/papers/2611.30573",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.713715+08:00"
     },
     {
       "id": "2611.30495",
@@ -9087,7 +11360,19 @@
           "sha256": "aacab90a3e2ab64e45e8a103a24a731b88988f2c90aa3431743cb79a4d6b90a2"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Haoran Zhang",
+        "Haokai Ding",
+        "Han Zhou",
+        "Zuxing Lu",
+        "Heng Zhang",
+        "Xingxing Zuo"
+      ],
+      "last_author": "Xingxing Zuo",
+      "authors_source": "https://huggingface.co/api/papers/2611.30495",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.710501+08:00"
     },
     {
       "id": "2611.30254",
@@ -9151,7 +11436,54 @@
           "sha256": "9f1a054d962918d20863c71a61f94df032d4f0830d24d6137c69e145c18b62fb"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Innata Team",
+        "Yu Bai",
+        "Ziyi Bai",
+        "Yuxuan Cai",
+        "Chenrui He",
+        "Wenhao Li",
+        "Zhe Lin",
+        "Heng Wang",
+        "Hai Yuan",
+        "Zhiwei Yu",
+        "Yuanhang Zhang",
+        "Luyou Chen",
+        "Tiezhu Gao",
+        "Zheng Geng",
+        "Jinbang Guo",
+        "Dongxu Han",
+        "Diqi He",
+        "Börje F. Karlsson",
+        "Jintao Li",
+        "Zhiyu Li",
+        "Xiongkun Linghu",
+        "Guang Liu",
+        "You Liu",
+        "Zhen Luo",
+        "Mengsi Lyu",
+        "Yufeng Lyu",
+        "Zheng Lyu",
+        "Quanyue Ma",
+        "Chunlei Men",
+        "Ziqiang Ni",
+        "Tengfei Pan",
+        "Yijun Shen",
+        "Liang Sun",
+        "Shaoxuan Xie",
+        "Xiang Yang",
+        "Guocai Yao",
+        "Hongjun Zhang",
+        "Yingli Zhao",
+        "Yonghua Lin",
+        "Zhongyuan Wang",
+        "Huan Yang"
+      ],
+      "last_author": "Huan Yang",
+      "authors_source": "https://huggingface.co/api/papers/2611.30254",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.732615+08:00"
     },
     {
       "id": "2611.29897",
@@ -9215,7 +11547,21 @@
           "sha256": "1d6f75c19b2cf4f5b260f9e6970b92bc85736f42b0fb60ce64e103e149089561"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Yue Huang",
+        "Tianshan Zhang",
+        "Zeyu Zhang",
+        "Jayeon Kang",
+        "Akide Liu",
+        "Sungjoon Choi",
+        "Dacheng Tao",
+        "Hao Tang"
+      ],
+      "last_author": "Hao Tang",
+      "authors_source": "https://huggingface.co/api/papers/2611.29897",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.801785+08:00"
     },
     {
       "id": "2611.29338",
@@ -9279,7 +11625,27 @@
           "sha256": "c7bd4bbf41c7356897a660c96d5ecf295f899c128b109633d8cb40b290ff0b2b"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Meng-Hao Guo",
+        "Yi Zhang",
+        "Zhe-Han Mo",
+        "Han-Zheng Wang",
+        "Jia-Jun Wang",
+        "Xin-Sheng Chen",
+        "Jiaxi Song",
+        "Yi-Xuan Deng",
+        "Jia-Ning Li",
+        "Xuanyu Chu",
+        "Hengrui Zhang",
+        "Huan-ang Gao",
+        "Yongming Rao",
+        "Shi-Min Hu"
+      ],
+      "last_author": "Shi-Min Hu",
+      "authors_source": "https://huggingface.co/api/papers/2611.29338",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.791129+08:00"
     },
     {
       "id": "2611.27689",
@@ -9343,7 +11709,21 @@
           "sha256": "0eda46c991e88ef7403310e1314821c8d3262e2b9c280612ff614e47d2232092"
         }
       },
-      "slide_count": 19
+      "slide_count": 19,
+      "authors": [
+        "Zhenxuan Fan",
+        "Zhuoya Wang",
+        "Yuqian Yuan",
+        "Wenqiao Zhang",
+        "Juncheng Li",
+        "Jun Xiao",
+        "Siliang Tang",
+        "Yueting Zhuang"
+      ],
+      "last_author": "Yueting Zhuang",
+      "authors_source": "https://huggingface.co/api/papers/2611.27689",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.811667+08:00"
     },
     {
       "id": "2611.26745",
@@ -9407,7 +11787,26 @@
           "sha256": "23474785e705f2b18687d085c9c3723e468c6545211daf667154bc9609f22e82"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "authors": [
+        "Guangyu Zhao",
+        "Yongchang Zhang",
+        "Ruizhang Jiang",
+        "Zhihong Yu",
+        "Yuhao Zhang",
+        "Tao Wu",
+        "Qimin Zhou",
+        "Kunsong Shi",
+        "Haoran Wen",
+        "Zeyu Zhang",
+        "Yin Li",
+        "Kun Zhan",
+        "Yiwu Zhong"
+      ],
+      "last_author": "Yiwu Zhong",
+      "authors_source": "https://huggingface.co/api/papers/2611.26745",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.868370+08:00"
     },
     {
       "id": "2611.26516",
@@ -9471,7 +11870,19 @@
           "sha256": "c43db90ea8087ed42451ec7c54a4d2af42bb64b96be556c5d5b95320bf79ee3f"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "authors": [
+        "Hangwei Zhang",
+        "Rujing Dang",
+        "Ruimin Lin",
+        "Jiahong Wu",
+        "Xiangxiang Chu",
+        "Chuanxia Zheng"
+      ],
+      "last_author": "Chuanxia Zheng",
+      "authors_source": "https://huggingface.co/api/papers/2611.26516",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.892843+08:00"
     },
     {
       "id": "2611.26389",
@@ -9535,7 +11946,20 @@
           "sha256": "e6230d5278297d1865b42e6372b66bb6ab3bcac90454d5ad75e4742cd772d732"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "authors": [
+        "Kaiwen Zhang",
+        "Yiming Gao",
+        "Zeqi Xiao",
+        "Xintao Wang",
+        "Pengfei Wan",
+        "Kun Gai",
+        "Xingang Pan"
+      ],
+      "last_author": "Xingang Pan",
+      "authors_source": "https://huggingface.co/api/papers/2611.26389",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.895646+08:00"
     },
     {
       "id": "2611.26103",
@@ -9599,7 +12023,24 @@
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.26103_slides.en.pdf?v=821511f3891c7309",
       "slides_en_source": "d38b3dbba1606329ae150de6006a66a0e1eccc55087eebe781978062e179f4ac",
       "slides_en_revision": null,
-      "slides_en_version": "text-only-v1"
+      "slides_en_version": "text-only-v1",
+      "authors": [
+        "Zhengtu Liang",
+        "Qiwei Liang",
+        "Tao Lin",
+        "Shihang Weng",
+        "Boyang Cai",
+        "Xiangyu Chen",
+        "Yikeng Chen",
+        "Jiaming Liang",
+        "Bohan Tan",
+        "Yu Yan",
+        "Renjing Xu"
+      ],
+      "last_author": "Renjing Xu",
+      "authors_source": "https://huggingface.co/api/papers/2611.26103",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.948267+08:00"
     },
     {
       "id": "2611.25927",
@@ -9663,7 +12104,20 @@
           "sha256": "d7d05cbb34e14f5d689dde478aa37bd57e84cba0d2b25549676c29a8b8984bc1"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "authors": [
+        "Yao Zhang",
+        "Bin Yu",
+        "Shijie Lian",
+        "Haishan Liu",
+        "Changti Wu",
+        "Yu Wu",
+        "Kai Chen"
+      ],
+      "last_author": "Kai Chen",
+      "authors_source": "https://huggingface.co/api/papers/2611.25927",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.967796+08:00"
     },
     {
       "id": "2611.27963",
@@ -9727,7 +12181,18 @@
           "bytes": 1828196,
           "sha256": "6de6cc9f23d058a2ae4a53af276f1a62d9ec4be2dafce56e13ac11d2bff34f7b"
         }
-      }
+      },
+      "authors": [
+        "Yuhang Dai",
+        "Yinwei Wu",
+        "Ziyue Lin",
+        "Han Ji",
+        "Xingyi Yang"
+      ],
+      "last_author": "Xingyi Yang",
+      "authors_source": "https://huggingface.co/api/papers/2611.27963",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:14.983521+08:00"
     },
     {
       "id": "2611.27915",
@@ -9791,7 +12256,19 @@
           "bytes": 2089419,
           "sha256": "d9140dcfdcae8d1469aac5c16a25011669844be0bc0b7ceb42a2bb14b335fc5e"
         }
-      }
+      },
+      "authors": [
+        "Chi Yan",
+        "Guoyang Zhao",
+        "Wentao Yuan",
+        "Yixiao Ge",
+        "Yanning Zhou",
+        "Dan Xu"
+      ],
+      "last_author": "Dan Xu",
+      "authors_source": "https://huggingface.co/api/papers/2611.27915",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.018816+08:00"
     },
     {
       "id": "2611.26613",
@@ -9855,7 +12332,23 @@
           "bytes": 858831,
           "sha256": "c6ed98a00df69528035cf4119517228bebb7fae9014f896bf6e5b42018414aae"
         }
-      }
+      },
+      "authors": [
+        "Yiyang Du",
+        "Yuxuan Kuang",
+        "Qitao Zhao",
+        "Yixuan Wang",
+        "Zhanqiu Guo",
+        "Yi Xu",
+        "Xin Li",
+        "Wenbin He",
+        "Liu Ren",
+        "Chenyan Xiong"
+      ],
+      "last_author": "Chenyan Xiong",
+      "authors_source": "https://huggingface.co/api/papers/2611.26613",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.056959+08:00"
     },
     {
       "id": "2611.24077",
@@ -9919,7 +12412,20 @@
           "bytes": 2098408,
           "sha256": "f0dadd6c070e5eb4538122397ca9047f866a2cba3bbda45d7fb72fc3de6f119d"
         }
-      }
+      },
+      "authors": [
+        "Shiwei Wu",
+        "Yuwen Pan",
+        "Zhi Li",
+        "Yaowen Li",
+        "Yan Zhou",
+        "Xuemiao Xu",
+        "Yu Liu"
+      ],
+      "last_author": "Yu Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.24077",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.060127+08:00"
     },
     {
       "id": "2611.21485",
@@ -9983,7 +12489,19 @@
           "bytes": 2351924,
           "sha256": "eea415b4ac547dc5a5ac65235e57dd07f5d03ad4b0a765fd2124ff84d1a4f524"
         }
-      }
+      },
+      "authors": [
+        "Henry Zheng",
+        "Weibo Gong",
+        "Yang Yue",
+        "Rui Huang",
+        "Yang Zhang",
+        "Gao Huang"
+      ],
+      "last_author": "Gao Huang",
+      "authors_source": "https://huggingface.co/api/papers/2611.21485",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.096859+08:00"
     },
     {
       "id": "2611.26617",
@@ -10047,7 +12565,20 @@
           "bytes": 4931456,
           "sha256": "ceea2f12f8c53e9cad0756653195fc141a3e79b9446eb91456f3a8c12f944eac"
         }
-      }
+      },
+      "authors": [
+        "Yuxin Jiang",
+        "Wenqiang Sun",
+        "Jiaqi Li",
+        "Yuchao Gu",
+        "Lvmin Zhang",
+        "Ivor Tsang",
+        "Mike Zheng Shou"
+      ],
+      "last_author": "Mike Zheng Shou",
+      "authors_source": "https://huggingface.co/api/papers/2611.26617",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.138129+08:00"
     },
     {
       "id": "2611.26444",
@@ -10111,7 +12642,56 @@
           "bytes": 5287450,
           "sha256": "b1baa432f483b85bc0ab1d3869dfa224b216987a966a46a949a03bab286feea9"
         }
-      }
+      },
+      "authors": [
+        "Yuzhi Huang",
+        "Jie Wu",
+        "Fanding Huang",
+        "Junchao Lin",
+        "Weichen Zhang",
+        "Ziyi Xiong",
+        "Yang Li",
+        "Zhengwei Xie",
+        "Zhimin Wang",
+        "Zhen Liu",
+        "Jiazhen Huang",
+        "Yuzheng Zhang",
+        "Yuche Liu",
+        "Hongyi Yang",
+        "Chen Tang",
+        "Shixiang Tang",
+        "Hakan Aktas",
+        "Adam Wu",
+        "Duo Wu",
+        "Kangye Ji",
+        "Shuzhao Xie",
+        "Huanan Liu",
+        "Weijue Bu",
+        "Chenxin Li",
+        "Xinyuan Wang",
+        "Tianyi Bai",
+        "Yinan Mao",
+        "Jiawei Wang",
+        "Minglei Li",
+        "Heng Yu",
+        "Ehsan Adeli",
+        "Minchen Li",
+        "Yong-Lu Li",
+        "Cengiz Öztireli",
+        "Huazhe Xu",
+        "Chao Yu",
+        "Jing Zhang",
+        "Shanghang Zhang",
+        "Weitao Zhou",
+        "Wenwu Zhu",
+        "Cheng Chi",
+        "Jingyan Jiang",
+        "Zhi Wang"
+      ],
+      "last_author": "Zhi Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.26444",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.137307+08:00"
     },
     {
       "id": "2611.26414",
@@ -10175,7 +12755,24 @@
           "bytes": 2405364,
           "sha256": "3ff6e028ba75f79d911d5a74c12cb0bb7fedd0cbefec8bebe8e0b3c379861c52"
         }
-      }
+      },
+      "authors": [
+        "Zixuan Huang",
+        "Yang Zhou",
+        "Guli Zhang",
+        "Sunzhu Li",
+        "Hongyan Xie",
+        "Zehao Chen",
+        "Fuzhen Zhuang",
+        "Kaixuan Wang",
+        "Xiaozhi Chen",
+        "Yikun Ban",
+        "Deqing Wang"
+      ],
+      "last_author": "Deqing Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.26414",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.195697+08:00"
     },
     {
       "id": "2611.26239",
@@ -10239,7 +12836,20 @@
           "bytes": 1350854,
           "sha256": "b4dbda11e41c944606b71b76a23b53bf473bc681fc30a5dcf46c0bff73ed4d8a"
         }
-      }
+      },
+      "authors": [
+        "Zheyuan Liu",
+        "Chuhan Wang",
+        "Jinduo Guo",
+        "Yue Huang",
+        "Xiangchi Yuan",
+        "Ningshan Ma",
+        "Meng Jiang"
+      ],
+      "last_author": "Meng Jiang",
+      "authors_source": "https://huggingface.co/api/papers/2611.26239",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.231393+08:00"
     },
     {
       "id": "2611.25980",
@@ -10303,7 +12913,16 @@
           "bytes": 1447894,
           "sha256": "bed36c9b3f942f3197a674b79b4d7cf2bd875ab8e4978f9ba77f5ff8293ea0ed"
         }
-      }
+      },
+      "authors": [
+        "John Won",
+        "Yonghoon Dong",
+        "Jinwoo Shin"
+      ],
+      "last_author": "Jinwoo Shin",
+      "authors_source": "https://huggingface.co/api/papers/2611.25980",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.220164+08:00"
     },
     {
       "id": "2611.25604",
@@ -10367,7 +12986,21 @@
           "bytes": 1117299,
           "sha256": "f53a1aeaecfb2f8b3b5b8045e361e4e7ddde23b747709904af18f9ab11992408"
         }
-      }
+      },
+      "authors": [
+        "Chengkai Xu",
+        "Yicheng Guo",
+        "Jiaqi Liu",
+        "Yiming Cui",
+        "Shiyu Fang",
+        "Peng Hang",
+        "Hao Zhang",
+        "Jian Sun"
+      ],
+      "last_author": "Jian Sun",
+      "authors_source": "https://huggingface.co/api/papers/2611.25604",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.283264+08:00"
     },
     {
       "id": "2611.25279",
@@ -10431,7 +13064,19 @@
           "bytes": 1347943,
           "sha256": "67400dd1e854464942e6ec852fbd79289006346c8994212c73910bc95f3b6cfb"
         }
-      }
+      },
+      "authors": [
+        "Jaafar Mahmoud",
+        "Arthur Movsesyan",
+        "Cuong Huynh",
+        "Mikhail Iumanov",
+        "Sergey Zagoruyko",
+        "Sergey Kolyubin"
+      ],
+      "last_author": "Sergey Kolyubin",
+      "authors_source": "https://huggingface.co/api/papers/2611.25279",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.310527+08:00"
     },
     {
       "id": "2611.25179",
@@ -10495,7 +13140,19 @@
           "bytes": 1897404,
           "sha256": "29719ccf520ff9ba0991c06db5527d334cad531f529548681ce26aa7ab5bb45b"
         }
-      }
+      },
+      "authors": [
+        "Zirui Song",
+        "Jiadong Zhang",
+        "Zheng Lu",
+        "Xiaosong Ma",
+        "Xiaojun Chang",
+        "Xiuying Chen"
+      ],
+      "last_author": "Xiuying Chen",
+      "authors_source": "https://huggingface.co/api/papers/2611.25179",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.305703+08:00"
     },
     {
       "id": "2611.25005",
@@ -10559,7 +13216,16 @@
           "bytes": 970317,
           "sha256": "46cc3a986d0496c9522b9f639488bbc3856f38f35d8821b9cd895b76b709b29a"
         }
-      }
+      },
+      "authors": [
+        "Yao Zhang",
+        "Zhuchenyang Liu",
+        "Yu Xiao"
+      ],
+      "last_author": "Yu Xiao",
+      "authors_source": "https://huggingface.co/api/papers/2611.25005",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.364668+08:00"
     },
     {
       "id": "2611.24011",
@@ -10623,7 +13289,19 @@
           "bytes": 1132813,
           "sha256": "fb93286466b41b351acbecc6f8e70c29a5c281c7967ce3ed895e45edf6bbcce0"
         }
-      }
+      },
+      "authors": [
+        "Junlin Long",
+        "Xu Deng",
+        "Yiran Wang",
+        "Yue Yang",
+        "Yang Zhao",
+        "Zeyu Zhang"
+      ],
+      "last_author": "Zeyu Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.24011",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.386515+08:00"
     },
     {
       "id": "2611.22666",
@@ -10687,7 +13365,19 @@
           "bytes": 1067362,
           "sha256": "30d0660ba0025b88224c7a630028fc9bdf63c73a6a422f3191a4b40bbfaf6fc2"
         }
-      }
+      },
+      "authors": [
+        "Suho Yoo",
+        "Youngjoon Jang",
+        "Hyebin Cho",
+        "Taeyeop Lee",
+        "Jaewook Jeong",
+        "Joon Son Chung"
+      ],
+      "last_author": "Joon Son Chung",
+      "authors_source": "https://huggingface.co/api/papers/2611.22666",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.407017+08:00"
     },
     {
       "id": "2611.24789",
@@ -10751,7 +13441,16 @@
           "bytes": 3735696,
           "sha256": "7b871561cdf3aa04ac66bcfd47ddfc7ca99c5c7e9217799547688ab11c4a518a"
         }
-      }
+      },
+      "authors": [
+        "Phuong Tuan Dat",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "last_author": "Xinchao Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.24789",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.457364+08:00"
     },
     {
       "id": "2611.23499",
@@ -10815,7 +13514,17 @@
           "bytes": 2192371,
           "sha256": "e38269da4be9de5c1c287d9b5053f4753c64ab3b76e5e0ccfdf4a990cd419235"
         }
-      }
+      },
+      "authors": [
+        "Xuanwei Liu",
+        "Guipu Cao",
+        "Zhongyi Luo",
+        "Jiafei Duan"
+      ],
+      "last_author": "Jiafei Duan",
+      "authors_source": "https://huggingface.co/api/papers/2611.23499",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.477424+08:00"
     },
     {
       "id": "2611.23143",
@@ -10879,7 +13588,21 @@
           "bytes": 7350194,
           "sha256": "8d153a048f66fa0d64f151ec768924ae47d2f23b50bc7b4c4a79333b2acf9543"
         }
-      }
+      },
+      "authors": [
+        "Haosong Peng",
+        "Xiangyang Liu",
+        "Zhengshen Zhang",
+        "Yunfeng Fan",
+        "Tianyu Qi",
+        "Xin Xia",
+        "Yufeng Zhan",
+        "Wenchao Xu"
+      ],
+      "last_author": "Wenchao Xu",
+      "authors_source": "https://huggingface.co/api/papers/2611.23143",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.505400+08:00"
     },
     {
       "id": "2611.22275",
@@ -10943,7 +13666,23 @@
           "bytes": 1774754,
           "sha256": "dd33ab17c426b300b8cffb391e75f9cdad885ec4154411d29fcc9b30a200f7f7"
         }
-      }
+      },
+      "authors": [
+        "Ting-Hsuan Chen",
+        "Siheng Zhao",
+        "Han Jiang",
+        "Qi Pan",
+        "Louison Lu",
+        "Jiaheng Luo",
+        "Henghui Bao",
+        "Yiyu Chen",
+        "Quan Nguyen",
+        "Yue Wang"
+      ],
+      "last_author": "Yue Wang",
+      "authors_source": "https://huggingface.co/api/papers/2611.22275",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.526877+08:00"
     },
     {
       "id": "2611.21938",
@@ -11007,7 +13746,19 @@
           "bytes": 11284163,
           "sha256": "232478d1410ae99d7cce90b764dbb6a9650846f8ff75fc5dc9847b0682c0570a"
         }
-      }
+      },
+      "authors": [
+        "Javad Amirian",
+        "Armin Kiani",
+        "Loïc Schaeffer",
+        "Tim Sprecher",
+        "Mohamed Taha",
+        "Karthik Yadati"
+      ],
+      "last_author": "Karthik Yadati",
+      "authors_source": "https://huggingface.co/api/papers/2611.21938",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.567168+08:00"
     },
     {
       "id": "2611.21099",
@@ -11071,7 +13822,18 @@
           "bytes": 2389742,
           "sha256": "d6f3877ef70c2c25026ffa88721f407a0be9c26e85dddefa205e926ff5aeee22"
         }
-      }
+      },
+      "authors": [
+        "Ke Sun",
+        "Kevin Yuchen Ma",
+        "Yike Zhang",
+        "Yanzhe Chen",
+        "Mike Zheng Shou"
+      ],
+      "last_author": "Mike Zheng Shou",
+      "authors_source": "https://huggingface.co/api/papers/2611.21099",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.581907+08:00"
     },
     {
       "id": "2611.19857",
@@ -11135,7 +13897,19 @@
           "bytes": 2038346,
           "sha256": "e7a4dcdd2e8912491d7c82a0fcf7ebf9d4e868015d30764fde7eaa6e35357504"
         }
-      }
+      },
+      "authors": [
+        "Jiajun Sun",
+        "Zeyu Zhang",
+        "Zeyu Ren",
+        "Guangfeng Jiang",
+        "Yang Zhao",
+        "Hao Tang"
+      ],
+      "last_author": "Hao Tang",
+      "authors_source": "https://huggingface.co/api/papers/2611.19857",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.619893+08:00"
     },
     {
       "id": "2611.19559",
@@ -11199,7 +13973,18 @@
           "bytes": 1759413,
           "sha256": "0bf091a49a7b1b5139b5a01eb4abe51a9a3bea5629b7b8dc557945ec32fafc9a"
         }
-      }
+      },
+      "authors": [
+        "Chongyu Fan",
+        "Gaowen Liu",
+        "Ramana Rao Kompella",
+        "Jason Corso",
+        "Sijia Liu"
+      ],
+      "last_author": "Sijia Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.19559",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.678897+08:00"
     },
     {
       "id": "2611.21607",
@@ -11263,7 +14048,25 @@
           "bytes": 768570,
           "sha256": "bf249b4136c9eb8c97464fbd85694a8ed357e3cbf1a70d3cb247f016793a0246"
         }
-      }
+      },
+      "authors": [
+        "Ruixi Yu",
+        "Dairu Liu",
+        "Xuchuan Chen",
+        "Zekun Qi",
+        "Zekai Li",
+        "Zhuo Cao",
+        "Luyang Niu",
+        "Yingsheng Zhang",
+        "Sikai Liang",
+        "Ke Fan",
+        "He Wang",
+        "Li Yi"
+      ],
+      "last_author": "Li Yi",
+      "authors_source": "https://huggingface.co/api/papers/2611.21607",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.674465+08:00"
     },
     {
       "id": "2611.17110",
@@ -11327,7 +14130,17 @@
           "bytes": 2276052,
           "sha256": "804bb84961b392d6853b09b08d102b7498174c5a6072649f9f77bb1528824389"
         }
-      }
+      },
+      "authors": [
+        "Jiachun Jin",
+        "Zetong Zhou",
+        "Haonan Wang",
+        "Zhijie Deng"
+      ],
+      "last_author": "Zhijie Deng",
+      "authors_source": "https://huggingface.co/api/papers/2611.17110",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.691262+08:00"
     },
     {
       "id": "2611.13685",
@@ -11391,7 +14204,21 @@
           "bytes": 2385989,
           "sha256": "ab6f3f2f7c759092890abd12ce389f20825ca80ff73649e5dc95161196cf5d1d"
         }
-      }
+      },
+      "authors": [
+        "Lin Long",
+        "Tianren Ma",
+        "Zhong Chu",
+        "Di Wu",
+        "Maosong Cao",
+        "Qixiang Ye",
+        "Junbo Zhao",
+        "Shanghang Zhang"
+      ],
+      "last_author": "Shanghang Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.13685",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.752253+08:00"
     },
     {
       "id": "2611.18397",
@@ -11455,7 +14282,40 @@
           "bytes": 4212137,
           "sha256": "0f3769b988007647c8869a00d2a82b720ad0e1baaba516e00f455b2e851763e5"
         }
-      }
+      },
+      "authors": [
+        "Run Luo",
+        "Kuan Zhang",
+        "Qi Deng",
+        "Yukun Chen",
+        "Zhihao Yang",
+        "Yufei Zhang",
+        "Renrong Hu",
+        "Yi Zhang",
+        "Guiyu Ma",
+        "Tianyu Fan",
+        "Longze Chen",
+        "Hao Sun",
+        "Jiaming Li",
+        "Jiaming Yang",
+        "Xiaohao Liu",
+        "Tao Tan",
+        "Minzheng Wang",
+        "Hangtian Jia",
+        "Shuai Yuan",
+        "Lvdi Wang",
+        "Xiao Liu",
+        "Chao Ma",
+        "Yuting Zou",
+        "Yinhe Zheng",
+        "Xiaobo Xia",
+        "Dawei Jiang",
+        "Shaoqing Ren"
+      ],
+      "last_author": "Shaoqing Ren",
+      "authors_source": "https://huggingface.co/api/papers/2611.18397",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.779036+08:00"
     },
     {
       "id": "2611.18359",
@@ -11519,7 +14379,26 @@
           "bytes": 4100731,
           "sha256": "1bc2154850beab4ea6e43a02a3f3ec8c6c5972abdf9b1ae6feaeb7aeb9a682cd"
         }
-      }
+      },
+      "authors": [
+        "Grid Robotics",
+        "Qingfeng Lan",
+        "Duo Li",
+        "Siyao Li",
+        "Yiheng Lyu",
+        "Shijian Lu",
+        "Zhenghao Qi",
+        "Shizun Wang",
+        "Xinchao Wang",
+        "Ming Yang",
+        "Zhiqin Yang",
+        "Zuhao Yang",
+        "Tao Yu"
+      ],
+      "last_author": "Tao Yu",
+      "authors_source": "https://huggingface.co/api/papers/2611.18359",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.776935+08:00"
     },
     {
       "id": "2611.16439",
@@ -11583,7 +14462,18 @@
           "bytes": 3102447,
           "sha256": "63f16b98ec2f4bdc2ad2def36f832893710cbb9cd43543a9fa1f905976c3b8d4"
         }
-      }
+      },
+      "authors": [
+        "Shuai Yang",
+        "Fangyi Xu",
+        "Yishu Shen",
+        "Kecheng Zheng",
+        "Yinghao Xu"
+      ],
+      "last_author": "Yinghao Xu",
+      "authors_source": "https://huggingface.co/api/papers/2611.16439",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.829636+08:00"
     },
     {
       "id": "2611.16312",
@@ -11647,7 +14537,15 @@
           "bytes": 3312154,
           "sha256": "c46819a2abf34a0a1caddf5a97f015999aa0aa5000be539fd742945fabf2b0d5"
         }
-      }
+      },
+      "authors": [
+        "Pranay Gupta",
+        "Deepanshu Rohilla"
+      ],
+      "last_author": "Deepanshu Rohilla",
+      "authors_source": "https://huggingface.co/api/papers/2611.16312",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.867267+08:00"
     },
     {
       "id": "2610.41354",
@@ -11711,7 +14609,26 @@
           "bytes": 6099758,
           "sha256": "e6a6bc7d1fae8b004997aa13b116d0327df47769ccbdc58761df0c71eccb124b"
         }
-      }
+      },
+      "authors": [
+        "Yifei Huang",
+        "Yazhao Yang",
+        "Li Weijia",
+        "Tianle Shi",
+        "Ji Jin",
+        "Zhihui Cai",
+        "Zihao Liu",
+        "Jianzhuang Zhao",
+        "Songlin Dong",
+        "Xinyuan Chang",
+        "Yihong Gong",
+        "Dian Shen",
+        "Zhiheng Ma"
+      ],
+      "last_author": "Zhiheng Ma",
+      "authors_source": "https://huggingface.co/api/papers/2610.41354",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.861083+08:00"
     },
     {
       "id": "2611.17060",
@@ -11775,7 +14692,34 @@
           "bytes": 7862476,
           "sha256": "b8b4e1fafed52b398b20176c985c64c9d726c50396d930d78bb539a515a1cce1"
         }
-      }
+      },
+      "authors": [
+        "Hao Li",
+        "Fangzhou Hong",
+        "Zhaoxi Chen",
+        "Hui En Pang",
+        "Kairui Hu",
+        "Mingze Sun",
+        "Runmao Yao",
+        "Xinhao Ji",
+        "Xiyuan Zheng",
+        "Xuanli Chen",
+        "Yalun Dai",
+        "Yap Kim Hui",
+        "Dingwen Zhang",
+        "Yuanyuan Gao",
+        "Ziang Cao",
+        "Cheng Huang Yean",
+        "Jackson Peng",
+        "Rui Duan",
+        "Yaobo Liu",
+        "Zetong Wang",
+        "Ziwei Liu"
+      ],
+      "last_author": "Ziwei Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.17060",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.906704+08:00"
     },
     {
       "id": "2611.16728",
@@ -11839,7 +14783,35 @@
           "bytes": 3295144,
           "sha256": "5bf3070ea6ab458aae09c8092007301dc8c46ef433d915e8ab51543a4c89be51"
         }
-      }
+      },
+      "authors": [
+        "Yaru Niu",
+        "Binghong Chen",
+        "Changwei Yao",
+        "Shangtao Li",
+        "Zhenlong Fang",
+        "Revanth Krishna Senthilkumaran",
+        "Shuai Zhou",
+        "Yuemin Mao",
+        "Kalie Ching",
+        "Po-Ju Chao",
+        "Yudong Luo",
+        "Peiqi Yu",
+        "Heng Zhang",
+        "Hao Zhang",
+        "Bingqing Chen",
+        "Chen Qiu",
+        "H. Eric Tseng",
+        "Ye Yuan",
+        "Umar Iqbal",
+        "Changliu Liu",
+        "Jonathan Francis",
+        "Ding Zhao"
+      ],
+      "last_author": "Ding Zhao",
+      "authors_source": "https://huggingface.co/api/papers/2611.16728",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.938264+08:00"
     },
     {
       "id": "2611.16009",
@@ -11903,7 +14875,25 @@
           "bytes": 8165512,
           "sha256": "80d57723278a6c40810d4f3b9a0eda214a0762740d77bd9fb0a32c4f4890abc4"
         }
-      }
+      },
+      "authors": [
+        "Zefan Wang",
+        "Yufan Dang",
+        "Xuanwei Shi",
+        "Mingqi Gao",
+        "Cheng Yin",
+        "SikYuen Tam",
+        "Hanyu Liu",
+        "Yasheng Wang",
+        "Yaxi Lu",
+        "Songyang Zhang",
+        "Xin Cong",
+        "Yuan Yao"
+      ],
+      "last_author": "Yuan Yao",
+      "authors_source": "https://huggingface.co/api/papers/2611.16009",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.937115+08:00"
     },
     {
       "id": "2611.14815",
@@ -11967,7 +14957,19 @@
           "bytes": 3178187,
           "sha256": "e5b2b480a5a141f5c35ac3fb873ca07f618fe6758bf047271622aa3cd104800c"
         }
-      }
+      },
+      "authors": [
+        "Junyoung Seo",
+        "Jaewoo Seo",
+        "Seungryong Kim",
+        "Laura Leal-Taixé",
+        "Xiuming Zhang",
+        "Seung Wook Kim"
+      ],
+      "last_author": "Seung Wook Kim",
+      "authors_source": "https://huggingface.co/api/papers/2611.14815",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:15.980715+08:00"
     },
     {
       "id": "2611.14256",
@@ -12031,7 +15033,14 @@
           "bytes": 133421,
           "sha256": "c1582f8071a7801485be4c3381fe1a1d59f4091ecbfa0e0c4467771e2b0ca491"
         }
-      }
+      },
+      "authors": [
+        "Jingjing Jiang"
+      ],
+      "last_author": "Jingjing Jiang",
+      "authors_source": "https://huggingface.co/api/papers/2611.14256",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.011644+08:00"
     },
     {
       "id": "2611.08318",
@@ -12095,7 +15104,26 @@
           "bytes": 936798,
           "sha256": "f7535a4f39d3cb96c572010059fd7f7062e7b3a9223da641b215028e22df34a5"
         }
-      }
+      },
+      "authors": [
+        "Wenbo Huang",
+        "Jianxin Bi",
+        "Shunyu Yang",
+        "Ruiyang Si",
+        "Rui Ni",
+        "Qiang Wang",
+        "Shulong Jiang",
+        "Yintianrun Zhang",
+        "Feixiang Ruan",
+        "Kewei Zhang",
+        "Ye Huang",
+        "Shukai Gong",
+        "Daquan Zhou"
+      ],
+      "last_author": "Daquan Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.08318",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.012501+08:00"
     },
     {
       "id": "2611.13766",
@@ -12159,7 +15187,16 @@
           "bytes": 265772,
           "sha256": "991e5169df03a1df200051486d77b77f11fe02d2aa754fb4c49e8f07dee66464"
         }
-      }
+      },
+      "authors": [
+        "Santosh Mohan Rajkumar",
+        "Debdipta Goswami",
+        "Stephanie Stockar"
+      ],
+      "last_author": "Stephanie Stockar",
+      "authors_source": "https://huggingface.co/api/papers/2611.13766",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.051252+08:00"
     },
     {
       "id": "2611.13028",
@@ -12223,7 +15260,18 @@
           "bytes": 7300809,
           "sha256": "e7291497368148967c0691c4e5ade58bd7437fcb1f00bb4d9a47ad5bf5f9fe61"
         }
-      }
+      },
+      "authors": [
+        "Jiajun Chen",
+        "Shicheng Fang",
+        "Jiahao Lu",
+        "Yuxin Wang",
+        "Xipeng Qiu"
+      ],
+      "last_author": "Xipeng Qiu",
+      "authors_source": "https://huggingface.co/api/papers/2611.13028",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.104607+08:00"
     },
     {
       "id": "2611.08286",
@@ -12287,7 +15335,27 @@
           "bytes": 1116825,
           "sha256": "2830d927bbaedf8f4af3ea19cd9233e31a3ef768d38d83325900f66e5b15bef1"
         }
-      }
+      },
+      "authors": [
+        "Chenhao Zheng",
+        "Zixian Ma",
+        "Kai Li",
+        "Kanchana Ranasinghe",
+        "Jieyu Zhang",
+        "Artemis Panagopoulou",
+        "Weikai Huang",
+        "Jianxu Shangguan",
+        "Yuanyuan Tan",
+        "Silvio Savarese",
+        "Juan Carlos Niebles",
+        "Ranjay Krishna",
+        "Ran Xu",
+        "Honglu Zhou"
+      ],
+      "last_author": "Honglu Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.08286",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.097756+08:00"
     },
     {
       "id": "2611.14488",
@@ -12351,7 +15419,15 @@
           "bytes": 1160099,
           "sha256": "ebc50a00a1298d99968465fe90994b7f001555381b117655575e55802423256d"
         }
-      }
+      },
+      "authors": [
+        "Chubin Zhang",
+        "Bo An"
+      ],
+      "last_author": "Bo An",
+      "authors_source": "https://huggingface.co/api/papers/2611.14488",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.128113+08:00"
     },
     {
       "id": "2611.14115",
@@ -12415,7 +15491,21 @@
           "bytes": 3510763,
           "sha256": "e33ffd87f4f4b4c91ab89d76fa3084834f0a11a24a20a98f0a8858b1b556d247"
         }
-      }
+      },
+      "authors": [
+        "Qinfeng Zhu",
+        "Weiguang Zhao",
+        "Ke Sun",
+        "Xihao Guo",
+        "Yunxi Jiang",
+        "Rui Zhang",
+        "Lei Fan",
+        "Kaizhu Huang"
+      ],
+      "last_author": "Kaizhu Huang",
+      "authors_source": "https://huggingface.co/api/papers/2611.14115",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.171849+08:00"
     },
     {
       "id": "2611.13482",
@@ -12479,7 +15569,21 @@
           "bytes": 2606168,
           "sha256": "6fab02b1f8de6ff8ec94b6b53f78b5e85595bd6c8fbcc745ee723b0356df65eb"
         }
-      }
+      },
+      "authors": [
+        "Xu Luo",
+        "Jiaying Yang",
+        "Hao Wu",
+        "Junlin Xie",
+        "Zijin Hong",
+        "Ji Zhang",
+        "Lianli Gao",
+        "Jingkuan Song"
+      ],
+      "last_author": "Jingkuan Song",
+      "authors_source": "https://huggingface.co/api/papers/2611.13482",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.187614+08:00"
     },
     {
       "id": "2611.12885",
@@ -12543,7 +15647,19 @@
           "bytes": 627415,
           "sha256": "011b3e39fa32c71244a037afab05ac05c9d0f3b91e747d1aab4632f9d2cd04a6"
         }
-      }
+      },
+      "authors": [
+        "Heng Fang",
+        "Zehui Guo",
+        "Yuehan Zhang",
+        "Mingyang Du",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "last_author": "Xiang Bai",
+      "authors_source": "https://huggingface.co/api/papers/2611.12885",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.214021+08:00"
     },
     {
       "id": "2611.12200",
@@ -12607,7 +15723,18 @@
           "bytes": 1050830,
           "sha256": "f00ea2aa0977fb2bd6643ffb95580d878997b05bce016bf604635289d0f43ca1"
         }
-      }
+      },
+      "authors": [
+        "Chenghao Gao",
+        "Zhi Zhang",
+        "Dian Jin",
+        "Yihe Pan",
+        "Doudou Zhou"
+      ],
+      "last_author": "Doudou Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.12200",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.262137+08:00"
     },
     {
       "id": "2611.12177",
@@ -12671,7 +15798,43 @@
           "bytes": 3683713,
           "sha256": "102e06eed7a433c825eee652411e945d5e2a51ae070a8202c16296053f61a11a"
         }
-      }
+      },
+      "authors": [
+        "Kangrui Wang",
+        "Qineng Wang",
+        "Changhe Chen",
+        "Pingyue Zhang",
+        "Chi Gui",
+        "Feishi Wang",
+        "Canyu Chen",
+        "Wenli Xiao",
+        "Xiaoyu Huang",
+        "Tonghe Zhang",
+        "Linjie Li",
+        "Zihan Wang",
+        "Minyeong Kim",
+        "Yiyou Sun",
+        "Mingkai Deng",
+        "Jinyu Hou",
+        "Qi Zhu",
+        "Han Liu",
+        "Eric P. Xing",
+        "Huaxiu Yao",
+        "Zhiwen Fan",
+        "Yuejiang Liu",
+        "Dawn Song",
+        "Pieter Abbeel",
+        "Li Fei-Fei",
+        "Jiajun Wu",
+        "Yuke Zhu",
+        "Guanya Shi",
+        "Ruohan Zhang",
+        "Manling Li"
+      ],
+      "last_author": "Manling Li",
+      "authors_source": "https://huggingface.co/api/papers/2611.12177",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.266012+08:00"
     },
     {
       "id": "2611.11912",
@@ -12735,7 +15898,17 @@
           "bytes": 662137,
           "sha256": "77e7d2f7bd6a1af40f5960a9e8d51bfbf91fe93f13efc046eb821d7502731e79"
         }
-      }
+      },
+      "authors": [
+        "Zhimin Liao",
+        "Ping Wei",
+        "Kai Mao",
+        "Shuaijia Chen"
+      ],
+      "last_author": "Shuaijia Chen",
+      "authors_source": "https://huggingface.co/api/papers/2611.11912",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.306620+08:00"
     },
     {
       "id": "2611.11166",
@@ -12799,7 +15972,22 @@
           "bytes": 2081197,
           "sha256": "adc76b3ef16ec1d5e9b1b80d8b139693ffb88b3a2c13a1ce55010290c00ca463"
         }
-      }
+      },
+      "authors": [
+        "Zhongxi Chen",
+        "Yi Yang",
+        "Xinyi Chen",
+        "Mingzhe Ye",
+        "Yaping Li",
+        "Zhihong Liu",
+        "Congsheng Xu",
+        "Haonan Wang",
+        "Zhijie Deng"
+      ],
+      "last_author": "Zhijie Deng",
+      "authors_source": "https://huggingface.co/api/papers/2611.11166",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.346973+08:00"
     },
     {
       "id": "2611.12870",
@@ -12863,7 +16051,24 @@
           "bytes": 5082978,
           "sha256": "744b3f84d1d1bb1247cbe0d272ad27cfc1b63c4c5e3ac4295975fb8680397779"
         }
-      }
+      },
+      "authors": [
+        "Yu Zhou",
+        "Xinyuan Xia",
+        "Xuankun Yang",
+        "Yinghao Yang",
+        "Wendi Chen",
+        "Bowen Liu",
+        "Jianhan Ma",
+        "Weicheng Duan",
+        "Jun Lv",
+        "Cewu Lu",
+        "Yanwei Li"
+      ],
+      "last_author": "Yanwei Li",
+      "authors_source": "https://huggingface.co/api/papers/2611.12870",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.341367+08:00"
     },
     {
       "id": "2611.12806",
@@ -12927,7 +16132,32 @@
           "bytes": 650388,
           "sha256": "2881fd06be923d24701cf4c653b17c91926028e684a6f14a4033c0acb2772cf2"
         }
-      }
+      },
+      "authors": [
+        "Bing Han",
+        "Yichuan Peng",
+        "Haoyu Dong",
+        "Yuanmeng Hu",
+        "Yongyi Jia",
+        "Fangjing Wang",
+        "Kecheng Zheng",
+        "Yiming Zhang",
+        "Yanhong Zeng",
+        "Xiaoqing Zhang",
+        "Chen Song",
+        "Rundong Zou",
+        "Anqi Dong",
+        "Yuan Guan",
+        "Ka Leong Cheng",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Nan Xue",
+        "Wei Ning"
+      ],
+      "last_author": "Wei Ning",
+      "authors_source": "https://huggingface.co/api/papers/2611.12806",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.382267+08:00"
     },
     {
       "id": "2611.11344",
@@ -12991,7 +16221,18 @@
           "bytes": 1439015,
           "sha256": "9254fbc355fa0a75bee38c518851b054a2c5d7b9881e175fc77d1f2a6815698c"
         }
-      }
+      },
+      "authors": [
+        "Chentao Cao",
+        "Zhanke Zhou",
+        "Sangni Duan",
+        "Bo Han",
+        "Hang Li"
+      ],
+      "last_author": "Hang Li",
+      "authors_source": "https://huggingface.co/api/papers/2611.11344",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.420056+08:00"
     },
     {
       "id": "2611.10987",
@@ -13055,7 +16296,18 @@
           "bytes": 886777,
           "sha256": "807aca5ce35564bef1311654eab3f986f40e82cec13af4e49123c5c556afadf8"
         }
-      }
+      },
+      "authors": [
+        "Haoran Xu",
+        "Pragya Srivastava",
+        "Xinjie Liu",
+        "Siddhant Agarwal",
+        "Amy Zhang"
+      ],
+      "last_author": "Amy Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.10987",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.421952+08:00"
     },
     {
       "id": "2611.10771",
@@ -13119,7 +16371,29 @@
           "bytes": 1087325,
           "sha256": "024f45a458c05b80e61e16c865b33e58c2a6ad6411dc4f093ff89e1dcf7830f6"
         }
-      }
+      },
+      "authors": [
+        "Juanxi Tian",
+        "Jiadong Hou",
+        "Baiang Li",
+        "Xin Lin",
+        "Zhengbo Jiao",
+        "Weijia Zhang",
+        "Yeying Jin",
+        "Truong Nguyen",
+        "Haitian Zheng",
+        "Zhifei Zhang",
+        "Jianfei Yang",
+        "Ming-Hsuan Yang",
+        "Felix Heide",
+        "Wei Xiong",
+        "Enze Xie",
+        "Wanhua Li"
+      ],
+      "last_author": "Wanhua Li",
+      "authors_source": "https://huggingface.co/api/papers/2611.10771",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.458545+08:00"
     },
     {
       "id": "2611.01112",
@@ -13183,7 +16457,34 @@
           "bytes": 4798558,
           "sha256": "b68cd074509ebb4cfb912f4931c581f255f4046c19b72e520ff4ddc9e3a6e51b"
         }
-      }
+      },
+      "authors": [
+        "Chengcheng Wang",
+        "Yuheng Shi",
+        "Siyu Xu",
+        "Yutong Wang",
+        "Jinjing Zhao",
+        "Chenghao Xia",
+        "Jinqi Liao",
+        "Jiankun Peng",
+        "Ligong Bi",
+        "Yuechuan Ma",
+        "Jiaqi Liu",
+        "Wenbo Wang",
+        "Zijian Wang",
+        "Yuemin Wu",
+        "Minjing Dong",
+        "Xiu Su",
+        "Tao Huang",
+        "Jianyuan Guo",
+        "Chengbin Du",
+        "Yunke Wang",
+        "Chang Xu"
+      ],
+      "last_author": "Chang Xu",
+      "authors_source": "https://huggingface.co/api/papers/2611.01112",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.498010+08:00"
     },
     {
       "id": "2611.09124",
@@ -13247,7 +16548,23 @@
           "bytes": 8140967,
           "sha256": "51694392c61ba973257a2ec36515f9e79c8c5dc6b09ce5b7854e8f48bd5e6bfa"
         }
-      }
+      },
+      "authors": [
+        "Chao Liang",
+        "Ke Chen",
+        "Fengxiaoxiao Li",
+        "Shibo Huang",
+        "Yufeng Sun",
+        "Zhaokai Yin",
+        "Jianhuan Lai",
+        "Haozhe Feng",
+        "Chenghuan Jia",
+        "Zhipeng Zhang"
+      ],
+      "last_author": "Zhipeng Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2611.09124",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.518097+08:00"
     },
     {
       "id": "2611.01729",
@@ -13311,7 +16628,25 @@
           "bytes": 1131394,
           "sha256": "67950bc0f7949da2030cd2d891c0733b71b5b7bf3784483713a62af20280b0bd"
         }
-      }
+      },
+      "authors": [
+        "Jindou Jia",
+        "Jingliang Li",
+        "Kuangji Zuo",
+        "Tuo An",
+        "Yuxuan Hu",
+        "Mengfei Zhao",
+        "Bofan Lyu",
+        "Jiaqi Bai",
+        "Daoyuan Zhu",
+        "Hengyu Dai",
+        "Junpeng Zhang",
+        "Jianfei Yang"
+      ],
+      "last_author": "Jianfei Yang",
+      "authors_source": "https://huggingface.co/api/papers/2611.01729",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.579626+08:00"
     },
     {
       "id": "2611.08449",
@@ -13375,7 +16710,32 @@
           "bytes": 919361,
           "sha256": "4faa27a7e3d0f98a1850699a1d0bddcf0ed75c198acafaaeb1039ae18113caa5"
         }
-      }
+      },
+      "authors": [
+        "Yu-Cheng Chou",
+        "Shihao Wang",
+        "Jin Huang",
+        "Chi-Pin Huang",
+        "Chiao-An Yang",
+        "Xianzhe Fan",
+        "Jing Wang",
+        "Zhiqi Li",
+        "Yuanguo Kuang",
+        "Ruijie Zheng",
+        "Johan Bjorck",
+        "Sifei Liu",
+        "Hang Su",
+        "Abhishek Badki",
+        "Lei Zhang",
+        "Alan Yuille",
+        "Linxi \"Jim'' Fan",
+        "Jan Kautz",
+        "Zhiding Yu"
+      ],
+      "last_author": "Zhiding Yu",
+      "authors_source": "https://huggingface.co/api/papers/2611.08449",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.573005+08:00"
     },
     {
       "id": "2611.08373",
@@ -13439,7 +16799,23 @@
           "bytes": 2428755,
           "sha256": "3e1f8b76e9a8a1141a9d2e34fb36a1296b2d6cc450899b8ff3d7566404c5e959"
         }
-      }
+      },
+      "authors": [
+        "Fuhao Li",
+        "Wenxuan Song",
+        "Qizhou Huang",
+        "Ziyang Zhou",
+        "Jingbo Wang",
+        "Junwu E",
+        "Pengwei Wang",
+        "Yan Wang",
+        "Shunbo Zhou",
+        "Haoang Li"
+      ],
+      "last_author": "Haoang Li",
+      "authors_source": "https://huggingface.co/api/papers/2611.08373",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.600571+08:00"
     },
     {
       "id": "2611.07613",
@@ -13496,7 +16872,19 @@
           "bytes": 3844019,
           "sha256": "9096762d759eecc024956dcf4578b0bbcdb56ca705a4d5d132592df055f3dc6c"
         }
-      }
+      },
+      "authors": [
+        "Kotaro Oishi",
+        "Kazuma Ikeda",
+        "Ryosei Hara",
+        "Ryo Yoshida",
+        "Mariko Isogawa",
+        "Kentaro Yoshioka"
+      ],
+      "last_author": "Kentaro Yoshioka",
+      "authors_source": "https://huggingface.co/api/papers/2611.07613",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.652986+08:00"
     },
     {
       "id": "2611.06817",
@@ -13560,7 +16948,48 @@
           "bytes": 11146989,
           "sha256": "44a1f99a86bb5d5e75278c3273dfa928cab2cdb74bab20efc332af755e4e2e1b"
         }
-      }
+      },
+      "authors": [
+        "Juncheng Ma",
+        "Jiaxin Li",
+        "Jiankai Tu",
+        "Bo Liang",
+        "Guodong Lv",
+        "Yufan Deng",
+        "Junzhe Tang",
+        "Liangzhu Yang",
+        "Chen Bian",
+        "Shukai Gong",
+        "Ye Huang",
+        "Yintianrun Zhang",
+        "Zicong Cao",
+        "Baohao Zhu",
+        "Jianxin Bi",
+        "Tengfei Yan",
+        "Yinyuan Zhang",
+        "Kewei Zhang",
+        "Xinglong Chen",
+        "Kaiqi Chen",
+        "Duomin Wang",
+        "Xiaotian Tang",
+        "Liang Tan",
+        "Li Li",
+        "Yuan Xu",
+        "Haosen Yang",
+        "Yuqi Wang",
+        "Jingfei Xia",
+        "Songyan Huang",
+        "Zhiyang Dou",
+        "Zhen Dong",
+        "Enze Xie",
+        "Wojciech Matusik",
+        "Tat-Seng Chua",
+        "Daquan Zhou"
+      ],
+      "last_author": "Daquan Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.06817",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.669310+08:00"
     },
     {
       "id": "2611.04527",
@@ -13624,7 +17053,21 @@
           "bytes": 845106,
           "sha256": "3e0533e1e598b58a864c31304b01fc29da412d1f18d703a5803e579f401c0956"
         }
-      }
+      },
+      "authors": [
+        "Jaehyeong Jo",
+        "Sangwon Jang",
+        "Sihyun Yu",
+        "Seonghyeon Ye",
+        "Yekyung Nah",
+        "Hojung Jung",
+        "Kimin Lee",
+        "Sung Ju Hwang"
+      ],
+      "last_author": "Sung Ju Hwang",
+      "authors_source": "https://huggingface.co/api/papers/2611.04527",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.695079+08:00"
     },
     {
       "id": "2611.02660",
@@ -13688,7 +17131,17 @@
           "bytes": 2460758,
           "sha256": "ed33efe60e34579d9afc1773dc3c494523b8081650a4ce30ed539fdbdfa5419c"
         }
-      }
+      },
+      "authors": [
+        "Gyeonghun Kim",
+        "Donghoon Kim",
+        "Minsoo Choi",
+        "Suyun Lee"
+      ],
+      "last_author": "Suyun Lee",
+      "authors_source": "https://huggingface.co/api/papers/2611.02660",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.726149+08:00"
     },
     {
       "id": "2611.06918",
@@ -13751,7 +17204,30 @@
           "bytes": 2730422,
           "sha256": "acc2add978cc716a063b38c21f61166aa04e0a673c39c561d9d4a0d00cb15718"
         }
-      }
+      },
+      "authors": [
+        "Weichen Fan",
+        "Haiwen Diao",
+        "Penghao Wu",
+        "Siyuan Hu",
+        "Ziqi Huang",
+        "Tianqi Liu",
+        "Mingze Sun",
+        "Ziyi Wang",
+        "Zhongang Cai",
+        "Hanming Deng",
+        "Quan Wang",
+        "Lei Yang",
+        "Lewei Lu",
+        "Fangzhou Hong",
+        "Zhaoxi Chen",
+        "Dahua Lin",
+        "Ziwei Liu"
+      ],
+      "last_author": "Ziwei Liu",
+      "authors_source": "https://huggingface.co/api/papers/2611.06918",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.770234+08:00"
     },
     {
       "id": "2611.06768",
@@ -13814,7 +17290,23 @@
           "bytes": 2583542,
           "sha256": "f23c43790e5d527d5e5ebc3824892e8d0dc14e7bb179d7fb3884a1902d485162"
         }
-      }
+      },
+      "authors": [
+        "Qiang Wang",
+        "Jianxin Bi",
+        "Shulong Jiang",
+        "Ruiyang Si",
+        "Wenbo Huang",
+        "Kaiqi Chen",
+        "Jiaxin Li",
+        "Liyun Li",
+        "Xuanyi Li",
+        "Daquan Zhou"
+      ],
+      "last_author": "Daquan Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.06768",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.779529+08:00"
     },
     {
       "id": "2611.05320",
@@ -13877,7 +17369,27 @@
           "bytes": 1355229,
           "sha256": "ef05f0c2a1ec6fb62e35995707f01a1877034adde78ce557d6a0f400446923f9"
         }
-      }
+      },
+      "authors": [
+        "Kewei Zhang",
+        "Juncheng Ma",
+        "Guodong Lv",
+        "Duomin Wang",
+        "Feixiang Ruan",
+        "Ruiyang Si",
+        "Chuanrui Zhang",
+        "Yuxuan Chen",
+        "Hao Chen",
+        "Yichen Liu",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Enze Xie",
+        "Daquan Zhou"
+      ],
+      "last_author": "Daquan Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2611.05320",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.803159+08:00"
     },
     {
       "id": "2611.05029",
@@ -13941,7 +17453,14 @@
           "bytes": 1301184,
           "sha256": "ec99f99e9c5aacea47cbb522f5b7fca961602224c090ee0f74e37e646359a359"
         }
-      }
+      },
+      "authors": [
+        "Oswaldo Ludwig"
+      ],
+      "last_author": "Oswaldo Ludwig",
+      "authors_source": "https://huggingface.co/api/papers/2611.05029",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.848126+08:00"
     },
     {
       "id": "2611.04391",
@@ -14004,7 +17523,18 @@
           "bytes": 5769777,
           "sha256": "27406ca53bc9dae6624ad722ab1b593e0b43bdb2e126dcaceaf4683476417907"
         }
-      }
+      },
+      "authors": [
+        "Junhyeong Park",
+        "Wook Jung",
+        "Taeyoung Kim",
+        "Huiwon Jang",
+        "Jinwoo Shin"
+      ],
+      "last_author": "Jinwoo Shin",
+      "authors_source": "https://huggingface.co/api/papers/2611.04391",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.874518+08:00"
     },
     {
       "id": "2611.05377",
@@ -14067,7 +17597,22 @@
           "bytes": 7256787,
           "sha256": "e4ce7130400cc5fbca1de6853c83bcc29fa34a51eee6171635ba93ce50a2f7e3"
         }
-      }
+      },
+      "authors": [
+        "Jisoo Kim",
+        "Chaehyun Kim",
+        "Junsu Kim",
+        "Jiho Park",
+        "Seongchan Kim",
+        "Eunbeen Hong",
+        "Soowon Son",
+        "Fu-En Yang",
+        "Seungryong Kim"
+      ],
+      "last_author": "Seungryong Kim",
+      "authors_source": "https://huggingface.co/api/papers/2611.05377",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.878014+08:00"
     },
     {
       "id": "2611.05275",
@@ -14130,7 +17675,20 @@
           "bytes": 176737,
           "sha256": "cca81c3012c6ba87f98a48b36d0fb64156ba45c8315e486f5dc5971f327f9b7b"
         }
-      }
+      },
+      "authors": [
+        "Pengfei Zhou",
+        "Yixing Ma",
+        "Hexin Wang",
+        "Weidong Tang",
+        "Zhenglin Wan",
+        "Wangbo Zhao",
+        "Yang You"
+      ],
+      "last_author": "Yang You",
+      "authors_source": "https://huggingface.co/api/papers/2611.05275",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.920274+08:00"
     },
     {
       "id": "2611.05163",
@@ -14193,7 +17751,17 @@
           "bytes": 3373811,
           "sha256": "0f10c1e80fe06b423b6b2baf9b31cb3ff41bfb16fea5aa191714f945698c102e"
         }
-      }
+      },
+      "authors": [
+        "Seungyong Lee",
+        "Suhyeok Jang",
+        "Minyoung Kim",
+        "Jinwoo Shin"
+      ],
+      "last_author": "Jinwoo Shin",
+      "authors_source": "https://huggingface.co/api/papers/2611.05163",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.959075+08:00"
     },
     {
       "id": "2611.04870",
@@ -14257,7 +17825,26 @@
           "bytes": 8392837,
           "sha256": "1434b7ce5261f850ca6fe83ffc337cf165b1b7d7a84fa45d9b0826ed8698b472"
         }
-      }
+      },
+      "authors": [
+        "Travis Davies",
+        "Wentao Ma",
+        "Lihao Guo",
+        "Tengfei Ma",
+        "Xiaowen Chang",
+        "Jiafeng Xu",
+        "Shilong Wang",
+        "Yiqi Deng",
+        "Shaowen He",
+        "Xiaoqi Li",
+        "Qian Zhu",
+        "Ran Cheng",
+        "Hao Dong"
+      ],
+      "last_author": "Hao Dong",
+      "authors_source": "https://huggingface.co/api/papers/2611.04870",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.972016+08:00"
     },
     {
       "id": "2611.04166",
@@ -14320,7 +17907,19 @@
           "bytes": 3847699,
           "sha256": "1e28ccb552ed738124e424e01f2d726017d89bc00f7522a46fb6ca065c324ac3"
         }
-      }
+      },
+      "authors": [
+        "Zihao Feng",
+        "Qingzhao Zhang",
+        "Chunyu Xia",
+        "Bo Yu",
+        "Z. Morley Mao",
+        "Ramesh Govindan"
+      ],
+      "last_author": "Ramesh Govindan",
+      "authors_source": "https://huggingface.co/api/papers/2611.04166",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:16.990372+08:00"
     },
     {
       "id": "2611.02497",
@@ -14383,7 +17982,40 @@
           "bytes": 3134546,
           "sha256": "7698b279cbfea26f73991ef94ce874391e3ef834df21cb9a26d22358de2ce23a"
         }
-      }
+      },
+      "authors": [
+        "Tan Sang Nguyen",
+        "Yi Ru Wang",
+        "Shailesh Shailesh",
+        "Gang Yang",
+        "Jiamo Hu",
+        "Jianuo Jiang",
+        "Haoquan Fang",
+        "Zhongzheng Ren",
+        "Zhongyi Luo",
+        "Ian Chong",
+        "Aaron Tung",
+        "Santiago Pravisani",
+        "Minghui Lin",
+        "Yao Mo",
+        "Ishneet Singh",
+        "Benjamin Tee",
+        "Harold Soh",
+        "Siddhartha Srinivasa",
+        "Dieter Fox",
+        "David Hsu",
+        "Haoming Song",
+        "Maxime Ellerbach",
+        "Thomas Wolf",
+        "Pepijn Kooijmans",
+        "Ruijie He",
+        "Michael Cho",
+        "Jiafei Duan"
+      ],
+      "last_author": "Jiafei Duan",
+      "authors_source": "https://huggingface.co/api/papers/2611.02497",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.060780+08:00"
     },
     {
       "id": "2610.00854",
@@ -14446,7 +18078,23 @@
           "bytes": 1929591,
           "sha256": "cefae3ff48bbaea30c9e063917344ec2379c5d960ec6f1553c9d165771f43aa0"
         }
-      }
+      },
+      "authors": [
+        "Haojian Huang",
+        "Pukun Zhao",
+        "Zexi Li",
+        "Yehang Zhang",
+        "Yangkai Wei",
+        "Wenqian Li",
+        "Han Yang",
+        "Kaiwen Zhou",
+        "Ying-Cong Chen",
+        "Yinchuan Li"
+      ],
+      "last_author": "Yinchuan Li",
+      "authors_source": "https://huggingface.co/api/papers/2610.00854",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.056389+08:00"
     },
     {
       "id": "2611.01815",
@@ -14509,7 +18157,16 @@
           "bytes": 1601864,
           "sha256": "0453f963cf8cd65e56f116c710c3fb10dadee8e15623e9f3eeb10c55cc37df6d"
         }
-      }
+      },
+      "authors": [
+        "Anton Hristov",
+        "Aleksandar Slavov",
+        "Vasil Vasilev"
+      ],
+      "last_author": "Vasil Vasilev",
+      "authors_source": "https://huggingface.co/api/papers/2611.01815",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.063885+08:00"
     },
     {
       "id": "2611.01560",
@@ -14572,7 +18229,41 @@
           "bytes": 1722067,
           "sha256": "1f7750a2fd0947b89f15ae20c851f702ff2da27b6ef95c4c3fae3838500485df"
         }
-      }
+      },
+      "authors": [
+        "Jiarui Yuan",
+        "Yuxin Zuo",
+        "Xiaoyu Huang",
+        "Wenbo Zhang",
+        "Kwanyoung Park",
+        "Junlin Yang",
+        "Tianxiang Zhang",
+        "Ruoqu Chen",
+        "Yutao Ouyang",
+        "Bingxiang He",
+        "Xingtai Lv",
+        "Hongjin Wu",
+        "Jiajun Liu",
+        "Jiahao Zhao",
+        "Tianwei Luo",
+        "Haozhan Li",
+        "Cheng Qian",
+        "Jiaxin Ge",
+        "Huan-ang Gao",
+        "Kaisen Yang",
+        "Jiaqi Deng",
+        "Qixin Xu",
+        "Siqiao Huang",
+        "Bowen Zhou",
+        "Mengdi Xu",
+        "Zhiyuan Liu",
+        "Pieter Abbeel",
+        "Ning Ding"
+      ],
+      "last_author": "Ning Ding",
+      "authors_source": "https://huggingface.co/api/papers/2611.01560",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.136131+08:00"
     },
     {
       "id": "2610.41216",
@@ -14635,7 +18326,24 @@
           "bytes": 1342755,
           "sha256": "ed696fdce9fa16cd4ea7807163951336189307240da0ed960039bc32b10e4629"
         }
-      }
+      },
+      "authors": [
+        "Kehong Gong",
+        "Xiaoxu Zheng",
+        "Guanli Hou",
+        "Seunghun Lee",
+        "Mengqi Guo",
+        "Runjia Tan",
+        "Zhengyu Wen",
+        "Qi Wang",
+        "Xiaoyu He",
+        "Mingyuan Zhang",
+        "Michael Bi Mi"
+      ],
+      "last_author": "Michael Bi Mi",
+      "authors_source": "https://huggingface.co/api/papers/2610.41216",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.147551+08:00"
     },
     {
       "id": "2610.39278",
@@ -14698,7 +18406,25 @@
           "bytes": 2021761,
           "sha256": "31f7dde5f2d11de9a3739caa60c09669251586a417122d779d5cbd34764cf627"
         }
-      }
+      },
+      "authors": [
+        "Yuhao Lu",
+        "Jiongxu Chen",
+        "Hexiang Wei",
+        "Jiajin Wu",
+        "Juelin Li",
+        "Mingjian Liang",
+        "Fan Yang",
+        "Zhuowei Liang",
+        "Zihao Liu",
+        "Zhennan Wang",
+        "Sheng Wang",
+        "Lin Shao"
+      ],
+      "last_author": "Lin Shao",
+      "authors_source": "https://huggingface.co/api/papers/2610.39278",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.145417+08:00"
     },
     {
       "id": "2610.42141",
@@ -14761,7 +18487,19 @@
           "bytes": 4012506,
           "sha256": "a8ac97f9be19178c670ba9089d5e8fa9c81a6e93eb188a109f5a61dd3165ab03"
         }
-      }
+      },
+      "authors": [
+        "Shengguang Wu",
+        "Suning Huang",
+        "Cherie Ho",
+        "Ria Doshi",
+        "Hao Zhu",
+        "Serena Yeung-Levy"
+      ],
+      "last_author": "Serena Yeung-Levy",
+      "authors_source": "https://huggingface.co/api/papers/2610.42141",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.217793+08:00"
     },
     {
       "id": "2610.42096",
@@ -14824,7 +18562,18 @@
           "bytes": 714851,
           "sha256": "1fb9e7d2b82d17cf9dea7eb44ef04deb28e08f84987c8898c0581282cad485ef"
         }
-      }
+      },
+      "authors": [
+        "Juntao Cheng",
+        "Jinzhou Tang",
+        "Fan Feng",
+        "Henrik I. Christensen",
+        "Yujia Zheng"
+      ],
+      "last_author": "Yujia Zheng",
+      "authors_source": "https://huggingface.co/api/papers/2610.42096",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.225498+08:00"
     },
     {
       "id": "2610.42053",
@@ -14887,7 +18636,21 @@
           "bytes": 1519205,
           "sha256": "6c880d871b0dbe8f67220bc554f710e489795f7ae89ed966f16a1fbf52a01dd8"
         }
-      }
+      },
+      "authors": [
+        "Pengfei Zhou",
+        "Yixing Ma",
+        "Zhengfeiyang Zhang",
+        "Haoyuan Chen",
+        "Zhenglin Wan",
+        "Hexin Wang",
+        "Wangbo Zhao",
+        "Yang You"
+      ],
+      "last_author": "Yang You",
+      "authors_source": "https://huggingface.co/api/papers/2610.42053",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.229831+08:00"
     },
     {
       "id": "2610.40799",
@@ -14950,7 +18713,19 @@
           "bytes": 2396022,
           "sha256": "bcb6390692d5094bc3f9288d64d7394b5720023934f0c05f653e09497101f5c9"
         }
-      }
+      },
+      "authors": [
+        "Yijia Fan",
+        "Xilin He",
+        "Yilei Jiang",
+        "Dongming Wu",
+        "Jiaxu Wang",
+        "Xiangyu Yue"
+      ],
+      "last_author": "Xiangyu Yue",
+      "authors_source": "https://huggingface.co/api/papers/2610.40799",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.306900+08:00"
     },
     {
       "id": "2610.40748",
@@ -15013,7 +18788,25 @@
           "bytes": 3638540,
           "sha256": "978d3d1b29c147aa995b10c1a45d971b0993bb61feb1dc7e67005f29e7256341"
         }
-      }
+      },
+      "authors": [
+        "Jun Cen",
+        "Yubo Guo",
+        "Hao Li",
+        "Liangkai Li",
+        "Yaoxu Lyu",
+        "Meng Wei",
+        "Zeqi Xiao",
+        "Sizhe Yang",
+        "Yuqiang Yang",
+        "Yifan Ye",
+        "Shanghang Zhang",
+        "Duo Zheng"
+      ],
+      "last_author": "Duo Zheng",
+      "authors_source": "https://huggingface.co/api/papers/2610.40748",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.317135+08:00"
     },
     {
       "id": "2610.40636",
@@ -15076,7 +18869,19 @@
           "bytes": 2358368,
           "sha256": "22f76f73f9be138a148e320f7dd04c869ea119a39c66ca8c8d4c7d98880b999a"
         }
-      }
+      },
+      "authors": [
+        "Baiqiao Yin",
+        "Zhongang Cai",
+        "Ruisi Wang",
+        "Qiwei Liang",
+        "Lei Yang",
+        "Ziwei Liu"
+      ],
+      "last_author": "Ziwei Liu",
+      "authors_source": "https://huggingface.co/api/papers/2610.40636",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.308721+08:00"
     },
     {
       "id": "2610.40373",
@@ -15139,7 +18944,20 @@
           "bytes": 646380,
           "sha256": "e077b163e464f0f44f4a143dc6d5e49025df854bf213e953e1474674cf91e80b"
         }
-      }
+      },
+      "authors": [
+        "Rongxing Ding",
+        "Hongyu Qu",
+        "Kehong Wu",
+        "Xudong Wang",
+        "Fan Zhang",
+        "Xinguang Xiang",
+        "Xiangbo Shu"
+      ],
+      "last_author": "Xiangbo Shu",
+      "authors_source": "https://huggingface.co/api/papers/2610.40373",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.380319+08:00"
     },
     {
       "id": "2610.37393",
@@ -15202,7 +19020,22 @@
           "bytes": 1736521,
           "sha256": "4552db653b64e733a5fa4596ae4ee6b62c6fb439dd3ab8ebaf3329ede1bd7967"
         }
-      }
+      },
+      "authors": [
+        "Sinjae Kang",
+        "Dong Kyu Shin",
+        "Jaehong Kim",
+        "Kamin Lee",
+        "Hyoeun Kim",
+        "Kaixin Wang",
+        "Li Zhao",
+        "Seonghyeon Ye",
+        "Kimin Lee"
+      ],
+      "last_author": "Kimin Lee",
+      "authors_source": "https://huggingface.co/api/papers/2610.37393",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.379177+08:00"
     },
     {
       "id": "2610.35850",
@@ -15265,11 +19098,24 @@
           "bytes": 2529534,
           "sha256": "e4e87dad54cb8561781690fdeadbf6a65bf6c67e26b264458420bfc7b27aae29"
         }
-      }
+      },
+      "authors": [
+        "Guowen Zhang",
+        "Liyi Chen",
+        "Xu Hu",
+        "Pengfei Wang",
+        "Jingfan Chen",
+        "Chenhang He",
+        "Lei Zhang"
+      ],
+      "last_author": "Lei Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2610.35850",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-10T20:18:17.388746+08:00"
     }
   ],
   "last_checked_at": "2026-12-09T23:00:56.002562+08:00",
   "title": "Embodied AI Daily Papers",
-  "today": "2026-12-09",
+  "today": "2026-12-10",
   "timezone": "Asia/Shanghai"
 }
