@@ -868,30 +868,30 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-10 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-11 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
 
 
-**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 153 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
-
-</details>
-
-
 **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 114 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 116 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows into a traffic simulator, in which an LLM server agent writes natural-language "what if..." requests as executable programs, while LLM client agents drive the surrounding vehicles based only on local observations. A video diffusion model conditioned on both the simulation state and street-view imagery then renders the results as realistic street-scene videos from any vehicle at any moment. The paper also proposes Consensus Cache, which makes independently generated viewpoints look like the same world. As a result, a real-city world model no longer stops at "looking like" the city; "how" the traffic moves is also grounded in real data.
+
+</details>
+
+
+**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 84 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
 
 </details>
 
@@ -907,39 +907,6 @@ ManyUp uses 3D pointmaps predicted by a geometry model so that each pixel attend
 </details>
 
 
-**USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.03411_slides.en.pdf?v=5b51bcb98ffb0eb5>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.03411_slides.pdf?v=d4dd804aeb841ad8>) · [arXiv](<https://arxiv.org/abs/2612.03411>) · [Code](<https://github.com/NVlabs/USDCraft>) · [HF](<https://huggingface.co/papers/2612.03411>) · 48 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-USDCraft v2 has a coding agent write "physics-typed" part programs: each part is labeled as a rigid body, rod, shell, or volume, and the coupling between parts is written out explicitly. It also uses a self-improvement loop that writes failure fixes discovered in simulation back into the harness shared by all objects (stability rules, simulation-free checks, in-simulation checks), rather than fixing only the current asset. The result is that, without running any simulation during generation, it produces Isaac Sim assets of everyday mixed-material objects: on DailyAct's deformable objects the action success rate is 90.0% (the previous best method reached 50.1%), and policies trained on these assets transfer to real robots with zero real-world data, achieving success rates of 65%-85%.
-
-</details>
-
-
-**From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05163_slides.en.pdf?v=b17ecc5c5aea4907>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05163_slides.pdf?v=48242f5d3dd4e3b3>) · [arXiv](<https://arxiv.org/abs/2612.05163>) · Code · [HF](<https://huggingface.co/papers/2612.05163>) · 43 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-EviPilot lets a VLM call perception and geometry tools by writing code in a persistent Python workspace. It is first given a cold-start SFT on teacher trajectories and then trained with GRPO, and the training data consists only of static visual question answering (fixed input images, verifiable answers). The learned evidence-use strategy of "when to gather evidence, how to compose tools, and how to fix errors" transfers to closed-loop embodied execution without any simulator rollouts at all: the average score across 12 visual benchmarks goes from 61.05 to 73.44, VIGIL Score from 30.2 to 50.5, EB-ALF success rate from 50.7 to 70.7, and EB-HAB from 46.0 to 63.7.
-
-</details>
-
-
-**WBench-Long: Benchmarking Interactive World Models from Minute to Hour**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05396_slides.en.pdf?v=6abb934f4dbd1b5d>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05396_slides.pdf?v=92832c3e647f85bc>) · [arXiv](<https://arxiv.org/abs/2612.05396>) · [Code](<https://github.com/meituan-longcat/WBench-Long>) · [HF](<https://huggingface.co/papers/2612.05396>) · 35 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-WBench-Long is a first-person navigation benchmark with durations from 1 minute to 1 hour, containing 840 sessions across 120 scenes. It uses three things to make long-horizon evaluation trustworthy: equal-duration inverse-action scripts, local pose estimation in 10-second segments, and a revisit metric with "departure gating + valid-frame gating + off-view control." The authors evaluate 17 open-source interactive world models and find three kinds of problems invisible to minute-level evaluation: nearly half the models hit their native length limit within a few minutes, and after a restart the old scene is basically unrecoverable; among the 9 models that can generate continuously for an hour, 6 show significantly rising turning error in later stages; and spatial memory in all models decays rapidly with the revisit interval, with the strongest, WorldCrafter, achieving an 82.5% revisit success rate within 2 minutes but only 19.4% beyond 10 minutes.
-
-</details>
-
-
 **ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11007_slides.en.pdf?v=580c4dafc0961003>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11007_slides.pdf?v=18f231b6eceeb89d>) · [arXiv](<https://arxiv.org/abs/2612.11007>) · [Code](<https://github.com/DAGroup-PKU/ReEmbody>) · [HF](<https://huggingface.co/papers/2612.11007>) · 35 HF upvotes
 
@@ -951,46 +918,13 @@ ReEmbody first reconstructs the source robot's demonstrations in simulation, the
 </details>
 
 
-**Rethinking Active Perception with Passive VLMs**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.03306_slides.en.pdf?v=6aeb215fc9f5e729>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.03306_slides.pdf?v=657f77b255fbe6fc>) · [arXiv](<https://arxiv.org/abs/2612.03306>) · [Code](<https://github.com/Leesangoh/rethinking-active-perception-code>) · [HF](<https://huggingface.co/papers/2612.03306>) · 34 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-Without any active-perception training and without attaching an external exploration module, the authors let a frozen VLM choose cameras and interaction actions on its own. The approach requires it, at each step, to write out "what evidence is missing," predict "what this action will let me see," and then "review against the actual view." With extended reasoning, this lets Qwen3.8-27B reach 72.8% macro-average accuracy on the 17 tasks of ESI-Bench, only 0.7 points short of the 73.5% the same model achieves when given oracle viewpoints, and on held-out scenes it beats the strongest of five specially designed exploration baselines by 11.2 points. In other words, the premise that "VLMs can see but cannot search" largely does not hold.
-
-</details>
-
-
 **GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.en.pdf?v=8c63380790a6c71c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.pdf?v=dffec0e82d0d2f34>) · [arXiv](<https://arxiv.org/abs/2612.02290>) · [Code](<https://github.com/CognitiveAISystems/GigaEvo-Robotics>) · [HF](<https://huggingface.co/papers/2612.02290>) · 31 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.en.pdf?v=8c63380790a6c71c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02290_slides.pdf?v=dffec0e82d0d2f34>) · [arXiv](<https://arxiv.org/abs/2612.02290>) · [Code](<https://github.com/CognitiveAISystems/GigaEvo-Robotics>) · [HF](<https://huggingface.co/papers/2612.02290>) · 28 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 GigaEvo-Robotics has a coding agent evolve complete controller programs based on failed rollouts, uses parent-child paired evaluation to prevent regressions, and accumulates a cross-task skill library. It reaches 98.36% on MIKASA and 99.63% on RoboMME, but generalization drops markedly when the kitchen is changed or only demonstrations are given.
-
-</details>
-
-
-**AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05439_slides.en.pdf?v=8e07551be7c510d5>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05439_slides.pdf?v=2fce7b7459ddf36b>) · [arXiv](<https://arxiv.org/abs/2612.05439>) · [Code](<https://github.com/rileyluolan/AirViewCars>) · [HF](<https://huggingface.co/papers/2612.05439>) · 27 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-The authors build AirViewCars: drone footage of 1,998 parked vehicles, covering 315 car models and 138,897 cropped images, each annotated with a metric camera position in the vehicle's coordinate frame. They first analyze which aerial viewpoints are useful for recognizing car models, then propose an active recognition framework of "shared recognizer + reinforcement-learning viewpoint selection + brand-specific switching of expert policies." In replay evaluation, the framework sees only the coordinates of candidate camera positions, not the images, when deciding where to capture next. It clearly outperforms random capture when very few views are available, reaching about 74% car-model accuracy with 16 images.
-
-</details>
-
-
-**ABot-World-0.5: Reliable Physical Intelligence via Scaling**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05986_slides.en.pdf?v=7ab50a6d53f63d7e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05986_slides.pdf?v=9931d4b05dd8784c>) · [arXiv](<https://arxiv.org/abs/2612.05986>) · [Code](<https://github.com/amap-cvlab/ABot-World>) · [HF](<https://huggingface.co/papers/2612.05986>) · 25 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-ABot-World-0.5 centers on the "causal chain," combining PhysTracer data, EventAlign audio-video training, physics-oriented self-improvement, and real-time distillation. Scaling data from 150K to 1.2M doubles the physics score; local contact is filled in by data, while multi-agent behavior and long-term memory depend on model capacity.
 
 </details>
 
@@ -1002,6 +936,72 @@ ABot-World-0.5 centers on the "causal chain," combining PhysTracer data, EventAl
 <summary>Summary</summary>
 
 The authors built a manipulation-oriented VLM capability benchmark (VLM-VLA-Bench, with 11,376 multiple-choice questions, 10 tasks, and four input types: single-view, multi-view, temporal, and multi-view temporal), then trained 10 VLA policies from 5 backbones under the same training recipe and evaluated them in closed loop on 50 RoboTwin tasks. The results show that the higher a backbone scores on the VQA subset "matching the policy's input type," the higher the VLA closed-loop success rate generally is (Spearman rho of 0.8-0.9). Activation patching and channel alignment experiments also provide some evidence that the VLM's relevant representations continue to influence action prediction after fine-tuning. However, the sample includes only 5 backbones, the correlation is not statistically significant, and the mechanistic evidence has weak effects, so it can only be considered "partial support."
+
+</details>
+
+
+**Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.39809_slides.en.pdf?v=52d84e00f30ff8a4>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.39809_slides.pdf?v=abf8771e01b2b6c1>) · [arXiv](<https://arxiv.org/abs/2611.39809>) · Code · [HF](<https://huggingface.co/papers/2611.39809>) · 20 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+This is a position-plus-survey paper. The authors propose the \*\*EVA (Embodied Virtual-to-Real Agents)\*\* framework, advocating a path for general-purpose large-model agents that are already highly capable in the software world: first \*\*repeatedly self-improve\*\* in virtual environments built from real data, to the point of being able to "cold-start" into the real world without any real experience, then feed real data back into simulation and continue improving on both the virtual and real sides simultaneously. The paper organizes hundreds of works from around 2026 along three main threads, "environment construction, embodied agents, and recursive self-improvement," and concludes that most of the individual components already exist, but the complete closed loop (especially truly "recursive" improvement, and validating revised virtual worlds on real tasks) remains largely unexplored.
+
+</details>
+
+
+**WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11709_slides.en.pdf?v=90aaed545c1ed4b2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11709_slides.pdf?v=423a415902284f55>) · [arXiv](<https://arxiv.org/abs/2612.11709>) · [Code](<https://github.com/PolyU-VCLab/WorldGround3D>) · [HF](<https://huggingface.co/papers/2612.11709>) · 20 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*WorldGround3D uses a VLM engine to rewrite 12 existing 3D detection datasets into 1 million verified referring/reasoning queries, and on this basis trains a model that "reasons in language space and lifts in geometric space": Qwen3.5-2B + LoRA, connected to a 2D-anchored parallel 3D set decoder. Given a single RGB image and any prompt (category, point, box, free text), the model outputs metric 3D boxes for all targets (0, 1, or many) in one shot. On a self-built benchmark it exceeds the strongest baseline by about 14 ODS, and on conventional 3D detection it is also on par with specialized detectors.\*\*
+
+</details>
+
+
+**Robots Should Not Start Over**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05284_slides.en.pdf?v=96898523a9210527>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05284_slides.pdf?v=a9ad30a59b26ae39>) · [arXiv](<https://arxiv.org/abs/2612.05284>) · [Code](<https://github.com/robbyant-research/Agentic-SnowBall>) · [HF](<https://huggingface.co/papers/2612.05284>) · 18 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*SnowBall equips a frozen VLM robot controller with a "memory agent." It organizes past execution records into a three-tier experience library: raw evidence, cases with applicability conditions, and reusable knowledge. The VLM first checks the applicability conditions before reusing experience, and the execution results in turn revise the experience, forming a snowballing closed loop of "experience guides execution, execution corrects experience." The whole process does not change the model weights, and the robot does not have to start from scratch each time it encounters a new task.\*\*
+
+</details>
+
+
+**GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.40739_slides.en.pdf?v=b1a83488af3b32c3>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.40739_slides.pdf?v=c95c525cdc3c2117>) · [arXiv](<https://arxiv.org/abs/2611.40739>) · [Code](<https://github.com/open-gigaai/giga-world-policy>) · [HF](<https://huggingface.co/papers/2611.40739>) · 16 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*GigaWorld-Policy-0.6 processes about 7,830 hours of first-person human manipulation video into action labels of "arm end-effector trajectories + retargeting to dexterous-hand joints," places them into a unified 94-dimensional action space, and trains a world-action model (WAM) together with robot and simulation data; then, through multi-speed training with "synchronized frame skipping of actions and video," plus online speed selection based on candidate actions, the dexterous-hand policy both learns more and executes faster. The paper reports that it ranks first on Bench2Dex, HandsOn, and four real-robot tasks, with execution speed reaching up to about 2x.\*\*
+
+</details>
+
+
+**GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38624_slides.en.pdf?v=7d8080b51c27c8db>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38624_slides.pdf?v=8e7e59bae35a86d9>) · [arXiv](<https://arxiv.org/abs/2611.38624>) · Code · [HF](<https://huggingface.co/papers/2611.38624>) · 15 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+GC-Motion makes two changes on top of a FloodDiffusion-style rolling-window diffusion forcing framework: during training, it decides what to supervise based on "the time span covered by the text description" (aligned fine-grained text is supervised token by token, while whole-sequence or category labels are used only for whole-window denoising); during decoding, it synthesizes root displacement using predicted foot contacts and foot kinematics. This allows it to absorb 1,086 h of mixed-annotation data without heading drift, reduces the median support-foot velocity of the raw output from 5.08 to 1.44 cm/s, and enables real-time onboard execution on a full-size humanoid robot.
+
+</details>
+
+
+**InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38824_slides.en.pdf?v=bf08a7b90be3fa9f>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.38824_slides.pdf?v=fffe5e8d420eedce>) · [arXiv](<https://arxiv.org/abs/2611.38824>) · Code · [HF](<https://huggingface.co/papers/2611.38824>) · 15 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+InterMo interleaves both parties' speech and its own already-generated motion history, aligned in time, into a single causal token sequence, uses shared self-attention so they update each other at every step, and is then trained with "history mixed with its own predictions + dynamics supervision on the decoded motion." This lets it listen and, in real time, generate upper-body gestures in conversation that "move when it should move and stop when it should stop" (one step every 80 ms, taking 14.6 ms). On a 1,614 h benchmark it achieves an overall score of 89.4, versus 75.7 for the strongest baseline. The same generator, without any robot-specific training, can directly drive two humanoid robots.
 
 </details>
 
@@ -1021,23 +1021,12 @@ The authors built a manipulation-oriented VLM capability benchmark (VLM-VLA-Benc
 
 
 **Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.en.pdf?v=72b34e92d820f938>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.pdf?v=a361044dd83c084b>) · [arXiv](<https://arxiv.org/abs/2611.18397>) · [Code](<https://github.com/RainBowLuoCS/Gamer>) · [HF](<https://huggingface.co/papers/2611.18397>) · 175 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.en.pdf?v=72b34e92d820f938>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.18397_slides.pdf?v=a361044dd83c084b>) · [arXiv](<https://arxiv.org/abs/2611.18397>) · [Code](<https://github.com/RainBowLuoCS/Gamer>) · [HF](<https://huggingface.co/papers/2611.18397>) · 174 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 \*\*Gamer looks only at screen pixels and outputs only native keyboard and mouse actions. It uses a three-stage pipeline of "continued pretraining on cross-game keyboard-and-mouse trajectories -&gt; multi-level instruction fine-tuning with sparse thinking and memory summaries -&gt; temporally aware GRPO online reinforcement learning segmented by memory", together with an in-house low-latency inference engine, Streaming-vLLM (which cuts per-step latency from 1.31 s to 65 ms), to train Qwen3-VL-8B into an agent that can complete long-horizon tasks in real time in Honkai: Star Rail: it reaches milestone accuracies of 80.0% and 83.6% on two held-out side quests and a macro average of 49.7% across 7 categories of mini-games, all clearly higher than the various general-purpose large model baselines.\*\*
-
-</details>
-
-
-**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 153 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
 
 </details>
 
@@ -1065,7 +1054,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 114 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 116 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1086,17 +1075,6 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 </details>
 
 
-**WorldLeague: Benchmarking Physical Agency**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.en.pdf?v=818c3ccc9ded286c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.pdf?v=2b5726befa6c8747>) · [arXiv](<https://arxiv.org/abs/2611.30989>) · [Code](<https://github.com/xyangzhou/WorldLeague>) · [HF](<https://huggingface.co/papers/2611.30989>) · 89 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLMs, VLAs, and WAMs, uniformly along 6 capability dimensions: the score only considers whether the robot's trajectory actually achieves the physical goal. Even the strongest system, Claude Fable 5.2, obtains only 28.58/100 on the Interactive Score, completing 13/60 tasks; among episodes in which a VLM answered all the final-state questions correctly, 71.8% received a physical manipulation score of 0. In other words, there is a wide gap between "understanding and answering correctly" and "actually getting it done".
-
-</details>
-
-
 **EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.en.pdf?v=8d1bb9498713a9ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.pdf?v=35f5b25c5c778227>) · [arXiv](<https://arxiv.org/abs/2611.36464>) · [Code](<https://github.com/NJU-LINK/EmbodiedExploreGym>) · [HF](<https://huggingface.co/papers/2611.36464>) · 88 HF upvotes
 
@@ -1104,6 +1082,28 @@ WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLM
 <summary>Summary</summary>
 
 \*\*The paper builds a 3D interactive environment on UnrealZoo/UE5.7. Spatial computation and pathfinding are both wrapped as tools, and the MLLM is responsible only for high-level "embodied brain" planning. In this environment, the authors construct 307 manually verified long-horizon indoor and outdoor tasks (12 categories, 11 scenes) and evaluate 12 MLLMs. The strongest, Gemini-4-Argon, achieves a success rate of only 67.43%. The largest gaps between models lie in long-term memory and state tracking; 63% of failure cases are caused by early errors propagating all the way through to later stages.\*\*
+
+</details>
+
+
+**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 84 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
+
+</details>
+
+
+**WorldLeague: Benchmarking Physical Agency**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.en.pdf?v=818c3ccc9ded286c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.pdf?v=2b5726befa6c8747>) · [arXiv](<https://arxiv.org/abs/2611.30989>) · [Code](<https://github.com/xyangzhou/WorldLeague>) · [HF](<https://huggingface.co/papers/2611.30989>) · 80 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLMs, VLAs, and WAMs, uniformly along 6 capability dimensions: the score only considers whether the robot's trajectory actually achieves the physical goal. Even the strongest system, Claude Fable 5.2, obtains only 28.58/100 on the Interactive Score, completing 13/60 tasks; among episodes in which a VLM answered all the final-state questions correctly, 71.8% received a physical manipulation score of 0. In other words, there is a wide gap between "understanding and answering correctly" and "actually getting it done".
 
 </details>
 
