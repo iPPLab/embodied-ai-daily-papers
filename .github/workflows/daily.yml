@@ -5,6 +5,10 @@ on:
     - cron: '17 2 * * *'
   workflow_dispatch:
     inputs:
+      author_policy_only:
+        description: '仅核实尾作并应用已审阅的历史 Slides 文字修订；不调用模型、不上传临时附件'
+        type: boolean
+        default: false
       refresh_only:
         description: '更新页面、英文总结/Slides 和代码链接；复用现有中文 PPT'
         type: boolean
@@ -70,7 +74,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends libreoffice-impress poppler-utils fonts-noto-cjk libcairo2
           python -m pip install -r engine/requirements.txt
       - name: Prepare isolated Chinese slide renderer
-        if: ${{ !inputs.refresh_only }}
+        if: ${{ !inputs.refresh_only && !inputs.author_policy_only }}
         run: |
           docker build -f engine/Dockerfile.render -t paper-reading-render:local engine
       - name: Restore verified CLI download
@@ -131,7 +135,7 @@ jobs:
           print('Verified model:', MODEL)
           PY
       - name: Generate paper readings
-        if: ${{ !inputs.refresh_only }}
+        if: ${{ !inputs.refresh_only && !inputs.author_policy_only }}
         working-directory: engine
         env:
           INPUT_DATE: ${{ inputs.date }}
@@ -149,11 +153,16 @@ jobs:
           subprocess.run(args, check=True)
           PY
       - name: Prepare English summaries and code links
+        if: ${{ !inputs.author_policy_only }}
         working-directory: engine
         run: python -u -m pipeline.metadata
       - name: Translate existing slides without changing layout
+        if: ${{ !inputs.author_policy_only }}
         working-directory: engine
         run: python -u -m pipeline.english_slides --previous-site ../public
+      - name: Apply verified last-author presentation policy
+        working-directory: engine
+        run: python -u -m pipeline.author_policy --apply-recovery
       - name: Publish and verify monthly PDF archives
         if: ${{ vars.PDF_STORAGE_OWNER != '' }}
         working-directory: engine
@@ -174,6 +183,7 @@ jobs:
         working-directory: engine
         run: python -m pipeline.build --previous-site ../public
       - name: Save generated publication bundle
+        if: ${{ !inputs.author_policy_only }}
         continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
