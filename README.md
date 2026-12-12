@@ -868,14 +868,14 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-12 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-13 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
 
 
 **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 117 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 119 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -886,7 +886,7 @@ SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows i
 
 
 **Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 86 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 103 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -941,7 +941,7 @@ The authors built a manipulation-oriented VLM capability benchmark (VLM-VLA-Benc
 
 
 **Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.39809_slides.en.pdf?v=52d84e00f30ff8a4>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.39809_slides.pdf?v=abf8771e01b2b6c1>) · [arXiv](<https://arxiv.org/abs/2611.39809>) · Code · [HF](<https://huggingface.co/papers/2611.39809>) · 20 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.39809_slides.en.pdf?v=52d84e00f30ff8a4>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.39809_slides.pdf?v=abf8771e01b2b6c1>) · [arXiv](<https://arxiv.org/abs/2611.39809>) · Code · [HF](<https://huggingface.co/papers/2611.39809>) · 21 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -952,7 +952,7 @@ This is a position-plus-survey paper. The authors propose the \*\*EVA (Embodied 
 
 
 **WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11709_slides.en.pdf?v=90aaed545c1ed4b2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11709_slides.pdf?v=423a415902284f55>) · [arXiv](<https://arxiv.org/abs/2612.11709>) · [Code](<https://github.com/PolyU-VCLab/WorldGround3D>) · [HF](<https://huggingface.co/papers/2612.11709>) · 20 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11709_slides.en.pdf?v=90aaed545c1ed4b2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11709_slides.pdf?v=423a415902284f55>) · [arXiv](<https://arxiv.org/abs/2612.11709>) · [Code](<https://github.com/PolyU-VCLab/WorldGround3D>) · [HF](<https://huggingface.co/papers/2612.11709>) · 21 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -963,7 +963,7 @@ This is a position-plus-survey paper. The authors propose the \*\*EVA (Embodied 
 
 
 **Robots Should Not Start Over**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05284_slides.en.pdf?v=96898523a9210527>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05284_slides.pdf?v=a9ad30a59b26ae39>) · [arXiv](<https://arxiv.org/abs/2612.05284>) · [Code](<https://github.com/robbyant-research/Agentic-SnowBall>) · [HF](<https://huggingface.co/papers/2612.05284>) · 18 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05284_slides.en.pdf?v=96898523a9210527>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05284_slides.pdf?v=a9ad30a59b26ae39>) · [arXiv](<https://arxiv.org/abs/2612.05284>) · [Code](<https://github.com/robbyant-research/Agentic-SnowBall>) · [HF](<https://huggingface.co/papers/2612.05284>) · 19 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1042,6 +1042,17 @@ Since GPT-6 Astra, \*\*Embodied System 2\*\*, composed of "foundation model + em
 </details>
 
 
+**Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 119 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows into a traffic simulator, in which an LLM server agent writes natural-language "what if..." requests as executable programs, while LLM client agents drive the surrounding vehicles based only on local observations. A video diffusion model conditioned on both the simulation state and street-view imagery then renders the results as realistic street-scene videos from any vehicle at any moment. The paper also proposes Consensus Cache, which makes independently generated viewpoints look like the same world. As a result, a real-city world model no longer stops at "looking like" the city; "how" the traffic moves is also grounded in real data.
+
+</details>
+
+
 **EponaX: Recipes for Training and Deploying World-Action Models in the Real World**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.35081_slides.en.pdf?v=d49e2991645935be>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.35081_slides.pdf?v=dc71625835c8cd3f>) · [arXiv](<https://arxiv.org/abs/2611.35081>) · [Code](<https://github.com/GarlicBa/EponaX>) · [HF](<https://huggingface.co/papers/2611.35081>) · 118 HF upvotes
 
@@ -1049,17 +1060,6 @@ Since GPT-6 Astra, \*\*Embodied System 2\*\*, composed of "foundation model + em
 <summary>Summary</summary>
 
 EponaX takes high-definition front-view, compressed surround-view, and language-aligned navigation as inputs; during training it supervises the backbone with long-horizon future prediction, and during deployment TrajLoop reads features layer by layer to generate trajectories. It leads on NAVSIM single-sample results and completed about 240 km at 10Hz on a real vehicle in Shanghai.
-
-</details>
-
-
-**Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 117 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows into a traffic simulator, in which an LLM server agent writes natural-language "what if..." requests as executable programs, while LLM client agents drive the surrounding vehicles based only on local observations. A video diffusion model conditioned on both the simulation state and street-view imagery then renders the results as realistic street-scene videos from any vehicle at any moment. The paper also proposes Consensus Cache, which makes independently generated viewpoints look like the same world. As a result, a real-city world model no longer stops at "looking like" the city; "how" the traffic moves is also grounded in real data.
 
 </details>
 
@@ -1075,6 +1075,17 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 </details>
 
 
+**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 103 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
+
+</details>
+
+
 **EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.en.pdf?v=8d1bb9498713a9ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.pdf?v=35f5b25c5c778227>) · [arXiv](<https://arxiv.org/abs/2611.36464>) · [Code](<https://github.com/NJU-LINK/EmbodiedExploreGym>) · [HF](<https://huggingface.co/papers/2611.36464>) · 89 HF upvotes
 
@@ -1082,17 +1093,6 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 <summary>Summary</summary>
 
 \*\*The paper builds a 3D interactive environment on UnrealZoo/UE5.7. Spatial computation and pathfinding are both wrapped as tools, and the MLLM is responsible only for high-level "embodied brain" planning. In this environment, the authors construct 307 manually verified long-horizon indoor and outdoor tasks (12 categories, 11 scenes) and evaluate 12 MLLMs. The strongest, Gemini-4-Argon, achieves a success rate of only 67.43%. The largest gaps between models lie in long-term memory and state tracking; 63% of failure cases are caused by early errors propagating all the way through to later stages.\*\*
-
-</details>
-
-
-**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 86 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
 
 </details>
 
@@ -1130,13 +1130,13 @@ When commanded to run into a wall, most existing interactive video world models 
 </details>
 
 
-**BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.14815_slides.en.pdf?v=e70a278ce699966c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.14815_slides.pdf?v=31bac8f189992df0>) · [arXiv](<https://arxiv.org/abs/2611.14815>) · Code · [HF](<https://huggingface.co/papers/2611.14815>) · 57 HF upvotes
+**Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.26444_slides.en.pdf?v=faaad5dc93e3b5d6>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.26444_slides.pdf?v=b4b6f0260c967db1>) · [arXiv](<https://arxiv.org/abs/2611.26444>) · [Code](<https://github.com/Mind2Act/Mind2Act_World>) · [HF](<https://huggingface.co/papers/2611.26444>) · 57 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
-BirdDreams no longer treats the scene layout (map, surrounding vehicles' trajectories) as an external input, but instead makes it something the model must predict: using two causal video diffusion Transformers coupled through joint attention, it starts from a single front-view image and simultaneously generates a front-view camera video and a metric-scale schematic BEV video, then translates and rotates the latest BEV frame according to the input ego trajectory to serve as the action condition. As a result, the ego trajectory is followed more accurately, and surrounding vehicles can also react more plausibly to counterfactual ego actions.
+\*\*Mind2Act World uses 30 bimanual simulated manipulation tasks, divided into three views: "testing only memory/reasoning (Mind)," "testing only precise and timely execution (Act)," and "closed-loop composition of the two (Mind2Act)." It evaluates 3 multimodal agents, 4 VLAs, and 2 WAMs over 56,700 episodes, and attributes a cause to every failed episode. The conclusion: the strongest model, GPT-6 Astra, succeeds 52.7% of the time on Mind and 39.0% on Act, but only 12.0% on Mind2Act, and no end-to-end policy exceeds 3.6% on Mind2Act. In other words, individual capabilities do not automatically compose; moreover, most composition tasks fail at the very first physical manipulation step, never even reaching the stage that actually requires composition.\*\*
 
 </details>
 
