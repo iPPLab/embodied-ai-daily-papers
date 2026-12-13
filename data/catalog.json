@@ -2,6 +2,2196 @@
   "version": 1,
   "papers": [
     {
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-10",
+      "likes": 94,
+      "arxiv_url": "https://arxiv.org/abs/2612.17172",
+      "hf_url": "https://huggingface.co/papers/2612.17172",
+      "generated_at": "2026-12-13T22:29:10.642322+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**PyRUA-Coder 1.0 不再让模型在每个动作前写几千 token 的思维链，而是直接写 Python 代码当动作，代码里只夹带一行行\"残差上下文注释\"（RCR）；一个只在仿真里训练的开源 27B 模型（Qwen3.8-27B，SFT 蒸馏 + 二值奖励 GRPO）因此在 5 个仿真基准上都超过了同尺寸的推理型 EEF agent PEAR，token 少 18–45 倍、每轮约 1 秒（单卡 RTX 4090），在没见过的 RoboTwin 2.0 上拿到 57.1%（是最强 VLA/WAM 的 3.8 倍），并能零样本实时控制一台没见过的真实双臂 Franka。**",
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
+      ],
+      "last_author": "Daquan Zhou",
+      "authors_source": "https://huggingface.co/api/papers/2612.17172",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:21:25.320731+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.17172_slides.37845a166d8326fb.pptx"
+      },
+      "summary_en": "**PyRUA-Coder 1.0 no longer has the model write thousands of tokens of chain-of-thought before each action; instead, it directly writes Python code as the action, with only line-by-line \"residual context comments\" (RCR) embedded in the code. As a result, an open-source 27B model trained only in simulation (Qwen3.8-27B, SFT distillation + binary-reward GRPO) outperforms PEAR, a reasoning-based EEF agent of the same size, on all 5 simulation benchmarks, using 18-45x fewer tokens at about 1 second per turn (single RTX 4090 GPU); it reaches 57.1% on the unseen RoboTwin 2.0 (3.8 times the strongest VLA/WAM), and can zero-shot control an unseen real dual-arm Franka in real time.**",
+      "summary_en_source": "6bba26fa6165c38b66d4e2562020755ab5a8ecb3fccfff033c17dfd91de2db3b",
+      "code_url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a",
+      "slides_en_source": "37845a166d8326fb93b572a7dca9d76866a9e12e266da9c78db56a286d706480",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.17172_slides.en.1497739388380055.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.17172_slides.pdf",
+          "bytes": 1632944,
+          "sha256": "a38745f46eecfdd9e2c46959a1eb7fcced02eba1e8e30b3668be0a8520e50d1d"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.17172_slides.en.pdf",
+          "bytes": 1404880,
+          "sha256": "223e9a4593a5994ab0b16b8ef4d7040620f4f0990b44cbb435c21abfd9a16fcf"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.17172_slides.37845a166d8326fb.pptx",
+          "bytes": 2966985,
+          "sha256": "37845a166d8326fb93b572a7dca9d76866a9e12e266da9c78db56a286d706480"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.17172_slides.en.1497739388380055.pptx",
+          "bytes": 2964929,
+          "sha256": "149773938838005574177e1b2ecee4bdf357594a8b252fa2ab0399188a90a580"
+        }
+      },
+      "slide_count": 15
+    },
+    {
+      "id": "2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-10",
+      "likes": 22,
+      "arxiv_url": "https://arxiv.org/abs/2612.17132",
+      "hf_url": "https://huggingface.co/papers/2612.17132",
+      "generated_at": "2026-12-13T22:36:43.358359+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "异步执行的 VLA 是拿\"推理开始时\"的旧画面去规划\"执行开始时\"的动作。WM4VLA 在 VLA 前面串一个世界模型：输入当前画面和已经确定要执行的动作前缀，直接预测动作块开始执行那一刻的 RGB 画面，再让 VLA 基于这张预测图规划。世界模型从 Cosmos-Predict2.5-2B 出发，用一套加速组合压到 RTX 4090 上 31.3 ms 一次（原本 4.18 s）。在 Kinetix、Meta-World MT50 和真机传送带抓球任务上，它都比 RTC、VLASH、REMAC 等实时异步方法更能扛住延迟。",
+      "authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui",
+        "Liuyang Song",
+        "Chenglei Wu",
+        "Hongbo Zhang",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "last_author": "Zhi Wang",
+      "authors_source": "https://huggingface.co/api/papers/2612.17132",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:29:10.706762+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17132_slides.pdf?v=8d1d154aed04d0c7",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.17132_slides.02453ced8cef866c.pptx"
+      },
+      "summary_en": "An asynchronously executed VLA uses the stale frame from \"when inference starts\" to plan actions for \"when execution starts\". WM4VLA places a world model in series before the VLA: given the current frame and the action prefix already committed for execution, it directly predicts the RGB frame at the moment the action chunk begins executing, and the VLA then plans based on this predicted image. The world model starts from Cosmos-Predict2.5-2B and is brought down, via a combination of acceleration techniques, to 31.3 ms per call on an RTX 4090 (originally 4.18 s). On Kinetix, Meta-World MT50, and a real-robot conveyor-belt ball-grasping task, it withstands latency better than real-time asynchronous methods such as RTC, VLASH, and REMAC.",
+      "summary_en_source": "a064fdc967fee4b66d926f649705c09612abcc375915e6c8ea9d325722cf79ab",
+      "code_url": "https://github.com/ky-ji/WM4VLA",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17132_slides.en.pdf?v=954c1c3691997631",
+      "slides_en_source": "02453ced8cef866cf0955ed0697af0dbb9eb37cc79d1cd42eacd8193b252a97f",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17132_slides.en.pdf?v=954c1c3691997631",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.17132_slides.en.14aefe90073deb98.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.17132_slides.pdf",
+          "bytes": 1265848,
+          "sha256": "8d1d154aed04d0c7d78f1fe51281132e2e3019c4cc2b0b7e46ae344184fda1d8"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.17132_slides.en.pdf",
+          "bytes": 1047538,
+          "sha256": "954c1c36919976315aba4aad2fab8d51de7628291cfc49bcf49aa768e8bad283"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17132_slides.pdf?v=8d1d154aed04d0c7",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.17132_slides.02453ced8cef866c.pptx",
+          "bytes": 1627055,
+          "sha256": "02453ced8cef866cf0955ed0697af0dbb9eb37cc79d1cd42eacd8193b252a97f"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.17132_slides.en.14aefe90073deb98.pptx",
+          "bytes": 1625308,
+          "sha256": "14aefe90073deb98a5857ee97c6f44bc29d69fc33088cbd80e06c2f28514d1e7"
+        }
+      },
+      "slide_count": 14
+    },
+    {
+      "id": "2612.16918",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-10",
+      "likes": 37,
+      "arxiv_url": "https://arxiv.org/abs/2612.16918",
+      "hf_url": "https://huggingface.co/papers/2612.16918",
+      "generated_at": "2026-12-13T22:28:53.441446+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "MiDiVLA 用多尺度残差量化给\"视频潜动作\"建了一个层级：通过\"退化约束\"把动作信息压到最粗的第一尺度（9 个 token），再用\"时间组合\"约束让它变成可叠加的可复用动态，细节外观则交给更细的尺度；只拿第一尺度 token 作伪标签做 VLA 预训练。在 EgoDex 预训练下，SimplerEnv 平均成功率比 LAPA 从 52.1% 提到 64.6%，Franka 真机从 38.7% 提到 61.7%。",
+      "authors": [
+        "Weiyu Zhao",
+        "Haozhe Xie",
+        "Shuo Yang",
+        "Sizhe Zhao",
+        "Huan Wang",
+        "Shuigen Wang",
+        "Qinglin Liu",
+        "Chenyang Wang",
+        "Shengping Zhang",
+        "Xiangyang Ji"
+      ],
+      "last_author": "Xiangyang Ji",
+      "authors_source": "https://huggingface.co/api/papers/2612.16918",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:21:25.321237+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16918_slides.pdf?v=17e2d2e953f11040",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.16918_slides.0ce68f939ae0c4d2.pptx"
+      },
+      "summary_en": "MiDiVLA uses multi-scale residual quantization to build a hierarchy for \"video latent actions\": a \"degradation constraint\" compresses action information into the coarsest first scale (9 tokens), and a \"temporal composition\" constraint then turns it into additive, reusable dynamics, while fine-grained appearance details are left to the finer scales; only the first-scale tokens are used as pseudo-labels for VLA pretraining. With pretraining on EgoDex, the average success rate on SimplerEnv rises from 52.1% (LAPA) to 64.6%, and on a real Franka robot from 38.7% to 61.7%.",
+      "summary_en_source": "18489b12ad383044e09f6371a92e39677a1f61314841d2ca709ad75881b780ba",
+      "code_url": "https://github.com/Weiyu0726/MiDiVLA",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16918_slides.en.pdf?v=c444e34890d16be4",
+      "slides_en_source": "0ce68f939ae0c4d232acb7ef44dcff3a7dce639ddc90e3ce63337a053920a28c",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16918_slides.en.pdf?v=c444e34890d16be4",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.16918_slides.en.b5bf65ffc7f0b596.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.16918_slides.pdf",
+          "bytes": 1536594,
+          "sha256": "17e2d2e953f11040a4d00ec398e9843dee7241f980629dd732b730d96a39f284"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.16918_slides.en.pdf",
+          "bytes": 1329678,
+          "sha256": "c444e34890d16be4d53cf8316bb387f128b7eb4a8b3fe2ddd29b5e6febab2f1d"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16918_slides.pdf?v=17e2d2e953f11040",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.16918_slides.0ce68f939ae0c4d2.pptx",
+          "bytes": 2926009,
+          "sha256": "0ce68f939ae0c4d232acb7ef44dcff3a7dce639ddc90e3ce63337a053920a28c"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.16918_slides.en.b5bf65ffc7f0b596.pptx",
+          "bytes": 2924315,
+          "sha256": "b5bf65ffc7f0b5964000684a2f237ba126ac261ddfe34d5fbba190acb2ca3864"
+        }
+      },
+      "slide_count": 15
+    },
+    {
+      "id": "2612.16508",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-10",
+      "likes": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.16508",
+      "hf_url": "https://huggingface.co/papers/2612.16508",
+      "generated_at": "2026-12-13T23:28:48.993120+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**FlowRDM 把流模型（flow model）的奖励后训练看成\"表示分布匹配\"：一组共享同一 prompt 或同一状态的样本，按奖励重新加权后得到一个目标分布；在固定特征空间里用 MMD 的 witness 函数梯度，给每个样本算出\"往附近高奖励样本靠、离开附近低奖励样本\"的位移方向，再把这个方向写进速度场的回归目标。整个过程既不需要奖励可微，也不需要采样器的似然。同一套框架在文生图、文生视频、世界模型、闭环自动驾驶、机器人操作和人形动作跟踪上都持平或超过了 DiffusionART、DiffusionNFT、Flow-GRPO、FPO++ 和 PPO。**",
+      "authors": [
+        "Lan Feng",
+        "Peter Karkus",
+        "Maximilian Igl",
+        "Yuxiao Chen",
+        "Daniel Dauner",
+        "Alexander Naumann",
+        "Jef Packer",
+        "Wenhao Ding",
+        "Xiangyu Chen",
+        "Alexandre Alahi",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "last_author": "Marco Pavone",
+      "authors_source": "https://huggingface.co/api/papers/2612.16508",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:19:03.604630+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16508_slides.pdf?v=c32fb6fa87f937ab",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.16508_slides.6539408cdc3a850d.pptx"
+      },
+      "summary_en": "**FlowRDM treats reward post-training of flow models as \"representation distribution matching\": a group of samples sharing the same prompt or the same state is reweighted by reward to obtain a target distribution; in a fixed feature space, the gradient of the MMD witness function is used to compute, for each sample, a displacement direction that \"moves toward nearby high-reward samples and away from nearby low-reward samples,\" and this direction is then written into the regression target of the velocity field. The whole process requires neither a differentiable reward nor the sampler's likelihood. The same framework matches or exceeds DiffusionART, DiffusionNFT, Flow-GRPO, FPO++, and PPO on text-to-image, text-to-video, world models, closed-loop autonomous driving, robotic manipulation, and humanoid motion tracking.**",
+      "summary_en_source": "5c5f31b11b105ec49637b0ba5680e043f6c09106ed3d28f86aaffbb1726f8fa5",
+      "code_url": "https://github.com/vita-epfl/FlowRDM",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16508_slides.en.pdf?v=cf7f1f9d4106f59d",
+      "slides_en_source": "6539408cdc3a850d3056d25a43292ab5c8406a57a8cadb2b4b8e51759014fad4",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16508_slides.en.pdf?v=cf7f1f9d4106f59d",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.16508_slides.en.7d1bb9fa27c104d9.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.16508_slides.pdf",
+          "bytes": 1162323,
+          "sha256": "c32fb6fa87f937ab28d31f0c7ca85500f12806545015f438784a6ee8faff0c29"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.16508_slides.en.pdf",
+          "bytes": 949041,
+          "sha256": "cf7f1f9d4106f59d3695de7c951ca0f46ace9c9d1281c3e011efb97dc7ace87a"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16508_slides.pdf?v=c32fb6fa87f937ab",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.16508_slides.6539408cdc3a850d.pptx",
+          "bytes": 1776295,
+          "sha256": "6539408cdc3a850d3056d25a43292ab5c8406a57a8cadb2b4b8e51759014fad4"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.16508_slides.en.7d1bb9fa27c104d9.pptx",
+          "bytes": 1774087,
+          "sha256": "7d1bb9fa27c104d900e6d732ff40304ff3e7b8c86e003ef135cb401002e53e77"
+        }
+      },
+      "slide_count": 15
+    },
+    {
+      "id": "2612.15683",
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 14,
+      "arxiv_url": "https://arxiv.org/abs/2612.15683",
+      "hf_url": "https://huggingface.co/papers/2612.15683",
+      "generated_at": "2026-12-13T23:05:30.933090+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "FORM-HOI 只用 4 台同步立体相机拍摄，不贴标记点、不穿传感器，把 FoundationStereo、SAM3D-Body、FoundationPose 等视觉基础模型的逐视角预测融合成全身动作和度量尺度的 6-DoF 物体轨迹，几乎全自动地标出了一个 43.6 小时、50 名被试、96 个物体的 4D 人-物交互数据集。标注精度达到厘米级，交互还被迁移到 Unitree G1 人形机器人上，并在物理仿真里跑通。用它训练能提升 HOI 重建、动作预测和人形机器人策略学习的效果。",
+      "authors": [
+        "Daniel Zou",
+        "Shalin Jain",
+        "Xianghui Xie",
+        "Ziqiang Huang",
+        "Hang Qiu",
+        "Umar Iqbal",
+        "Jiefeng Li",
+        "Jingrui Yu",
+        "Aleksandr Efitorov",
+        "Xinghao Zhu",
+        "Huihua Zhao",
+        "Jan Kautz",
+        "Yan Chang",
+        "Soha Pouya",
+        "Stan Birchfield",
+        "Hesam Rabeti",
+        "Bowen Wen"
+      ],
+      "last_author": "Bowen Wen",
+      "authors_source": "https://huggingface.co/api/papers/2612.15683",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:58:22.741822+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15683_slides.pdf?v=b8ece97ce1e89ac4",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.15683_slides.087b340661ad58ee.pptx"
+      },
+      "summary_en": "Using only 4 synchronized stereo cameras, with no markers and no worn sensors, FORM-HOI fuses per-view predictions from vision foundation models such as FoundationStereo, SAM3D-Body, and FoundationPose into whole-body motion and metric-scale 6-DoF object trajectories, annotating almost fully automatically a 4D human-object interaction dataset of 43.6 hours, 50 subjects, and 96 objects. Annotation accuracy reaches the centimeter level, and the interactions are also transferred to a Unitree G1 humanoid robot and successfully run in physics simulation. Training with it improves HOI reconstruction, motion prediction, and humanoid robot policy learning.",
+      "summary_en_source": "15f4938ba84fb35424c2bf0b3a7016ed0ae9f8aee85db0dcf53a7b1e4e29a8a3",
+      "code_url": null,
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15683_slides.en.pdf?v=be5a704b575d47db",
+      "slides_en_source": "087b340661ad58ee73390efd9907e34a5cc1e665ff0e4f6b3bdb8aa0dc05e850",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15683_slides.en.pdf?v=be5a704b575d47db",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.15683_slides.en.dcaad07a6dfb4b11.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.15683_slides.pdf",
+          "bytes": 1135630,
+          "sha256": "b8ece97ce1e89ac44a51d0c2fae644bc03d614167ef0f11e99fd77276328d3fb"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.15683_slides.en.pdf",
+          "bytes": 881195,
+          "sha256": "be5a704b575d47dbe8a0d5844afa5aab24a1f74912b14c3695a1573980913b69"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15683_slides.pdf?v=b8ece97ce1e89ac4",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.15683_slides.087b340661ad58ee.pptx",
+          "bytes": 969539,
+          "sha256": "087b340661ad58ee73390efd9907e34a5cc1e665ff0e4f6b3bdb8aa0dc05e850"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.15683_slides.en.dcaad07a6dfb4b11.pptx",
+          "bytes": 967218,
+          "sha256": "dcaad07a6dfb4b11442396dc3b9c9194e7593ef787a379f263699b992da3c8c5"
+        }
+      },
+      "slide_count": 15
+    },
+    {
+      "id": "2612.15277",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 6,
+      "arxiv_url": "https://arxiv.org/abs/2612.15277",
+      "hf_url": "https://huggingface.co/papers/2612.15277",
+      "generated_at": "2026-12-13T23:26:08.896279+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**Steer-S1 在 6,500 小时的 SteerData 上做“可操控性预训练”，让世界-动作模型（WAM）既能自己干活，又能听懂 VLM 用“子任务文字 + 目标框 + 2D 轨迹”给出的指令。VLM 负责“做什么、对哪个物体、大致怎么动”，Steer-S1 负责精细执行。结果是在 RoboTwin、RoboDojo 和真机上都优于纯 VLA/WAM，也优于 VLM 直接控制，同时 VLM 的 token 消耗减少 96% 以上，单回合耗时最多缩短 22 倍。**",
+      "authors": [
+        "Hanyang Yu",
+        "Haitao Lin",
+        "Qijin She",
+        "Wun Lam Yeung",
+        "Yu Liu",
+        "Yutong Wang",
+        "Jingbo Zhang",
+        "Zeyu Huang",
+        "He Zhang",
+        "Zeming Li",
+        "Ping Tan"
+      ],
+      "last_author": "Ping Tan",
+      "authors_source": "https://huggingface.co/api/papers/2612.15277",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:16:31.819082+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15277_slides.pdf?v=1575c7a86bb66d7a",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.15277_slides.eb5cadb002eeda59.pptx"
+      },
+      "summary_en": "**Steer-S1 performs \"steerability pretraining\" on the 6,500-hour SteerData, enabling a world-action model (WAM) both to carry out tasks on its own and to understand instructions given by a VLM in the form of \"subtask text + target box + 2D trajectory.\" The VLM is responsible for \"what to do, on which object, and roughly how to move,\" while Steer-S1 handles fine-grained execution. As a result, it outperforms pure VLAs/WAMs on RoboTwin, RoboDojo, and real robots, and also outperforms direct VLM control, while reducing VLM token consumption by more than 96% and shortening per-episode time by up to 22x.**",
+      "summary_en_source": "4a79a2d0e3e7218a8eccebd440c7f9aadb8977560cf5c38a6ab7ab44c0f212fc",
+      "code_url": "https://github.com/hanyangyu1021/Steer-S1",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15277_slides.en.pdf?v=d82e976496b56430",
+      "slides_en_source": "eb5cadb002eeda59b7e2876b7728d893bfce88ef0e1f62ed9efdba92ca2c3e26",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15277_slides.en.pdf?v=d82e976496b56430",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.15277_slides.en.c7171152e98d4ab9.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.15277_slides.pdf",
+          "bytes": 2161805,
+          "sha256": "1575c7a86bb66d7a273a5c4f41448d0f3e8c5fb619ea35a3bb5801a8c98e1c53"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.15277_slides.en.pdf",
+          "bytes": 1926821,
+          "sha256": "d82e976496b56430047362b288ae3ef4324db5a8b9bbb3cd0788c1dd553902c8"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15277_slides.pdf?v=1575c7a86bb66d7a",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.15277_slides.eb5cadb002eeda59.pptx",
+          "bytes": 5766740,
+          "sha256": "eb5cadb002eeda59b7e2876b7728d893bfce88ef0e1f62ed9efdba92ca2c3e26"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.15277_slides.en.c7171152e98d4ab9.pptx",
+          "bytes": 5764018,
+          "sha256": "c7171152e98d4ab91bb038f6f456df669ac98d658d319bc4789942a2c1545f1f"
+        }
+      },
+      "slide_count": 18
+    },
+    {
+      "id": "2612.14377",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 33,
+      "arxiv_url": "https://arxiv.org/abs/2612.14377",
+      "hf_url": "https://huggingface.co/papers/2612.14377",
+      "generated_at": "2026-12-13T22:28:54.878654+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "MobileRUA 让一个通用多模态大模型（GPT-6.2-sol）直接当家用移动操作机器人的\"大脑\"。它给模型三样东西：一是空间提示，包括把左右臂可达区域叠加到头部相机画面上、在线 SLAM 建出的 TSDF 俯视地图、抓取预览；二是离线提炼的文字任务先验；三是\"目标级 + 运动级\"两层可切换的动作原语。不做逐任务训练、不按任务路由，它在 BEHAVIOR-1K 的 100 个任务上拿到 Q-score 0.5485、成功率 42%（对比同类通用 agent RoboHarness V2 的 0.4572 / 26%），在 RobotAgentBench 上五维平均 70.5，排名第一。",
+      "authors": [
+        "Zetian Song",
+        "Yijin Wang",
+        "Qize Yu",
+        "Yue Chen",
+        "Minghua He",
+        "Wenxuan Song",
+        "Hongming Chen",
+        "Yan Qin",
+        "Lianrui Fan",
+        "Haocheng Tang",
+        "Lihui Niu",
+        "Shiyu Huang",
+        "Haoang Li",
+        "Ping Luo",
+        "Jiaqi Zhang",
+        "Siwei Ma",
+        "Wen Gao"
+      ],
+      "last_author": "Wen Gao",
+      "authors_source": "https://huggingface.co/api/papers/2612.14377",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:21:25.320957+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14377_slides.pdf?v=643ff6f50e5265ba",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14377_slides.b14203b008c42803.pptx"
+      },
+      "summary_en": "MobileRUA lets a general-purpose multimodal large model (GPT-6.2-sol) directly serve as the \"brain\" of a household mobile manipulation robot. It gives the model three things: first, spatial prompts, including the reachable regions of the left and right arms overlaid on the head camera image, a top-down TSDF map built by online SLAM, and grasp previews; second, textual task priors distilled offline; and third, action primitives at two switchable levels, \"goal level + motion level\". Without per-task training or per-task routing, it achieves a Q-score of 0.5485 and a 42% success rate on the 100 tasks of BEHAVIOR-1K (compared with 0.4572 / 26% for RoboHarness V2, a comparable general-purpose agent), and an average of 70.5 across five dimensions on RobotAgentBench, ranking first.",
+      "summary_en_source": "39939627312f078dd66d5f92ab768ee843c11ce7f00f9b0fc76384d5b145313d",
+      "code_url": "https://github.com/kaname-madoka18/MobileRUA",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14377_slides.en.pdf?v=d890f2d9e574649f",
+      "slides_en_source": "b14203b008c42803a7bcf0fda75e99d5d0e88561d031b0bb381c395b4ce624bf",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14377_slides.en.pdf?v=d890f2d9e574649f",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14377_slides.en.a4644e42da3da229.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14377_slides.pdf",
+          "bytes": 1367556,
+          "sha256": "643ff6f50e5265baa5ae20727fe9b2fc0f6913484e35c1f03aed961b31ae61de"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14377_slides.en.pdf",
+          "bytes": 1100303,
+          "sha256": "d890f2d9e574649f7c43cd4d09991cda1efd7dd53691882a560cb392ee7fd2be"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14377_slides.pdf?v=643ff6f50e5265ba",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.14377_slides.b14203b008c42803.pptx",
+          "bytes": 2570366,
+          "sha256": "b14203b008c42803a7bcf0fda75e99d5d0e88561d031b0bb381c395b4ce624bf"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.14377_slides.en.a4644e42da3da229.pptx",
+          "bytes": 2568183,
+          "sha256": "a4644e42da3da2299883b3af19381f1a173a831978a42c29955e38265194db5f"
+        }
+      },
+      "slide_count": 15
+    },
+    {
+      "id": "2612.13611",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-08",
+      "likes": 3,
+      "arxiv_url": "https://arxiv.org/abs/2612.13611",
+      "hf_url": "https://huggingface.co/papers/2612.13611",
+      "generated_at": "2026-12-13T23:08:55.577108+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**VAGA 先用纯视觉信号定位动作事件的边界：光流跟踪背景推断机身和手臂的运动，CoTracker 跟踪手指关键点。然后让 VLM 依据这些边界上的关键帧和运动标签，把细粒度的“动作事件”聚合成子任务，而不是让 VLM 在均匀采样的帧里自己猜边界。这样在 150 集人工标注的 VAGA-Bench 上 mIoU 从最强基线的 54.3% 提到 64.5%，用这些标注训练的高层策略 + π0.5 VLA 和世界模型也都略好于其他标注方法。**",
+      "authors": [
+        "Zijing Hu",
+        "Fengda Zhang",
+        "Kesen Zhao",
+        "Jiachun Pan",
+        "Mingze Zhou",
+        "Weijia Wu",
+        "Kun Kuang"
+      ],
+      "last_author": "Kun Kuang",
+      "authors_source": "https://huggingface.co/api/papers/2612.13611",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:02:28.708922+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13611_slides.pdf?v=06d7c70b88d93723",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.13611_slides.173345254ced5245.pptx"
+      },
+      "summary_en": "**VAGA first localizes the boundaries of action events using purely visual signals: optical flow tracks the background to infer body and arm motion, and CoTracker tracks finger keypoints. It then has a VLM aggregate fine-grained \"action events\" into subtasks based on the keyframes and motion labels at these boundaries, rather than having the VLM guess boundaries on its own from uniformly sampled frames. As a result, on the 150-episode human-annotated VAGA-Bench, mIoU rises from 54.3% for the strongest baseline to 64.5%, and the high-level policy + π0.5 VLA and the world model trained with these annotations are also slightly better than with other annotation methods.**",
+      "summary_en_source": "28e1802dbbefadce212c962b7e312f19bb291b5c9a486d0dc0d8e3217b484ab2",
+      "code_url": "https://github.com/hu-zijing/VAGA",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13611_slides.en.pdf?v=8e1fde5890ae6df8",
+      "slides_en_source": "173345254ced524548fd932c7c53259ace9a75218eff574ea5316dcda64c8a6c",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13611_slides.en.pdf?v=8e1fde5890ae6df8",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.13611_slides.en.d9adda8a2d9c7de0.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.13611_slides.pdf",
+          "bytes": 1980495,
+          "sha256": "06d7c70b88d937232a2efbfcbafa84af02e9566e4259ff5fcdb022d0be1b42c3"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.13611_slides.en.pdf",
+          "bytes": 1754483,
+          "sha256": "8e1fde5890ae6df884b936deacbca3763d3522bc3acce9d0700993c0feb69eb0"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13611_slides.pdf?v=06d7c70b88d93723",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.13611_slides.173345254ced5245.pptx",
+          "bytes": 4095700,
+          "sha256": "173345254ced524548fd932c7c53259ace9a75218eff574ea5316dcda64c8a6c"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.13611_slides.en.d9adda8a2d9c7de0.pptx",
+          "bytes": 4093610,
+          "sha256": "d9adda8a2d9c7de06f8fd9f08d3b3ec678a33e911b998335afc13921f5c32f25"
+        }
+      },
+      "slide_count": 13
+    },
+    {
+      "id": "2612.09231",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "hf_dates": [
+        "2026-12-11"
+      ],
+      "published_at": "2026-12-05",
+      "likes": 0,
+      "arxiv_url": "https://arxiv.org/abs/2612.09231",
+      "hf_url": "https://huggingface.co/papers/2612.09231",
+      "generated_at": "2026-12-13T23:33:15.962234+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**OmniDiMM 把 4M 系列的\"万物皆 token + 多模态掩码建模\"范式扩展到 3D：作者为 NeRF、UDF、体素、3DGS、部件特征等 7 种 3D 表示自制了离散 tokenizer，在约 97 万个 Objaverse-XL 物体上用 1B 参数编码器-解码器 Transformer 联合训练 20 种 1D/2D/3D 模态。得到的单一模型能做任意模态之间的互转（单图生成 3D、新视角合成、NeRF→UDF、带纹理贴图、检索）；把编码器迁移到灵巧抓取、NOCS 位姿估计等具身任务时，效果也很好。**",
+      "authors": [
+        "Jason Toskov",
+        "Oriol Barbany",
+        "Rishubh Singh",
+        "Jinya Sakurai",
+        "Efe Tarhan",
+        "Oğuzhan Fatih Kar",
+        "Roman Bachmann",
+        "Amir Zadeh",
+        "Jesse Allardice",
+        "Chuan Li",
+        "Carme Torras",
+        "Afshin Dehghan",
+        "Amir Zamir"
+      ],
+      "last_author": "Amir Zamir",
+      "authors_source": "https://huggingface.co/api/papers/2612.09231",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:26:08.984812+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09231_slides.pdf?v=97092f0a95041de9",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.09231_slides.7d7c2ab288d65eef.pptx"
+      },
+      "summary_en": "**OmniDiMM extends the 4M series' \"everything is a token + multimodal masked modeling\" paradigm to 3D: the authors build their own discrete tokenizers for 7 kinds of 3D representations, including NeRF, UDF, voxels, 3DGS, and part features, and jointly train 20 1D/2D/3D modalities with a 1B-parameter encoder-decoder Transformer on about 970,000 Objaverse-XL objects. The resulting single model can convert between any modalities (single-image-to-3D generation, novel view synthesis, NeRF→UDF, texture mapping, retrieval); when the encoder is transferred to embodied tasks such as dexterous grasping and NOCS pose estimation, it also performs well.**",
+      "summary_en_source": "e040a4d48e3ec16e4d62a06d90a13309e974534d41b15e1be37aa0e116b78f81",
+      "code_url": "https://github.com/EPFL-VILAB/omnidimm",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09231_slides.en.pdf?v=fbcd851eea3fb7b8",
+      "slides_en_source": "7d7c2ab288d65eefb1742f026901d42b9b3b3bc502ae6c1ce491515281828c8d",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09231_slides.en.pdf?v=fbcd851eea3fb7b8",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.09231_slides.en.bb0626f297c1313e.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.09231_slides.pdf",
+          "bytes": 2170404,
+          "sha256": "97092f0a95041de94336d833d5e280695bcec204950c2496dd6082a2f27b876c"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.09231_slides.en.pdf",
+          "bytes": 1952170,
+          "sha256": "fbcd851eea3fb7b8cca62cbd01f208d4ea985adc456306bbc4967506a2867cde"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09231_slides.pdf?v=97092f0a95041de9",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.09231_slides.7d7c2ab288d65eef.pptx",
+          "bytes": 4543461,
+          "sha256": "7d7c2ab288d65eefb1742f026901d42b9b3b3bc502ae6c1ce491515281828c8d"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.09231_slides.en.bb0626f297c1313e.pptx",
+          "bytes": 4541196,
+          "sha256": "bb0626f297c1313e645f047b6ee3ed5427674b7b6824fd84205d5b268c33b173"
+        }
+      },
+      "slide_count": 16
+    },
+    {
+      "id": "2612.15352",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 15,
+      "arxiv_url": "https://arxiv.org/abs/2612.15352",
+      "hf_url": "https://huggingface.co/papers/2612.15352",
+      "generated_at": "2026-12-13T22:53:02.080981+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**RDE 把直接写代码控制机器人的大模型智能体放进 6 个仿真工作场所（家、办公室、医院、图书馆、餐厅、超市），连续上岗 10 个工作日。场景当天不重置，有带状态的模拟用户，规则藏着不明说，靠物理真值打分。结果显示：在只给底层电机接口时，只有 GPT-6.2 Astra 和 Sol 两个模型能拿到约 31%，其余都不到 7%；头部模型能靠跨天积累的笔记和控制脚本逐渐变好；用模拟用户当裁判会系统性地高估完成率。**",
+      "authors": [
+        "Jiaji Deng",
+        "Hao Chen",
+        "Yue Wu",
+        "Zhaoyang Liu",
+        "Bolin Ding"
+      ],
+      "last_author": "Bolin Ding",
+      "authors_source": "https://huggingface.co/api/papers/2612.15352",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:45:24.914894+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15352_slides.pdf?v=cf823947ee6835df",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.15352_slides.f084f4e684859a4a.pptx"
+      },
+      "summary_en": "**RDE places large-model agents that control robots by directly writing code into 6 simulated workplaces (home, office, hospital, library, restaurant, supermarket), working continuously for 10 workdays. Scenes are not reset within a day, there are stateful simulated users, rules are hidden and left unstated, and scoring relies on physical ground truth. Results show: when given only low-level motor interfaces, only two models, GPT-6.2 Astra and Sol, reach about 31%, while all others score below 7%; top models can gradually improve by relying on notes and control scripts accumulated across days; using simulated users as judges systematically overestimates completion rates.**",
+      "summary_en_source": "1031d12a858a168aaae2d787330b4ab7fba05d364a7f99345b0928f6a3d24e9b",
+      "code_url": "https://github.com/tapeo-ai/robot-daily-exam",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15352_slides.en.pdf?v=b7cf3a3d25dd18cc",
+      "slides_en_source": "f084f4e684859a4a27f77adcfbb298fafb858826d42d021268398d48fe4dd9e1",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15352_slides.en.pdf?v=b7cf3a3d25dd18cc",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.15352_slides.en.be9e2268b884e763.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.15352_slides.pdf",
+          "bytes": 1556121,
+          "sha256": "cf823947ee6835df0195507deb0b5778b3014d7ed90a07ac1c73970ded3a9e78"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.15352_slides.en.pdf",
+          "bytes": 1296884,
+          "sha256": "b7cf3a3d25dd18cc3fed985a600551ec9ee8460278e0acc5ae80fe19c68b96a1"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.15352_slides.pdf?v=cf823947ee6835df",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.15352_slides.f084f4e684859a4a.pptx",
+          "bytes": 2587086,
+          "sha256": "f084f4e684859a4a27f77adcfbb298fafb858826d42d021268398d48fe4dd9e1"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.15352_slides.en.be9e2268b884e763.pptx",
+          "bytes": 2584518,
+          "sha256": "be9e2268b884e76334592bbadeac31a562276f39983e42888083c46f4cc37c2b"
+        }
+      },
+      "slide_count": 16
+    },
+    {
+      "id": "2612.14607",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 20,
+      "arxiv_url": "https://arxiv.org/abs/2612.14607",
+      "hf_url": "https://huggingface.co/papers/2612.14607",
+      "generated_at": "2026-12-13T22:59:48.728767+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**SpatialRT 把物理和渲染彻底拆开：静态场景连同全局光照只在几秒内烘焙一次，存成所有并行环境共享的只读 GPU 缓存（360° RGB-深度探针 + ESDF）；每一步只在 CUDA 寄存器里把机器人、物体这些动态部分光栅化，再按深度与静态视图合成。这样照片级视觉仿真在单卡上达到 65,535 个并发环境、约 101 万 FPS，在复杂场景上比 UE5、MuJoCo、Isaac Sim 快 208–2,466 倍；训练出的策略可以零样本部署到原生 UE 5.8.2。**",
+      "authors": [
+        "Xukun Qin",
+        "Pingrui Zhang",
+        "Haotian Wang",
+        "Xianqiang Gao",
+        "Zhongrui You",
+        "Junli Liu",
+        "Delin Qu",
+        "Jiacheng Bao",
+        "Haoran Yang",
+        "Dong Wang",
+        "Zhigang Wang",
+        "Bin Zhao"
+      ],
+      "last_author": "Bin Zhao",
+      "authors_source": "https://huggingface.co/api/papers/2612.14607",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:53:02.170959+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14607_slides.pdf?v=c533466e21081099",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14607_slides.58c339ac7c551b51.pptx"
+      },
+      "summary_en": "**SpatialRT completely decouples physics from rendering: the static scene, together with global illumination, is baked only once within a few seconds and stored as a read-only GPU cache shared by all parallel environments (360° RGB-depth probes + ESDF); at each step, only the dynamic parts such as robots and objects are rasterized in CUDA registers and then composited with the static view according to depth. As a result, photorealistic visual simulation reaches 65,535 concurrent environments and about 1.01 million FPS on a single GPU, 208-2,466 times faster than UE5, MuJoCo, and Isaac Sim on complex scenes; trained policies can be deployed zero-shot to native UE 5.8.2.**",
+      "summary_en_source": "74c1acbd267bb1bae32a4ca9a8cb921e8e4eada11154dcc260dd3562aee9be69",
+      "code_url": "https://github.com/xkqin/SpatialRT",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14607_slides.en.pdf?v=aa827650cd6aa445",
+      "slides_en_source": "58c339ac7c551b51fb5865d9374a00838a413836c37af3e889c7925586e6044c",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14607_slides.en.pdf?v=aa827650cd6aa445",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14607_slides.en.725928b8f9fa6163.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14607_slides.pdf",
+          "bytes": 1196266,
+          "sha256": "c533466e2108109951b0646e0bbe3c2e30964ef8a8571223bd24e15eea467cb5"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14607_slides.en.pdf",
+          "bytes": 980282,
+          "sha256": "aa827650cd6aa44531a863189c1209e0dc79a797e5d355ab25d9476fa23bfaaf"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14607_slides.pdf?v=c533466e21081099",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.14607_slides.58c339ac7c551b51.pptx",
+          "bytes": 1790489,
+          "sha256": "58c339ac7c551b51fb5865d9374a00838a413836c37af3e889c7925586e6044c"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.14607_slides.en.725928b8f9fa6163.pptx",
+          "bytes": 1788617,
+          "sha256": "725928b8f9fa6163233ca47f828956aef0c1ca616173a5d1902807b65b7a1ab6"
+        }
+      },
+      "slide_count": 14
+    },
+    {
+      "id": "2612.14355",
+      "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 16,
+      "arxiv_url": "https://arxiv.org/abs/2612.14355",
+      "hf_url": "https://huggingface.co/papers/2612.14355",
+      "generated_at": "2026-12-13T22:45:01.385781+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "现有VLA上下文学习方法基本只抄示范动作；BRIDGE用DemoBind把示范动作绑定到其观测与指令，用DARE让共享动作头只读动作前的上下文重建示范动作，使模型真正利用多模态示范，LIBERO未见任务成功率由40.1%升至61.5%。",
+      "authors": [
+        "Taewook Kang",
+        "Minjae Lee",
+        "Minjae Lee",
+        "Jonghyun Choi"
+      ],
+      "last_author": "Jonghyun Choi",
+      "authors_source": "https://huggingface.co/api/papers/2612.14355",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:36:43.421702+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14355_slides.pdf?v=3bdd6c2a448c9184",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14355_slides.1da52683c6bae29d.pptx"
+      },
+      "summary_en": "Existing VLA in-context learning methods basically just copy demonstration actions; BRIDGE uses DemoBind to bind demonstration actions to their observations and instructions, and uses DARE to have the shared action head reconstruct demonstration actions by reading only the context preceding the actions, so that the model truly exploits multimodal demonstrations; the success rate on unseen LIBERO tasks rises from 40.1% to 61.5%.",
+      "summary_en_source": "dd17276babd46b49dd072624ffa815056709de9975d1687b466b7cdd944866cb",
+      "code_url": "https://github.com/nerfies/nerfies.github.io",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14355_slides.en.pdf?v=2bc83dff9e66a618",
+      "slides_en_source": "1da52683c6bae29d8d1c7bf0a5104cdc4814293db2819855ff3e6fe3c40e025a",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14355_slides.en.pdf?v=2bc83dff9e66a618",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14355_slides.en.c346c10c78374ddc.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14355_slides.pdf",
+          "bytes": 1616505,
+          "sha256": "3bdd6c2a448c91849a5e5ce30b8b371243863759b0fcf8b7c4a86b6383eedb2b"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14355_slides.en.pdf",
+          "bytes": 1412390,
+          "sha256": "2bc83dff9e66a6186d5bcd62d60500ceae78d7c0a0cc3c977dece373da053bb7"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14355_slides.pdf?v=3bdd6c2a448c9184",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.14355_slides.1da52683c6bae29d.pptx",
+          "bytes": 2291432,
+          "sha256": "1da52683c6bae29d8d1c7bf0a5104cdc4814293db2819855ff3e6fe3c40e025a"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.14355_slides.en.c346c10c78374ddc.pptx",
+          "bytes": 2289061,
+          "sha256": "c346c10c78374ddc80c75478404104a45d36021566c66d27d005c9b58f1d94f2"
+        }
+      },
+      "slide_count": 17
+    },
+    {
+      "id": "2612.14271",
+      "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 2,
+      "arxiv_url": "https://arxiv.org/abs/2612.14271",
+      "hf_url": "https://huggingface.co/papers/2612.14271",
+      "generated_at": "2026-12-13T23:19:03.513302+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**FreeGround 把语言定位从“找出指的是哪个物体”改为“预测查询在 3D 空间哪里成立”：多模态大模型输出一个 grounding token，解码成锚定在像素射线和估计深度上的 3D 高斯混合密度，只用多视角 RGB 就能在同一个模型里完成自由空间/表面定位、3D 物体指代和 2D 指点。在 3D 自由空间定位上，它比带工具的前沿 Agent 高 22 个点；在 ScanRefer 上拿到 63.5 Acc@0.25，是不用物体提议的纯 RGB 方法中的新 SOTA。**",
+      "authors": [
+        "Omar Alama",
+        "Rajesh Padgilwar",
+        "Anthony Tan",
+        "Omid Alizadeh",
+        "Sebastian Scherer",
+        "Luca Carlone"
+      ],
+      "last_author": "Luca Carlone",
+      "authors_source": "https://huggingface.co/api/papers/2612.14271",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:08:29.853696+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14271_slides.pdf?v=1bab0d2401e0ec20",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14271_slides.1e36bac0b44af3cd.pptx"
+      },
+      "summary_en": "**FreeGround reframes language grounding from \"identifying which object is being referred to\" to \"predicting where in 3D space the query holds\": a multimodal large model outputs a grounding token, which is decoded into a 3D Gaussian mixture density anchored on pixel rays and estimated depth. Using only multi-view RGB, a single model handles free-space/surface grounding, 3D object referring, and 2D pointing. On 3D free-space grounding, it beats frontier agents equipped with tools by 22 points; on ScanRefer, it reaches 63.5 Acc@0.25, a new SOTA among pure-RGB methods that do not use object proposals.**",
+      "summary_en_source": "c8e079a50f00ef8cc0ff81174a921c9ad7e83af2a154f9514f48c806f34d244f",
+      "code_url": "https://github.com/FreeGround/FreeGround",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14271_slides.en.pdf?v=188791caea0c2327",
+      "slides_en_source": "1e36bac0b44af3cd26c8537fd44bbd449c6bd7287cfc5ca7debfb3bae78b2c55",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14271_slides.en.pdf?v=188791caea0c2327",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14271_slides.en.7f0b2df7ccd2bda6.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14271_slides.pdf",
+          "bytes": 1938325,
+          "sha256": "1bab0d2401e0ec20847ed2fc7ff9ba3e5e73bc3429aacc4bcfea449fe27c998a"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14271_slides.en.pdf",
+          "bytes": 1707375,
+          "sha256": "188791caea0c2327ad32ca7ce34f36afca6094d4e98aaaa66169a4c6653655c9"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14271_slides.pdf?v=1bab0d2401e0ec20",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.14271_slides.1e36bac0b44af3cd.pptx",
+          "bytes": 3637333,
+          "sha256": "1e36bac0b44af3cd26c8537fd44bbd449c6bd7287cfc5ca7debfb3bae78b2c55"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.14271_slides.en.7f0b2df7ccd2bda6.pptx",
+          "bytes": 3634782,
+          "sha256": "7f0b2df7ccd2bda64f5c4d6b0afde11f687f6fcc37563eee83451e6bbeaaa1c9"
+        }
+      },
+      "slide_count": 18
+    },
+    {
+      "id": "2612.14234",
+      "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 10,
+      "arxiv_url": "https://arxiv.org/abs/2612.14234",
+      "hf_url": "https://huggingface.co/papers/2612.14234",
+      "generated_at": "2026-12-13T23:02:28.639700+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "π0.5 这类冻结的 VLA 其实\"听懂\"了指令（图像 token 里线性可解码出目标物体），只是这个信号太弱，闭环执行时压不过训练先验。作者每一步把\"真实指令 − 中性指令\"在图像 K/V 上的差值放大到固定范数（r=0.45），再写回 action expert 读取的图像键值里。整个过程零训练、不用掩码，也不需要竞争指令。在双杯颜色场景上，选对杯子的比例从 50.8% 提到 94.2%；LIBERO-CF 成功率翻倍（11.4%→22.8%）；代价是原版 LIBERO 平均掉 4.05 个点。",
+      "authors": [
+        "Yu-Fan Lin",
+        "Chih-Chung Hsu",
+        "Xin Li",
+        "Ming-Ching Chang"
+      ],
+      "last_author": "Ming-Ching Chang",
+      "authors_source": "https://huggingface.co/api/papers/2612.14234",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:56:10.099609+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14234_slides.pdf?v=9e589573af1a517b",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14234_slides.801fb913c136feb5.pptx"
+      },
+      "summary_en": "Frozen VLAs such as π0.5 actually \"understand\" instructions (the target object is linearly decodable from image tokens), but this signal is too weak to overcome training priors during closed-loop execution. At each step, the authors amplify the difference \"true instruction − neutral instruction\" in the image K/V to a fixed norm (r=0.45) and write it back into the image keys/values read by the action expert. The whole process requires zero training, no masks, and no competing instructions. In a two-cup color scenario, the rate of selecting the correct cup rises from 50.8% to 94.2%; the LIBERO-CF success rate doubles (11.4%→22.8%); the cost is an average drop of 4.05 points on the original LIBERO.",
+      "summary_en_source": "924464f80ce088551d696d48905fa367b271d2dafe86f29c8c7fabbc181c23b0",
+      "code_url": "https://github.com/Lifelong-Robot-Learning/LIBERO",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14234_slides.en.pdf?v=92fdfec7b33b34d3",
+      "slides_en_source": "801fb913c136feb5c22296740d0f7265b06fd93449d5b7e39e05ce9c6a2e3ae4",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14234_slides.en.pdf?v=92fdfec7b33b34d3",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14234_slides.en.46becf9a3872fe43.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14234_slides.pdf",
+          "bytes": 988180,
+          "sha256": "9e589573af1a517b258e353748ac508a1093e19d833ab1375723fec156552de7"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14234_slides.en.pdf",
+          "bytes": 811465,
+          "sha256": "92fdfec7b33b34d3c20c464f1dba8eb90e212db6cffc8110084c47857af355b7"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14234_slides.pdf?v=9e589573af1a517b",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.14234_slides.801fb913c136feb5.pptx",
+          "bytes": 1003035,
+          "sha256": "801fb913c136feb5c22296740d0f7265b06fd93449d5b7e39e05ce9c6a2e3ae4"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.14234_slides.en.46becf9a3872fe43.pptx",
+          "bytes": 1001177,
+          "sha256": "46becf9a3872fe43187ddfb86b897cf35d8cd1365fb9664b6e628e0680a35fd8"
+        }
+      },
+      "slide_count": 13
+    },
+    {
+      "id": "2612.14021",
+      "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-08",
+      "likes": 3,
+      "arxiv_url": "https://arxiv.org/abs/2612.14021",
+      "hf_url": "https://huggingface.co/papers/2612.14021",
+      "generated_at": "2026-12-13T23:14:22.121481+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "RobotDLSS 把\"仿真到真实的渲染\"重新定义为**以少量参考照片为条件的渲染**：先用一个不做扩散的 Transformer 主干，把参考图的外观\"检索\"并贴到仿真几何上，再用 LoRA 微调的 FLUX.2 一步生成，输出与仿真帧逐像素对齐的写实视频（单张 H100 上 14.5 FPS）。用它重渲染的纯仿真数据训练出的策略，真机成功率明显高于\"光线追踪 + 纹理随机替换\"；用它做仿真评估时，系统性低估真机成功率的偏差从 −11.2 个百分点降到 −3.4。",
+      "authors": [
+        "Xinyu Zhang",
+        "Tobias Jülg",
+        "Naman Shah",
+        "Max Argus",
+        "Jason Lee",
+        "Winson Han",
+        "Sumeet Batra",
+        "Rohun Tripathi",
+        "Jiafei Duan",
+        "Dieter Fox"
+      ],
+      "last_author": "Dieter Fox",
+      "authors_source": "https://huggingface.co/api/papers/2612.14021",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:05:31.021048+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14021_slides.pdf?v=9eb07e3136939b4d",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14021_slides.564230133e38f9ca.pptx"
+      },
+      "summary_en": "RobotDLSS redefines \"sim-to-real rendering\" as **rendering conditioned on a small number of reference photos**: it first uses a non-diffusion Transformer backbone to \"retrieve\" the appearance from the reference images and paste it onto the simulation geometry, then uses LoRA-fine-tuned FLUX.2 to generate in a single step, outputting photorealistic video pixel-aligned with the simulation frames (14.5 FPS on a single H100). Policies trained on purely simulated data re-rendered with it achieve clearly higher real-robot success rates than \"ray tracing + random texture replacement\"; when used for simulation evaluation, the bias of systematically underestimating real-robot success rates drops from −11.2 percentage points to −3.4.",
+      "summary_en_source": "7a26c0f3b810232596cff57bb6b0ed7298560a34c7c75be0bb6716fd57e45ef4",
+      "code_url": "https://github.com/allenai/RobotDLSS",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14021_slides.en.pdf?v=3155a2db4d06bb57",
+      "slides_en_source": "564230133e38f9ca216e998c8d195cc2f009555c6540e1f578662121ad786f54",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14021_slides.en.pdf?v=3155a2db4d06bb57",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.14021_slides.en.a6003276d668d0b7.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14021_slides.pdf",
+          "bytes": 1360125,
+          "sha256": "9eb07e3136939b4d04a31551590f0ade4e6dd3947aeb985d265b43ba7c847ddb"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.14021_slides.en.pdf",
+          "bytes": 1103518,
+          "sha256": "3155a2db4d06bb574d1c322c5280a9f91766818804f042d8fd0bdce7e08b8087"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14021_slides.pdf?v=9eb07e3136939b4d",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.14021_slides.564230133e38f9ca.pptx",
+          "bytes": 1852706,
+          "sha256": "564230133e38f9ca216e998c8d195cc2f009555c6540e1f578662121ad786f54"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.14021_slides.en.a6003276d668d0b7.pptx",
+          "bytes": 1849785,
+          "sha256": "a6003276d668d0b704cb1fb99e1603f46ea4cace21f3c13663a6623c4cb708d9"
+        }
+      },
+      "slide_count": 17
+    },
+    {
+      "id": "2612.13810",
+      "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-08",
+      "likes": 2,
+      "arxiv_url": "https://arxiv.org/abs/2612.13810",
+      "hf_url": "https://huggingface.co/papers/2612.13810",
+      "generated_at": "2026-12-13T23:22:46.264163+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**Apexio 让机器人的\"大脑\"平时不必一直开着：一个 15 Hz 常驻的感知-动作核心（PerAction）一边出动作，一边预测\"这个动作执行后世界会变成什么样\"。只有预测和现实对不上，或者子目标快完成时，才去叫醒大模型做规划。规划结果被编码成目标 token 缓存在控制回路外面，所以控制回路的延迟不受大模型规模影响。在真实茶水间连续值守任务里，它的成功率和每 5 秒轮询一次大模型持平（95%），但大模型的输入 token 少了 74%；动作延迟 7.8–28.1 ms，比所有对比的 VLA/WAM 都快。**",
+      "authors": [
+        "Weijie Zhou",
+        "Yuyang Zhang",
+        "Zibo Zhang",
+        "Chengwei Zhu",
+        "Yufei Huang",
+        "Zeyu Huang",
+        "Yuchun Guo",
+        "Haitao Lin",
+        "Minghui Wang",
+        "Yubo Dong",
+        "Kaixuan Wang",
+        "Xingyu Zhou",
+        "Mingming Yu",
+        "Lingzhu Xiang",
+        "Ling Chen",
+        "Yajuan Zhu",
+        "Yueyu Long",
+        "Yuchen Si",
+        "Zisheng Lu",
+        "He Zhang",
+        "Zhengyou Zhang"
+      ],
+      "last_author": "Zhengyou Zhang",
+      "authors_source": "https://huggingface.co/api/papers/2612.13810",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:14:22.190314+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13810_slides.pdf?v=5236103d27c5edfb",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.13810_slides.d71585e75c0fb925.pptx"
+      },
+      "summary_en": "**Apexio means the robot's \"brain\" does not need to stay on all the time: an always-on 15 Hz perception-action core (PerAction) outputs actions while predicting \"what the world will look like after this action is executed.\" Only when the prediction does not match reality, or when a subgoal is close to completion, is the large model woken up to plan. The planning result is encoded into goal tokens cached outside the control loop, so the control loop's latency is unaffected by the size of the large model. In a real-world continuous tea-room attendance task, its success rate matches that of polling the large model every 5 seconds (95%), but the large model's input tokens are reduced by 74%; action latency is 7.8-28.1 ms, faster than all compared VLAs/WAMs.**",
+      "summary_en_source": "d6f5fd8fff75618b1dea6050184cb5517b113b22b822aa260b48b27c0da253e9",
+      "code_url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13810_slides.en.pdf?v=8ba9be3968fb5d18",
+      "slides_en_source": "d71585e75c0fb925a68e453d649333d10209318c2629a2d5a79c2950ee849fbf",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13810_slides.en.pdf?v=8ba9be3968fb5d18",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.13810_slides.en.9eef36eb74dc1e46.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.13810_slides.pdf",
+          "bytes": 1610087,
+          "sha256": "5236103d27c5edfb21fe9df22df5b4546500869795a1bda23bb0019c7e9b7c0d"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.13810_slides.en.pdf",
+          "bytes": 1318513,
+          "sha256": "8ba9be3968fb5d186f3d2484c46bafa0909df1cc93b89d04c5f17d416733a111"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13810_slides.pdf?v=5236103d27c5edfb",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.13810_slides.d71585e75c0fb925.pptx",
+          "bytes": 1531517,
+          "sha256": "d71585e75c0fb925a68e453d649333d10209318c2629a2d5a79c2950ee849fbf"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.13810_slides.en.9eef36eb74dc1e46.pptx",
+          "bytes": 1528378,
+          "sha256": "9eef36eb74dc1e46162fd68a766cc24bbe31eedd4e67a7175978399aa3094565"
+        }
+      },
+      "slide_count": 20
+    },
+    {
+      "id": "2612.12528",
+      "title": "Exploring Visual Representations for World-Action Models",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-09",
+      "likes": 18,
+      "arxiv_url": "https://arxiv.org/abs/2612.12528",
+      "hf_url": "https://huggingface.co/papers/2612.12528",
+      "generated_at": "2026-12-13T22:45:24.848685+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "作者用 100 多个同架构、从头训练的世界–动作模型做受控对比，发现 world–action model 不该照搬视频生成器的“重建型”VAE latent 当状态，而应改用 V-JEPA 2.1 这类“表征型”latent，并把第二个视觉空间只当训练目标（Feature Forcing），不要当输入。这样泛化最好，在 24,000 小时数据上预训练后，在 RoboTwin、RoboCasa、LIBERO-Plus 和 RoboDojo（限无记忆策略）上都超过了已报告的先前方法。",
+      "authors": [
+        "Jiacheng Dong",
+        "Lin-Zhuo Chen",
+        "Fangyi Xu",
+        "Jiayi Zhang",
+        "Yongkun Wen",
+        "Kecheng Zheng",
+        "Yinghao Xu"
+      ],
+      "last_author": "Yinghao Xu",
+      "authors_source": "https://huggingface.co/api/papers/2612.12528",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:36:22.283229+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.12528_slides.pdf?v=a7d91027c1139a50",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.12528_slides.50c9db4ef7205184.pptx"
+      },
+      "summary_en": "Through controlled comparisons of more than 100 world-action models with the same architecture trained from scratch, the authors find that a world-action model should not copy the \"reconstruction-type\" VAE latents of video generators as its state, but should instead use \"representation-type\" latents such as V-JEPA 2.1, and should use a second visual space only as a training target (Feature Forcing), not as an input. This yields the best generalization; after pretraining on 24,000 hours of data, it surpasses previously reported methods on RoboTwin, RoboCasa, LIBERO-Plus, and RoboDojo (restricted to memoryless policies).",
+      "summary_en_source": "2ad7c2b9e3c2812c911b06f71066718d4eabe7f205d5903d7c2205d71077d60d",
+      "code_url": "https://github.com/robbyant-research/VR4WAM",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.12528_slides.en.pdf?v=bed6c712a0042ade",
+      "slides_en_source": "50c9db4ef7205184a006daab942206b48b74ce48b12fd53ef39ab1b8e75d9b0c",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.12528_slides.en.pdf?v=bed6c712a0042ade",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.12528_slides.en.b45b00d357aa4f95.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.12528_slides.pdf",
+          "bytes": 1145642,
+          "sha256": "a7d91027c1139a507b0296f34bcf18e3695b9fa4df64088ca2d3c8c744d7839a"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.12528_slides.en.pdf",
+          "bytes": 911528,
+          "sha256": "bed6c712a0042ade2012ba8db736e2275105cd06b54aa4ce02cd5bb9338ba4ff"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.12528_slides.pdf?v=a7d91027c1139a50",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.12528_slides.50c9db4ef7205184.pptx",
+          "bytes": 1995106,
+          "sha256": "50c9db4ef7205184a006daab942206b48b74ce48b12fd53ef39ab1b8e75d9b0c"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.12528_slides.en.b45b00d357aa4f95.pptx",
+          "bytes": 1992395,
+          "sha256": "b45b00d357aa4f9520758ba0972d35cb6231268946c0f34b5a93f5c48d922938"
+        }
+      },
+      "slide_count": 20
+    },
+    {
+      "id": "2612.04135",
+      "title": "Behavioral Hijacking of World Models",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-02",
+      "likes": 9,
+      "arxiv_url": "https://arxiv.org/abs/2612.04135",
+      "hf_url": "https://huggingface.co/papers/2612.04135",
+      "generated_at": "2026-12-13T23:08:29.767793+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "只改一张初始观测图（人眼几乎看不出，ViDAR 上 PSNR≈48 dB），不动模型权重、也不动指令或动作序列，就能让视频生成式世界模型“画”出攻击者指定的另一种行为（比如把“左臂抬红瓶”变成“右臂抬蓝瓶”），而且这个行为能经由逆动力学模型（IDM）落到机器人执行上。作者提出的两阶段攻击 SPiCA，在机器人操作上视频目标成功率 76.9%、执行成功率 71.8%，在游戏世界模型上 89.7%，扰动反而比最强基线 VPH 小一个数量级以上。",
+      "authors": [
+        "Shaoyang Zhang",
+        "Haoran Dai",
+        "Zhixin Liu",
+        "Boming Zhang",
+        "Binghui Wang",
+        "Nuno Vasconcelos",
+        "Haozheng Luo",
+        "Xingyi Yang",
+        "Yijiang Li"
+      ],
+      "last_author": "Yijiang Li",
+      "authors_source": "https://huggingface.co/api/papers/2612.04135",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:59:48.814768+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.04135_slides.pdf?v=1f2f2245e5963286",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.04135_slides.527ac48d98af1b6e.pptx"
+      },
+      "summary_en": "By modifying only a single initial observation image (nearly imperceptible to the human eye, PSNR≈48 dB on ViDAR), without touching the model weights or the instruction or action sequence, one can make a video-generative world model \"draw\" a different behavior specified by the attacker (e.g., turning \"left arm lifts red bottle\" into \"right arm lifts blue bottle\"), and this behavior can be carried through an inverse dynamics model (IDM) into robot execution. The authors' proposed two-stage attack, SPiCA, achieves a 76.9% video target success rate and a 71.8% execution success rate on robot manipulation, and 89.7% on game world models, while its perturbations are actually more than an order of magnitude smaller than those of the strongest baseline, VPH.",
+      "summary_en_source": "3edc8a5195a6aafdb3af41ccd6b1abcf19deba9e7264ad3a4f83f3c34bb6771b",
+      "code_url": "https://github.com/OnionGreen123/SPiCA-prerelease",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.04135_slides.en.pdf?v=0b1840cb300ba2e8",
+      "slides_en_source": "527ac48d98af1b6e042b50ca4bf883dea8654d4777d1e39875b44851e8234403",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.04135_slides.en.pdf?v=0b1840cb300ba2e8",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.04135_slides.en.36a84b9a6569d537.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.04135_slides.pdf",
+          "bytes": 1068043,
+          "sha256": "1f2f2245e5963286388105972b589f476cafeff179fa7c5423db6a880dd9ed64"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.04135_slides.en.pdf",
+          "bytes": 846926,
+          "sha256": "0b1840cb300ba2e808104dac38e267d08fdbf2b78853f383abcd82abc1d6726d"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.04135_slides.pdf?v=1f2f2245e5963286",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.04135_slides.527ac48d98af1b6e.pptx",
+          "bytes": 1928504,
+          "sha256": "527ac48d98af1b6e042b50ca4bf883dea8654d4777d1e39875b44851e8234403"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.04135_slides.en.36a84b9a6569d537.pptx",
+          "bytes": 1926426,
+          "sha256": "36a84b9a6569d537293028a0208701e9f4530ef6f63b799ca662d9dab784aaf5"
+        }
+      },
+      "slide_count": 17
+    },
+    {
+      "id": "2612.00978",
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-12-01",
+      "likes": 31,
+      "arxiv_url": "https://arxiv.org/abs/2612.00978",
+      "hf_url": "https://huggingface.co/papers/2612.00978",
+      "generated_at": "2026-12-13T22:39:00.828293+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "Kairos 3.2主张执行器须能被多粒度指令可靠调用，用指令树与隐动作加统一物理动作双监督预训练20万小时，真机few-shot成功率升至75.0%，接Agent后在三项基准达SOTA。",
+      "authors": [
+        "Shan You",
+        "Fei Wang",
+        "Wenhao Li",
+        "Ruixuan Zhang",
+        "Feng Lv",
+        "Qiming Zhang",
+        "Pu Li",
+        "Zheng Zhang",
+        "Zeyu Liu",
+        "Yuwei Zhang",
+        "Kangkang Zhu",
+        "Zhi Tao",
+        "Cong Wan",
+        "Zhisheng Zheng",
+        "Qiao Tang",
+        "Ziyi Zhang",
+        "Qiang Wu",
+        "Xiaoming Wu",
+        "Xuzeng Fan",
+        "Shaopeng Yin",
+        "Bixuan Jin",
+        "Xiu Su",
+        "Tao Huang",
+        "Chen Change Loy",
+        "Dacheng Tao",
+        "Xiaogang Wang"
+      ],
+      "last_author": "Xiaogang Wang",
+      "authors_source": "https://huggingface.co/api/papers/2612.00978",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:28:53.542228+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.00978_slides.pdf?v=a8cea7a5523ea3c7",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.00978_slides.12e26a4bfbe3186e.pptx"
+      },
+      "summary_en": "Kairos 3.2 argues that the executor must be reliably invokable by instructions at multiple granularities; it pretrains on 200,000 hours with dual supervision from instruction trees and latent actions plus unified physical actions, raising real-robot few-shot success rate to 75.0%, and after being connected to an Agent it achieves SOTA on three benchmarks.",
+      "summary_en_source": "58f0a74770a1006331cf8c7460b54823e8ab98687913092cf7c9085a180e32c3",
+      "code_url": "https://github.com/kairos-agi/kairos32",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.00978_slides.en.pdf?v=b15657d864d2961f",
+      "slides_en_source": "12e26a4bfbe3186e7563642f7fea3eecbe280bd9a942de1c97c3f316e0d6c0b1",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.00978_slides.en.pdf?v=b15657d864d2961f",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.00978_slides.en.cebdd1d5d5153ad4.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.00978_slides.pdf",
+          "bytes": 2829830,
+          "sha256": "a8cea7a5523ea3c743ae6460b8ff58f6493d2ba378b3924b26b6023abc923063"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.00978_slides.en.pdf",
+          "bytes": 2534938,
+          "sha256": "b15657d864d2961f36ed7767c7c8738120e18570d0e4ec29e249f7df42d7a86b"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.00978_slides.pdf?v=a8cea7a5523ea3c7",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.00978_slides.12e26a4bfbe3186e.pptx",
+          "bytes": 4133831,
+          "sha256": "12e26a4bfbe3186e7563642f7fea3eecbe280bd9a942de1c97c3f316e0d6c0b1"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.00978_slides.en.cebdd1d5d5153ad4.pptx",
+          "bytes": 4131017,
+          "sha256": "cebdd1d5d5153ad4a4e18013581bc815e61e1064579cb8ba15fbc9e8ed29bcfe"
+        }
+      },
+      "slide_count": 21
+    },
+    {
+      "id": "2611.37830",
+      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "hf_dates": [
+        "2026-12-10"
+      ],
+      "published_at": "2026-11-27",
+      "likes": 0,
+      "arxiv_url": "https://arxiv.org/abs/2611.37830",
+      "hf_url": "https://huggingface.co/papers/2611.37830",
+      "generated_at": "2026-12-13T23:30:11.300686+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**Metric-VLA 先把语言指令解析成被操作物体的 3D 目标位姿，再把\"物体当前位姿\"和\"离目标还差多少\"编码成两个连续 token 喂给 π0.5 的动作专家，每执行完一个动作块就用无需 CAD 模型的视觉-运动学融合跟踪器更新这两个 token，形成闭环。这样 VLA 就能执行\"把瓶子向右移 10 cm\"\"逆时针转 75°\"这类定量指令：仿真上成功率从最强基线的 17.4% 提高到 71.3%，真机上从 π0.5 的 24.0% 提高到 72.7%。**",
+      "authors": [
+        "Weihang Li",
+        "Junwen Huang",
+        "Muayad Chalabi",
+        "Yuan Feng",
+        "Yuming Li",
+        "Junsheng Ding",
+        "Yuan Tian",
+        "Can Lin",
+        "Slobodan Ilic",
+        "Benjamin Busam"
+      ],
+      "last_author": "Benjamin Busam",
+      "authors_source": "https://huggingface.co/api/papers/2611.37830",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:22:46.350886+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37830_slides.pdf?v=85619ffb4c4e5816",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2611.37830_slides.d84c9d7c67dc61ee.pptx"
+      },
+      "summary_en": "**Metric-VLA first parses a language instruction into the 3D target pose of the manipulated object, then encodes \"the object's current pose\" and \"how far it still is from the target\" into two continuous tokens fed to the action expert of π0.5. After each action chunk is executed, the two tokens are updated using a CAD-model-free visual-kinematic fusion tracker, forming a closed loop. This lets the VLA execute quantitative instructions such as \"move the bottle 10 cm to the right\" or \"rotate 75° counterclockwise\": in simulation, success rate rises from 17.4% for the strongest baseline to 71.3%, and on real robots from 24.0% for π0.5 to 72.7%.**",
+      "summary_en_source": "c57da6f938373766d711236c664778ead8b684ee70022dc44b0e178ac079d2df",
+      "code_url": "https://github.com/colin-de/Metric-VLA",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37830_slides.en.pdf?v=42657f6aaec4a6ef",
+      "slides_en_source": "d84c9d7c67dc61ee8423be31d0929dec0246fe08d3b7ecf403866ae5bea5ec01",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37830_slides.en.pdf?v=42657f6aaec4a6ef",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2611.37830_slides.en.5990d77f42d308fa.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2611.37830_slides.pdf",
+          "bytes": 858076,
+          "sha256": "85619ffb4c4e581609c25f02a1623d7606e63f2646e975471abcf09cfc2e1a61"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2611.37830_slides.en.pdf",
+          "bytes": 627638,
+          "sha256": "42657f6aaec4a6ef2a4c892cd0ee44e8fdfdd7cb348946a3e8bfe4421139dbdc"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.37830_slides.pdf?v=85619ffb4c4e5816",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2611.37830_slides.d84c9d7c67dc61ee.pptx",
+          "bytes": 1177923,
+          "sha256": "d84c9d7c67dc61ee8423be31d0929dec0246fe08d3b7ecf403866ae5bea5ec01"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2611.37830_slides.en.5990d77f42d308fa.pptx",
+          "bytes": 1175778,
+          "sha256": "5990d77f42d308fa5387b0db9cbaccaa9ba4be3e9ce62971142abad5eee4afb6"
+        }
+      },
+      "slide_count": 13
+    },
+    {
+      "id": "2612.12068",
+      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+      "hf_dates": [
+        "2026-12-09"
+      ],
+      "published_at": "2026-12-07",
+      "likes": 0,
+      "arxiv_url": "https://arxiv.org/abs/2612.12068",
+      "hf_url": "https://huggingface.co/papers/2612.12068",
+      "generated_at": "2026-12-13T23:36:33.040756+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "One-VIO用统一鱼眼模型、真实镜头畸变先验和陀螺仪焦距约束，无需内外参即可在线自标定，任意镜头下无标定跟踪109条留出序列中的101条，远超竞争者的41条，精度媲美有官方标定的系统。",
+      "authors": [
+        "Luca Di Giammarino",
+        "Emanuele Giacomini"
+      ],
+      "last_author": "Emanuele Giacomini",
+      "authors_source": "https://huggingface.co/api/papers/2612.12068",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:28:49.072674+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.12068_slides.pdf?v=86570858a2066e5e",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.12068_slides.68e6dab5959a629b.pptx"
+      },
+      "summary_en": "One-VIO uses a unified fisheye model, real lens distortion priors, and a gyroscope focal-length constraint to self-calibrate online without intrinsics or extrinsics. Under any lens, it tracks 101 of 109 held-out sequences without calibration, far exceeding competitors' 41, with accuracy comparable to systems using official calibration.",
+      "summary_en_source": "93221f55ea1413b3a41ee5c07a397dc14ffe2411610c13d81abbc249e75e15fd",
+      "code_url": "https://github.com/rvp-group/one-vio",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.12068_slides.en.pdf?v=220c7ee9759e0bbb",
+      "slides_en_source": "68e6dab5959a629be0adfa38672d94182d440c340194b34c864c6dbd7e866630",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.12068_slides.en.pdf?v=220c7ee9759e0bbb",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.12068_slides.en.b7bf378f0ea95d5d.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.12068_slides.pdf",
+          "bytes": 975873,
+          "sha256": "86570858a2066e5e7681736657e944a381981893a64474e09b776a24ee45be2a"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.12068_slides.en.pdf",
+          "bytes": 732383,
+          "sha256": "220c7ee9759e0bbb094c191323016cd3ab1fc497427144bb3a868af7dce6c859"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.12068_slides.pdf?v=86570858a2066e5e",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.12068_slides.68e6dab5959a629b.pptx",
+          "bytes": 764244,
+          "sha256": "68e6dab5959a629be0adfa38672d94182d440c340194b34c864c6dbd7e866630"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.12068_slides.en.b7bf378f0ea95d5d.pptx",
+          "bytes": 761690,
+          "sha256": "b7bf378f0ea95d5dba45b702b63c41fb78ff01f4e83abea18201feb24228ca69"
+        }
+      },
+      "slide_count": 19
+    },
+    {
+      "id": "2612.11416",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "hf_dates": [
+        "2026-12-09"
+      ],
+      "published_at": "2026-12-07",
+      "likes": 11,
+      "arxiv_url": "https://arxiv.org/abs/2612.11416",
+      "hf_url": "https://huggingface.co/papers/2612.11416",
+      "generated_at": "2026-12-13T22:58:22.655685+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**VLX-Decide 把智能体的各种动作抽象成同一个问题：“给定观测和指令，从外部提供的一组候选里选哪个？”候选可以是文本答案、框、点、GUI 元素、视频片段或轨迹。模型只做一次前向，就输出各候选的概率分布，并用“答案码读出 + 门控候选内容匹配”的混合读出（MoR）来打分。模型在 24 个多模态数据集加 250 万条文本决策上训练，训练配方靠“递归自我改进”（RSI）循环迭代。最后在作者自建的 MADI 基准上，2B/27B 模型分别拿到 80.4/85.9，超过全部 29 个基线。不过 MADI 和训练数据同源，属于分布内测试。**",
+      "authors": [
+        "Tiancheng Zhao",
+        "Peng Liu",
+        "Yibo Ma",
+        "Chunxin Fang",
+        "Kyusong Lee"
+      ],
+      "last_author": "Kyusong Lee",
+      "authors_source": "https://huggingface.co/api/papers/2612.11416",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:50:55.502437+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11416_slides.pdf?v=1776c086716005cd",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.11416_slides.46c87ac0b561e652.pptx"
+      },
+      "summary_en": "**VLX-Decide abstracts an agent's various actions into a single problem: \"Given an observation and an instruction, which one should be chosen from an externally provided set of candidates?\" Candidates can be text answers, boxes, points, GUI elements, video clips, or trajectories. The model performs only one forward pass to output a probability distribution over the candidates, scoring them with a mixed readout (MoR) of \"answer-code readout + gated candidate-content matching\". The model is trained on 24 multimodal datasets plus 2.5 million text decisions, and the training recipe is iterated through a \"recursive self-improvement\" (RSI) loop. In the end, on the authors' self-built MADI benchmark, the 2B/27B models score 80.4/85.9 respectively, surpassing all 29 baselines. However, MADI shares the same source as the training data, making it an in-distribution test.**",
+      "summary_en_source": "40c8dd4a863225505b54f8c99d2f590344f282d194efd6015260779b3686681f",
+      "code_url": "https://github.com/om-ai-lab/VLX-Decide",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11416_slides.en.pdf?v=2e877e85a91ee2f1",
+      "slides_en_source": "46c87ac0b561e6521d995b0aae79968b4d710d3caa7eb5360ba3a182e68e0eab",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11416_slides.en.pdf?v=2e877e85a91ee2f1",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.11416_slides.en.0277bf413e14e0d7.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.11416_slides.pdf",
+          "bytes": 1065169,
+          "sha256": "1776c086716005cd72aee4280d38f146b27fe05d848256d4775c63563d55bc35"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.11416_slides.en.pdf",
+          "bytes": 860234,
+          "sha256": "2e877e85a91ee2f133db78e17d004e948e98bee8a133898646994d99fd5814a0"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11416_slides.pdf?v=1776c086716005cd",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.11416_slides.46c87ac0b561e652.pptx",
+          "bytes": 1189391,
+          "sha256": "46c87ac0b561e6521d995b0aae79968b4d710d3caa7eb5360ba3a182e68e0eab"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.11416_slides.en.0277bf413e14e0d7.pptx",
+          "bytes": 1187533,
+          "sha256": "0277bf413e14e0d7d026101e2e6baa00ae0933f7ac071f1014bae7931ce02f04"
+        }
+      },
+      "slide_count": 13
+    },
+    {
+      "id": "2612.09718",
+      "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+      "hf_dates": [
+        "2026-12-09"
+      ],
+      "published_at": "2026-12-06",
+      "likes": 26,
+      "arxiv_url": "https://arxiv.org/abs/2612.09718",
+      "hf_url": "https://huggingface.co/papers/2612.09718",
+      "generated_at": "2026-12-13T22:36:22.218079+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "DexWAM 先把约 5 万小时第一视角人类操作视频清洗、重定向成 Wuji2 灵巧手的关节动作并配上分层语言标注，再用它预训练一个 Wan2.2-5B 视频专家加动作 DiT 的\"世界动作模型\"（WAM）。动作空间里显式加入了头部相机运动；机器人后训练阶段用分视角编码、50% 腕部视角丢弃和训练时 RTC。最终每个任务只用 150 条（甚至 50 条）遥操作数据，就在真实双臂灵巧手任务上全面超过 π0.5 和 OpenWAM-α，并且随人类数据规模增大持续变好。",
+      "authors": [
+        "Ruowen Zhao",
+        "Rongxu Cui",
+        "Jingrui Pang",
+        "Zuyan Liu",
+        "Jiangfeng Liu",
+        "Jiahui Tian",
+        "Shuhe Huang",
+        "Chengwen Zhang",
+        "Chendong Xiang",
+        "Kai Ma",
+        "Hengkai Tan",
+        "Jun Zhu"
+      ],
+      "last_author": "Jun Zhu",
+      "authors_source": "https://huggingface.co/api/papers/2612.09718",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:28:54.939062+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09718_slides.pdf?v=cd51197a1f48bcab",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.09718_slides.71f5acaa47375583.pptx"
+      },
+      "summary_en": "DexWAM first cleans about 50,000 hours of egocentric human manipulation video, retargets it into joint actions for the Wuji2 dexterous hand, and pairs it with hierarchical language annotations; it then uses this data to pretrain a \"world action model\" (WAM) consisting of a Wan2.2-5B video expert plus an action DiT. Head camera motion is explicitly included in the action space; the robot post-training stage uses per-view encoding, 50% wrist-view dropout, and training-time RTC. In the end, using only 150 (or even 50) teleoperation demonstrations per task, it comprehensively outperforms π0.5 and OpenWAM-α on real-world bimanual dexterous-hand tasks, and keeps improving as the scale of human data grows.",
+      "summary_en_source": "d4bf24f3bd3b03dcde0d93b15487605858249df1b79e31688e8c351564c230d5",
+      "code_url": "https://github.com/zhaorw02/DexWAM",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09718_slides.en.pdf?v=bda8b8e6c7807d0c",
+      "slides_en_source": "71f5acaa47375583e49935da9c54608aa5a87e100551de9e8a60d93181054bb3",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09718_slides.en.pdf?v=bda8b8e6c7807d0c",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.09718_slides.en.7ceca4a9d729d977.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.09718_slides.pdf",
+          "bytes": 2110481,
+          "sha256": "cd51197a1f48bcabce82eee7e6947e2584a843202e2289c9bd9b0e314520a1a6"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.09718_slides.en.pdf",
+          "bytes": 1890428,
+          "sha256": "bda8b8e6c7807d0ccc5c9be6dcf3c529f171c9b0b9bb3c603ec227e9f93c348f"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09718_slides.pdf?v=cd51197a1f48bcab",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.09718_slides.71f5acaa47375583.pptx",
+          "bytes": 3704994,
+          "sha256": "71f5acaa47375583e49935da9c54608aa5a87e100551de9e8a60d93181054bb3"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.09718_slides.en.7ceca4a9d729d977.pptx",
+          "bytes": 3703067,
+          "sha256": "7ceca4a9d729d977e531ce576e71d7f8aa4a4ebb16a997045c1dbbd950fbb775"
+        }
+      },
+      "slide_count": 14
+    },
+    {
+      "id": "2612.07966",
+      "title": "A Simple World Action Model",
+      "hf_dates": [
+        "2026-12-09"
+      ],
+      "published_at": "2026-12-04",
+      "likes": 15,
+      "arxiv_url": "https://arxiv.org/abs/2612.07966",
+      "hf_url": "https://huggingface.co/papers/2612.07966",
+      "generated_at": "2026-12-13T22:50:55.428062+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**在“已见任务、预测下一段动作块”这个设定下，只要视觉特征好，就不需要微调视觉骨干、想象未来画面或迭代去噪：FAR 把冻结的通用视觉编码器（I-JEPA / DINOv3 等）的多层特征直接用 L1 回归成动作块，一次前向就出结果。它在 LIBERO 上拿到 98.50%、在 RoboTwin 2.0 上拿到 93.00%，和最强的 WAM 相当；速度快约 5 倍，加速后在 H100 上约 5.7 ms。在真实传送带抓取中，因为延迟低，它明显好过 FastWAM 和 π0.5。**",
+      "authors": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge",
+        "Shuai Yang",
+        "Chenzhi Liu",
+        "Zanyi Wang",
+        "Xi Chen",
+        "Xiaojuan Qi",
+        "Yukang Chen",
+        "Zhe Lin",
+        "Manmohan Chandraker"
+      ],
+      "last_author": "Manmohan Chandraker",
+      "authors_source": "https://huggingface.co/api/papers/2612.07966",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:45:01.474528+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.07966_slides.pdf?v=874c76f73db10b3f",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.07966_slides.1470e477f5cdc120.pptx"
+      },
+      "summary_en": "**In the setting of \"seen tasks, predicting the next action chunk\", as long as the visual features are good, there is no need to fine-tune the visual backbone, imagine future frames, or perform iterative denoising: FAR directly regresses multi-layer features from a frozen general-purpose visual encoder (I-JEPA / DINOv3, etc.) into action chunks with L1 loss, producing results in a single forward pass. It achieves 98.50% on LIBERO and 93.00% on RoboTwin 2.0, on par with the strongest WAMs; it is about 5x faster, and about 5.7 ms on an H100 after acceleration. In real-world conveyor-belt grasping, thanks to its low latency, it clearly outperforms FastWAM and π0.5.**",
+      "summary_en_source": "d559b9cdb10e30b0793bc3ce563579f04a1c5abbf131f9675721651a0fed5e4c",
+      "code_url": "https://github.com/adobe-research/ASimpleWAM",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.07966_slides.en.pdf?v=878fa2745cbec9d3",
+      "slides_en_source": "1470e477f5cdc12097ed4fa59cc7aceb6b321760a0d071a4f197e881b246863a",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.07966_slides.en.pdf?v=878fa2745cbec9d3",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.07966_slides.en.21c9a9bc40cc237a.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.07966_slides.pdf",
+          "bytes": 1048637,
+          "sha256": "874c76f73db10b3f6974c5e68961a72eff82c9d5958121f9d821ad7e7a12c399"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.07966_slides.en.pdf",
+          "bytes": 864047,
+          "sha256": "878fa2745cbec9d386849774b7926de404d1e806c02292d042c8e0cd4cc1cefb"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.07966_slides.pdf?v=874c76f73db10b3f",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.07966_slides.1470e477f5cdc120.pptx",
+          "bytes": 1884773,
+          "sha256": "1470e477f5cdc12097ed4fa59cc7aceb6b321760a0d071a4f197e881b246863a"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.07966_slides.en.21c9a9bc40cc237a.pptx",
+          "bytes": 1883275,
+          "sha256": "21c9a9bc40cc237ac4a3453356e7f469c533b5b2da230580b07ccab56e375477"
+        }
+      },
+      "slide_count": 14
+    },
+    {
+      "id": "2612.07734",
+      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+      "hf_dates": [
+        "2026-12-09"
+      ],
+      "published_at": "2026-12-04",
+      "likes": 27,
+      "arxiv_url": "https://arxiv.org/abs/2612.07734",
+      "hf_url": "https://huggingface.co/papers/2612.07734",
+      "generated_at": "2026-12-13T22:56:10.034282+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "LiteVA用任务ID代替语言指令，以9.54M参数的视觉-动作策略在RoboTwin 2.0上取得78.5%成功率（SmolVLA为30.3%），真机成功67/100，在Jetson上14.2毫秒生成50步动作块。",
+      "authors": [
+        "Bo Zhan",
+        "Junhao Tan",
+        "Rouru Ruan",
+        "Heshuai Li",
+        "Dongxu Zhou",
+        "Liang Zhang",
+        "Zhijun Yang",
+        "Wenhai Hu",
+        "Weihao Yu"
+      ],
+      "last_author": "Weihao Yu",
+      "authors_source": "https://huggingface.co/api/papers/2612.07734",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:47:40.776721+08:00",
+      "author_presentation_policy": {
+        "version": "contributions-v1",
+        "last_author": "Weihao Yu",
+        "origin": "generated-under-scope",
+        "zh_sha256": "8f024898e9fa6f30cb88a93e32e12248d6238ea0b7a2170acacac78e5c6b3b62"
+      },
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.07734_slides.pdf?v=0120b8678fa934b5",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.07734_slides.8f024898e9fa6f30.pptx"
+      },
+      "summary_en": "LiteVA replaces language instructions with task IDs, and with a 9.54M-parameter vision-action policy achieves a 78.5% success rate on RoboTwin 2.0 (SmolVLA: 30.3%), 67/100 successes on a real robot, and generates a 50-step action chunk in 14.2 milliseconds on Jetson.",
+      "summary_en_source": "27425ada39e25c5386f48bad818e4c9851ce909d2165f3e23c01c06e0744c0a3",
+      "code_url": "https://github.com/aitu-tech/LiteVA",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.07734_slides.en.pdf?v=1be8ee094d5612c0",
+      "slides_en_source": "8f024898e9fa6f30cb88a93e32e12248d6238ea0b7a2170acacac78e5c6b3b62",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.07734_slides.en.pdf?v=1be8ee094d5612c0",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.07734_slides.en.ea11933e48dfdf1f.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.07734_slides.pdf",
+          "bytes": 1296022,
+          "sha256": "0120b8678fa934b582997c27750c1766ba0ca4a75d1b6f9121cd6a75a901614f"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.07734_slides.en.pdf",
+          "bytes": 1086301,
+          "sha256": "1be8ee094d5612c0c3f1efcee5e9c9fb9f8ecbf1d5297acc533bfc08da6c3bca"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.07734_slides.pdf?v=0120b8678fa934b5",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.07734_slides.8f024898e9fa6f30.pptx",
+          "bytes": 3285535,
+          "sha256": "8f024898e9fa6f30cb88a93e32e12248d6238ea0b7a2170acacac78e5c6b3b62"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.07734_slides.en.ea11933e48dfdf1f.pptx",
+          "bytes": 3283144,
+          "sha256": "ea11933e48dfdf1f3efde9579711e2086f45f7b933b88f77f251810505014289"
+        }
+      },
+      "slide_count": 17
+    },
+    {
+      "id": "2612.02194",
+      "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+      "hf_dates": [
+        "2026-12-09"
+      ],
+      "published_at": "2026-12-01",
+      "likes": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.02194",
+      "hf_url": "https://huggingface.co/papers/2612.02194",
+      "generated_at": "2026-12-13T23:16:31.735911+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "ReDexT 训练一个**所有轨迹共用的残差 PPO 策略**，在 IK 给出的灵巧手指令上叠加修正量。训练分两步：先在 SPIDER 优化出的成功指令上加时间相关噪声，噪声按课程逐步加大（控制增强）；再用 IK 指令把训练轨迹从 192 条扩展到更多候选轨迹（任务扩展）。在 256 条新轨迹上，它不做任何逐轨迹优化就达到 56.1% 的零样本成功率，高于逐轨迹拟合的 ManipTrans（51.7%）和 SPIDER（49.9%）。再适配 10k 步可以升到 81.4%。",
+      "authors": [
+        "Jin-Chuan Shi",
+        "Yangjinhui Xu",
+        "Liyang Li",
+        "Muzhi Zhu",
+        "Jiadong Hong",
+        "Yue Hu",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "last_author": "Chunhua Shen",
+      "authors_source": "https://huggingface.co/api/papers/2612.02194",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T23:08:55.635153+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02194_slides.pdf?v=a406aec3779b7374",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.02194_slides.6f4ff1ea4687b5fa.pptx"
+      },
+      "summary_en": "ReDexT trains **a single residual PPO policy shared by all trajectories**, which adds corrections on top of the dexterous-hand commands given by IK. Training proceeds in two steps: first, temporally correlated noise is added to the successful commands optimized by SPIDER, with the noise gradually increased according to a curriculum (control augmentation); then, IK commands are used to expand the training trajectories from 192 to more candidate trajectories (task expansion). On 256 new trajectories, without any per-trajectory optimization, it achieves a 56.1% zero-shot success rate, higher than per-trajectory-fitted ManipTrans (51.7%) and SPIDER (49.9%). With a further 10k steps of adaptation, it can rise to 81.4%.",
+      "summary_en_source": "e62603ffdef24132a6780fef634ea9bd3f439129a63b97efbf747dcd4cc7ad9a",
+      "code_url": "https://github.com/aim-uofa/ReDexT",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02194_slides.en.pdf?v=6d90b7c9953ab104",
+      "slides_en_source": "6f4ff1ea4687b5fabbf1ba48a6a0c34555956dc77883aab9f8bf2fbccc884e32",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02194_slides.en.pdf?v=6d90b7c9953ab104",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.02194_slides.en.6e43cac885b71366.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.02194_slides.pdf",
+          "bytes": 945101,
+          "sha256": "a406aec3779b73740403f49927c62a144292f59274f070add9a833e7fe235bce"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.02194_slides.en.pdf",
+          "bytes": 745247,
+          "sha256": "6d90b7c9953ab104f6f2c078ac15b039f866526333c734a280f715ff175e06ae"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.02194_slides.pdf?v=a406aec3779b7374",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.02194_slides.6f4ff1ea4687b5fa.pptx",
+          "bytes": 754657,
+          "sha256": "6f4ff1ea4687b5fabbf1ba48a6a0c34555956dc77883aab9f8bf2fbccc884e32"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.02194_slides.en.6e43cac885b71366.pptx",
+          "bytes": 752453,
+          "sha256": "6e43cac885b713667c05e82b43737ca093ba3e8edd5ed30d6abe93db3f5259c8"
+        }
+      },
+      "slide_count": 18
+    },
+    {
+      "id": "2612.01887",
+      "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement",
+      "hf_dates": [
+        "2026-12-09"
+      ],
+      "published_at": "2026-12-01",
+      "likes": 15,
+      "arxiv_url": "https://arxiv.org/abs/2612.01887",
+      "hf_url": "https://huggingface.co/papers/2612.01887",
+      "generated_at": "2026-12-13T22:47:40.705258+08:00",
+      "model": "claude-opus-5-5-medium",
+      "summary": "**ReViSE 不去纠正失败轨迹里的动作，而是让前沿 VLM 离线诊断 VLA 的失败 rollout，生成\"该操作什么、怎么接近、怎么交互\"的纠正性 VQA（框、路径点、接触点、方向、夹爪开合，同时配自然语言描述），再把这些 VQA 和成功轨迹、经过指令重标的失败轨迹一起协同训练共享主干，并多轮迭代。在 LIBERO-PRO 任务扰动上，三轮后达到 53.30%，比最强基线 PLD 高 8.40 pp；VLM token 开销只有逐步 GPT 干预的 13%，成功率保留其 90.3%；真机零售任务的成功率比 RFT 高 11.73 pp。**",
+      "authors": [
+        "Xiaoya Lu",
+        "Zhichao Wu",
+        "Sukai Wang",
+        "Zeren Chen",
+        "Wenyuan Xie",
+        "Feng Han",
+        "Runkun Ju",
+        "Xiaowei Cai",
+        "Chiming Liu",
+        "Lu Sheng",
+        "Wei Shan",
+        "Maoqing Yao",
+        "Jing Shao",
+        "Guanghui Ren"
+      ],
+      "last_author": "Guanghui Ren",
+      "authors_source": "https://huggingface.co/api/papers/2612.01887",
+      "authors_version": "ordered-authors-v1",
+      "authors_checked_at": "2026-12-13T22:39:00.916861+08:00",
+      "downloads": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.01887_slides.pdf?v=526aac44862d72da",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.01887_slides.27687eb855123b90.pptx"
+      },
+      "summary_en": "**Rather than correcting the actions in failed trajectories, ReViSE has a frontier VLM diagnose a VLA's failed rollouts offline and generate corrective VQA about \"what to manipulate, how to approach it, and how to interact with it\" (boxes, waypoints, contact points, directions, gripper open/close, each paired with natural-language descriptions); these VQA are then co-trained on a shared backbone together with successful trajectories and instruction-relabeled failed trajectories, iterated over multiple rounds. Under LIBERO-PRO task perturbations, it reaches 53.30% after three rounds, 8.40 pp higher than the strongest baseline PLD; its VLM token cost is only 13% of step-by-step GPT intervention while retaining 90.3% of its success rate; on real-robot retail tasks, its success rate is 11.73 pp higher than RFT.**",
+      "summary_en_source": "6bd3b6a6fa72452ca6c40d300c8e59b6359223ab5fe6787c57518a1ac481380e",
+      "code_url": "https://github.com/ursulalujun/ReViSE",
+      "code_checked_at": "2026-12-13",
+      "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.01887_slides.en.pdf?v=5ca20167d1175976",
+      "slides_en_source": "27687eb855123b90e4edc87a9e9d9594291e78b505cc85196d4aac9bd3ae1d03",
+      "slides_en_revision": null,
+      "slides_en_version": "text-only-v1",
+      "downloads_en": {
+        "pdf": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.01887_slides.en.pdf?v=5ca20167d1175976",
+        "pptx": "https://github.com/bjipppp/paper-slide-sources/releases/download/slides-2026-12/2612.01887_slides.en.d43f3d69ee1e30b3.pptx"
+      },
+      "pdf_archive": {
+        "owner": "bjipppp",
+        "month": "2026-12",
+        "zh": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.01887_slides.pdf",
+          "bytes": 1483379,
+          "sha256": "526aac44862d72da3308ce0a8b2e99bf7740758c37d3dedb6d367e34fe078fc7"
+        },
+        "en": {
+          "repository": "paper-pdfs-2026-12",
+          "file": "pdfs/2612.01887_slides.en.pdf",
+          "bytes": 1258815,
+          "sha256": "5ca20167d1175976b8102689664a1d4acf8aea537b9ad1d3b3ee3c10c5bd4e47"
+        }
+      },
+      "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.01887_slides.pdf?v=526aac44862d72da",
+      "pptx_archive": {
+        "owner": "bjipppp",
+        "repository": "paper-slide-sources",
+        "zh": {
+          "tag": "slides-2026-12",
+          "file": "2612.01887_slides.27687eb855123b90.pptx",
+          "bytes": 3100132,
+          "sha256": "27687eb855123b90e4edc87a9e9d9594291e78b505cc85196d4aac9bd3ae1d03"
+        },
+        "en": {
+          "tag": "slides-2026-12",
+          "file": "2612.01887_slides.en.d43f3d69ee1e30b3.pptx",
+          "bytes": 3098176,
+          "sha256": "d43f3d69ee1e30b3d2f486a117e0211cbf31789ca30d3faa319b4ad8290fbd8d"
+        }
+      },
+      "slide_count": 17
+    },
+    {
       "id": "2612.11709",
       "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
       "hf_dates": [
@@ -86,7 +2276,7 @@
         "2026-12-08"
       ],
       "published_at": "2026-12-07",
-      "likes": 119,
+      "likes": 120,
       "arxiv_url": "https://arxiv.org/abs/2612.11222",
       "hf_url": "https://huggingface.co/papers/2612.11222",
       "generated_at": "2026-12-08T21:28:54.693453+08:00",
@@ -3112,7 +5302,7 @@
         "2026-12-04"
       ],
       "published_at": "2026-12-02",
-      "likes": 34,
+      "likes": 35,
       "arxiv_url": "https://arxiv.org/abs/2612.03306",
       "hf_url": "https://huggingface.co/papers/2612.03306",
       "generated_at": "2026-12-06T18:45:26.337924+08:00",
@@ -19114,8 +21304,8 @@
       "authors_checked_at": "2026-12-10T20:18:17.388746+08:00"
     }
   ],
-  "last_checked_at": "2026-12-13T00:58:51.817271+08:00",
+  "last_checked_at": "2026-12-13T23:36:43.116641+08:00",
   "title": "Embodied AI Daily Papers",
-  "today": "2026-12-13",
+  "today": "2026-12-14",
   "timezone": "Asia/Shanghai"
 }
