@@ -8,7 +8,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-14",
-      "likes": 27,
+      "likes": 33,
       "arxiv_url": "https://arxiv.org/abs/2612.22942",
       "hf_url": "https://huggingface.co/papers/2612.22942",
       "generated_at": "2026-12-16T05:55:04.051930+08:00",
@@ -71,7 +71,9 @@
           "sha256": "5375a01c47234edcfdf966c392c9da3adc18e0f650f817ef5d7cc563594c4f61"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "code_url": "https://github.com/cvlab-kaist/TAM",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.22772",
@@ -123,7 +125,9 @@
         }
       },
       "downloads_en": {},
-      "slide_count": 19
+      "slide_count": 19,
+      "code_url": "https://github.com/neu-3dvi/DIRECT",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.22746",
@@ -132,7 +136,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-14",
-      "likes": 1,
+      "likes": 8,
       "arxiv_url": "https://arxiv.org/abs/2612.22746",
       "hf_url": "https://huggingface.co/papers/2612.22746",
       "generated_at": "2026-12-16T06:29:58.345289+08:00",
@@ -179,7 +183,9 @@
         }
       },
       "downloads_en": {},
-      "slide_count": 17
+      "slide_count": 17,
+      "code_url": "https://github.com/AFARI-Research/ReWAM",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.22658",
@@ -188,7 +194,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-14",
-      "likes": 6,
+      "likes": 7,
       "arxiv_url": "https://arxiv.org/abs/2612.22658",
       "hf_url": "https://huggingface.co/papers/2612.22658",
       "generated_at": "2026-12-16T06:10:15.818101+08:00",
@@ -255,7 +261,9 @@
           "sha256": "4b4aa31a45754c67dc71fb8fa98ecce50aa45fdb6ade6e70c69033ceb8bb7382"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "code_url": null,
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.21728",
@@ -264,7 +272,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-14",
-      "likes": 43,
+      "likes": 46,
       "arxiv_url": "https://arxiv.org/abs/2612.21728",
       "hf_url": "https://huggingface.co/papers/2612.21728",
       "generated_at": "2026-12-16T05:55:00.348114+08:00",
@@ -335,7 +343,9 @@
           "sha256": "5556ad492ed1e445a07a2699545819fa0b2d30c77af9a6f47dd756771468aa9c"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "code_url": null,
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.20272",
@@ -344,7 +354,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-12",
-      "likes": 1,
+      "likes": 2,
       "arxiv_url": "https://arxiv.org/abs/2612.20272",
       "hf_url": "https://huggingface.co/papers/2612.20272",
       "generated_at": "2026-12-16T06:26:11.517617+08:00",
@@ -388,7 +398,9 @@
         }
       },
       "downloads_en": {},
-      "slide_count": 16
+      "slide_count": 16,
+      "code_url": "https://github.com/DanHrmti/TeLAWM",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.20074",
@@ -397,7 +409,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-12",
-      "likes": 5,
+      "likes": 6,
       "arxiv_url": "https://arxiv.org/abs/2612.20074",
       "hf_url": "https://huggingface.co/papers/2612.20074",
       "generated_at": "2026-12-16T06:09:40.826709+08:00",
@@ -471,7 +483,9 @@
           "sha256": "a18ae3f2033b3a7855ca257eb158ce5a53eca77699a0d24ab2f9182b08a6a472"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "code_url": "https://github.com/ai-nuts/self-shot-code",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.19892",
@@ -480,7 +494,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-12",
-      "likes": 2,
+      "likes": 3,
       "arxiv_url": "https://arxiv.org/abs/2612.19892",
       "hf_url": "https://huggingface.co/papers/2612.19892",
       "generated_at": "2026-12-16T06:17:57.481052+08:00",
@@ -524,7 +538,9 @@
         }
       },
       "downloads_en": {},
-      "slide_count": 16
+      "slide_count": 16,
+      "code_url": null,
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.19038",
@@ -533,7 +549,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-11",
-      "likes": 69,
+      "likes": 72,
       "arxiv_url": "https://arxiv.org/abs/2612.19038",
       "hf_url": "https://huggingface.co/papers/2612.19038",
       "generated_at": "2026-12-16T05:54:21.872305+08:00",
@@ -600,7 +616,9 @@
           "sha256": "ff793c96eda1ef89962733d8ac107751c6cb08ae3ebbca16d18299c53c4d31b3"
         }
       },
-      "slide_count": 18
+      "slide_count": 18,
+      "code_url": "https://github.com/ArcheOne-AI/ArcheOne-3D",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.18693",
@@ -609,7 +627,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-11",
-      "likes": 17,
+      "likes": 19,
       "arxiv_url": "https://arxiv.org/abs/2612.18693",
       "hf_url": "https://huggingface.co/papers/2612.18693",
       "generated_at": "2026-12-16T06:02:41.979901+08:00",
@@ -671,7 +689,9 @@
           "sha256": "0e37a6165c864cf8218f46fef30dfcad25eaa448ea1078c5dcc73cb3374aac7e"
         }
       },
-      "slide_count": 16
+      "slide_count": 16,
+      "code_url": "https://github.com/YoungbeomYoo/LiveSpace",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.18192",
@@ -680,7 +700,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-11",
-      "likes": 24,
+      "likes": 28,
       "arxiv_url": "https://arxiv.org/abs/2612.18192",
       "hf_url": "https://huggingface.co/papers/2612.18192",
       "generated_at": "2026-12-16T06:02:16.513337+08:00",
@@ -745,7 +765,9 @@
           "sha256": "2da2f5293e9d1f411d7ae30fb2b09345e0f62cd0c6a53e76fb644191a154c260"
         }
       },
-      "slide_count": 14
+      "slide_count": 14,
+      "code_url": "https://github.com/PKU-VaLuE-Lab/CoGrow",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.17324",
@@ -823,7 +845,9 @@
           "sha256": "eff8309a303aa4adb9d9be75cca5c769a98dd47194a4bd7045ff61b470f51bb6"
         }
       },
-      "slide_count": 17
+      "slide_count": 17,
+      "code_url": "https://github.com/PhysHow/PhysHow",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.06975",
@@ -832,7 +856,7 @@
         "2026-12-15"
       ],
       "published_at": "2026-12-04",
-      "likes": 1,
+      "likes": 3,
       "arxiv_url": "https://arxiv.org/abs/2612.06975",
       "hf_url": "https://huggingface.co/papers/2612.06975",
       "generated_at": "2026-12-16T06:17:21.236399+08:00",
@@ -898,7 +922,9 @@
           "sha256": "93602c85b8564e6831b0be7fff92bf0092504f53876b197aeb4d1104f90d7d21"
         }
       },
-      "slide_count": 13
+      "slide_count": 13,
+      "code_url": null,
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.18985",
@@ -993,7 +1019,7 @@
         "2026-12-14"
       ],
       "published_at": "2026-12-11",
-      "likes": 56,
+      "likes": 57,
       "arxiv_url": "https://arxiv.org/abs/2612.18627",
       "hf_url": "https://huggingface.co/papers/2612.18627",
       "generated_at": "2026-12-15T01:42:10.863279+08:00",
@@ -1400,7 +1426,9 @@
           "sha256": "a97848a9a4e9db8f41d2089de9a479492d37249568cba5f09470654f8711c9e9"
         }
       },
-      "slide_count": 15
+      "slide_count": 15,
+      "code_url": null,
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.17072",
@@ -1409,7 +1437,7 @@
         "2026-12-14"
       ],
       "published_at": "2026-12-11",
-      "likes": 74,
+      "likes": 77,
       "arxiv_url": "https://arxiv.org/abs/2612.17072",
       "hf_url": "https://huggingface.co/papers/2612.17072",
       "generated_at": "2026-12-15T01:40:24.758941+08:00",
@@ -1809,7 +1837,9 @@
         }
       },
       "downloads_en": {},
-      "slide_count": 16
+      "slide_count": 16,
+      "code_url": "https://github.com/primorLee/JEV-WAM",
+      "code_checked_at": "2026-12-16"
     },
     {
       "id": "2612.03212",
@@ -1895,7 +1925,7 @@
         "2026-12-11"
       ],
       "published_at": "2026-12-10",
-      "likes": 98,
+      "likes": 99,
       "arxiv_url": "https://arxiv.org/abs/2612.17172",
       "hf_url": "https://huggingface.co/papers/2612.17172",
       "generated_at": "2026-12-13T22:29:10.642322+08:00",
@@ -2395,7 +2425,7 @@
         "2026-12-11"
       ],
       "published_at": "2026-12-09",
-      "likes": 37,
+      "likes": 39,
       "arxiv_url": "https://arxiv.org/abs/2612.14377",
       "hf_url": "https://huggingface.co/papers/2612.14377",
       "generated_at": "2026-12-13T22:28:54.878654+08:00",
@@ -4163,7 +4193,7 @@
         "2026-12-08"
       ],
       "published_at": "2026-12-07",
-      "likes": 121,
+      "likes": 122,
       "arxiv_url": "https://arxiv.org/abs/2612.11222",
       "hf_url": "https://huggingface.co/papers/2612.11222",
       "generated_at": "2026-12-08T21:28:54.693453+08:00",
@@ -16126,7 +16156,7 @@
         "2026-11-24"
       ],
       "published_at": "2026-11-19",
-      "likes": 12,
+      "likes": 14,
       "arxiv_url": "https://arxiv.org/abs/2611.25927",
       "hf_url": "https://huggingface.co/papers/2611.25927",
       "generated_at": "2026-11-24T21:20:25.865968+08:00",
@@ -22749,7 +22779,7 @@
       "summary_en": "CaPtain gives a 4B open-source VLM only low-level primitives, first performs SFT on trajectories from frontier models, then performs multi-turn RL with a critic that reads privileged simulator state, raising the LIBERO success rate from 0% to 73.8% and reaching 78.5% on LIBERO-PRO, surpassing multiple frontier-model agents.",
       "summary_en_source": "b916b5960cd72a65dfea197f608e7fbded7b14ceb21c095bd96a3ce03a4cafcd",
       "code_url": "https://github.com/waltstephen/CaPtain",
-      "code_checked_at": "2026-12-15",
+      "code_checked_at": "2026-12-16",
       "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.40799_slides.pdf?v=92c13daa2238dbc1",
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.40799_slides.en.pdf?v=942d0559d7bcbbab",
       "slides_en_source": "a662747b1eb6d67c46405000fb3aea4ab81488abf3afcf0af818fa010917b0d5",
@@ -22824,7 +22854,7 @@
       "summary_en": "WorldBridge decomposes task generalization in world action models into video prediction and a bridge from video to action: adding only unlabeled videos of new tasks raises the success rate from 25.07% to 55.90%, and adding 1 more demonstration per task reaches 70.70%; the proposed model leads on most manipulation benchmarks and achieves an average of 72.5% on real robots.",
       "summary_en_source": "5553162e08c10bc1516d4b1c7eaf9d71e2eb23d17930ec31fad2d981cfbc4e0d",
       "code_url": null,
-      "code_checked_at": "2026-12-15",
+      "code_checked_at": "2026-12-16",
       "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.40748_slides.pdf?v=a4994c610582ada6",
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.40748_slides.en.pdf?v=857d49a68fd4c796",
       "slides_en_source": "c71197a0798c3ecad1b31f6d459386dffd68eb2ffe408f97441fdc643a33695c",
@@ -22905,7 +22935,7 @@
       "summary_en": "The paper decomposes \"spatial state representation\" into four progressively hierarchical functional levels: spatial structure, object permanence, predictive spatial updating, and actionability. On streaming first-person video from ScanNet++, the authors test 10 visual foundation models using frozen-feature probes and find that: **no model leads on all tasks; the three questions of \"what can be decoded\", \"whether history/actions/goals are actually used\", and \"whether goals are actually useful for acting\" dissociate from one another**. In addition, object permanence and action capability depend on the decodability of camera pose, while feature prediction depends on the decodability of the visible scene.",
       "summary_en_source": "47b2ba68862d91065a9d646000494b418b4f256548faf750c0bdbf8b2968fa70",
       "code_url": "https://github.com/yyyybq/Probing_Spatial_State_Release",
-      "code_checked_at": "2026-12-15",
+      "code_checked_at": "2026-12-16",
       "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.40636_slides.pdf?v=5454537e0d72b40f",
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.40636_slides.en.pdf?v=1a7ea56e558bbbe8",
       "slides_en_source": "e25fc695005ae46d7254fc6676b4419f26b9300e8d3f792a6906d0d28178de16",
@@ -22980,7 +23010,7 @@
       "summary_en": "HiFOR jointly predicts short-term states, semantic milestones, and the final goal within a VLA, organizing them into a structured latent world spanning time x viewpoint x space, which is decomposed and retrieved on demand by the action during denoising; compared with π0.5, it improves by 9.05 points on RoboTwin Hard and by 11 points on real robots.",
       "summary_en_source": "f2627bcfa2d0694e60b695681111e70c3a1f9f12326929d62b7033ae3060a923",
       "code_url": null,
-      "code_checked_at": "2026-12-15",
+      "code_checked_at": "2026-12-16",
       "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.40373_slides.pdf?v=ab45ee52df7bd773",
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.40373_slides.en.pdf?v=a05ee3eee9f7bdce",
       "slides_en_source": "5a9552492ddeaa5cc377bc6ab2c6bd1935be169b259a432adc415314898df71d",
@@ -23056,7 +23086,7 @@
       "summary_en": "The authors quantize \"execution quality\" (speed, smoothness, path length, tray stability, etc.) into quantile labels and feed them as conditioning inputs to a behavior cloning policy (QCP), so that at inference time the quality level can be specified like turning a knob. They then use an iterative loop of \"collect rollouts at the highest level → keep only successful trajectories → relabel in hindsight by measured quality → retrain from scratch\", which, without any human annotation, pushes the controllable quality range beyond the initial demonstrations. Quality and success rate improve simultaneously, and on real robots this shows up as +59% conveyor-belt throughput and −27% tilt angle when carrying a tray of wine.",
       "summary_en_source": "4f65d1791c67563557a34b5ed4fe00e957e47d79da9b49097de9fe036cbc3664",
       "code_url": "https://github.com/google-deepmind/mujoco_menagerie",
-      "code_checked_at": "2026-12-15",
+      "code_checked_at": "2026-12-16",
       "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.37393_slides.pdf?v=c589a925686ae487",
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.37393_slides.en.pdf?v=e995f724cc2e7e14",
       "slides_en_source": "8add463e4ed6cf5059abf74b64ad80c63d2cdf43ba9ad42ef2eaa94e663234c1",
@@ -23134,7 +23164,7 @@
       "summary_en": "Instead of having the Action DiT start from Gaussian noise, OSWAM places a small extra set of \"imagination tokens\" (AIT/SIT) in the Video DiT, obtaining a coarse action prior in a single forward pass, which the Action DiT then refines with one denoising step; at the same time, it performs feature distillation from a teacher that can see future frames. This reduces action denoising in the direct-policy world action model (direct-policy WAM) from 10 steps to 1: PDMS on NAVSIM stays at 90.3, the success rate on RoboTwin 2.0 is 90.0% (1.8 points lower than the 10-step Fast-WAM), end-to-end speed improves by about 3x, and latency after compilation is 40–53 ms (RTX 5090).",
       "summary_en_source": "78170a6f9e12cc48be2347a8ea7cafbb340f3dab4559825ea4b89e5d175e0a46",
       "code_url": "https://github.com/PolyU-VCLab/OSWAM",
-      "code_checked_at": "2026-12-15",
+      "code_checked_at": "2026-12-16",
       "pdf_url": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.35850_slides.pdf?v=99e78fe0a3d09ed1",
       "pdf_url_en": "https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2610.35850_slides.en.pdf?v=16f5733751b662e1",
       "slides_en_source": "7cc9385147d598e7504db4f7130496d877b2a2905e369bddc910185a74811084",
@@ -23191,7 +23221,7 @@
       "authors_checked_at": "2026-12-10T20:18:17.388746+08:00"
     }
   ],
-  "last_checked_at": "2026-12-16T06:30:18.980380+08:00",
+  "last_checked_at": "2026-12-16T21:32:18.595045+08:00",
   "title": "Embodied AI Daily Papers",
   "today": "2026-12-16",
   "timezone": "Asia/Shanghai"
