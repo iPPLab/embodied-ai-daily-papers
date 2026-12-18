@@ -1398,25 +1398,14 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-17 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-18 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
 
 
-**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 100 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-\*\*PyRUA-Coder 1.0 no longer has the model write thousands of tokens of chain-of-thought before each action; instead, it directly writes Python code as the action, with only line-by-line "residual context comments" (RCR) embedded in the code. As a result, an open-source 27B model trained only in simulation (Qwen3.8-27B, SFT distillation + binary-reward GRPO) outperforms PEAR, a reasoning-based EEF agent of the same size, on all 5 simulation benchmarks, using 18-45x fewer tokens at about 1 second per turn (single RTX 4090 GPU); it reaches 57.1% on the unseen RoboTwin 2.0 (3.8 times the strongest VLA/WAM), and can zero-shot control an unseen real dual-arm Franka in real time.\*\*
-
-</details>
-
-
 **From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 77 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 79 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1427,7 +1416,7 @@ Snapshot: 2026-12-17 (Asia/Shanghai). Ranked by current cumulative Hugging Face 
 
 
 **ArcheOne-3D: Grounding Any 3D Object in the Wild**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19038_slides.en.pdf?v=84776733c1ff1369>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19038_slides.pdf?v=e367c75079c92dad>) · [arXiv](<https://arxiv.org/abs/2612.19038>) · [Code](<https://github.com/ArcheOne-AI/ArcheOne-3D>) · [HF](<https://huggingface.co/papers/2612.19038>) · 71 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19038_slides.en.pdf?v=84776733c1ff1369>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19038_slides.pdf?v=e367c75079c92dad>) · [arXiv](<https://arxiv.org/abs/2612.19038>) · [Code](<https://github.com/ArcheOne-AI/ArcheOne-3D>) · [HF](<https://huggingface.co/papers/2612.19038>) · 73 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1460,23 +1449,12 @@ The authors first used GPT-6 Astra to survey "through what interface a VLM contr
 
 
 **Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17541_slides.en.pdf?v=aede9c40b3b4db55>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17541_slides.pdf?v=b2f9a65c88895060>) · [arXiv](<https://arxiv.org/abs/2612.17541>) · [Code](<https://github.com/worv-ai/collaparte>) · [HF](<https://huggingface.co/papers/2612.17541>) · 45 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17541_slides.en.pdf?v=aede9c40b3b4db55>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17541_slides.pdf?v=b2f9a65c88895060>) · [arXiv](<https://arxiv.org/abs/2612.17541>) · [Code](<https://github.com/worv-ai/collaparte>) · [HF](<https://huggingface.co/papers/2612.17541>) · 46 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 CollaParte changes only the timing of the partner arm and finds that imitation policies such as π0.5 know what to do but not when to do it: under long pauses, success rate falls from 46% to 10%. The authors attribute this to action leakage caused by action chunking and propose three Fermata remedies, which raise success rate to 27–34%, and on the real robot from 22% to 50%.
-
-</details>
-
-
-**MobileRUA: An Agent Framework for Household Mobile Manipulation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14377_slides.en.pdf?v=d890f2d9e574649f>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14377_slides.pdf?v=643ff6f50e5265ba>) · [arXiv](<https://arxiv.org/abs/2612.14377>) · [Code](<https://github.com/kaname-madoka18/MobileRUA>) · [HF](<https://huggingface.co/papers/2612.14377>) · 39 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-MobileRUA lets a general-purpose multimodal large model (GPT-6.2-sol) directly serve as the "brain" of a household mobile manipulation robot. It gives the model three things: first, spatial prompts, including the reachable regions of the left and right arms overlaid on the head camera image, a top-down TSDF map built by online SLAM, and grasp previews; second, textual task priors distilled offline; and third, action primitives at two switchable levels, "goal level + motion level". Without per-task training or per-task routing, it achieves a Q-score of 0.5485 and a 42% success rate on the 100 tasks of BEHAVIOR-1K (compared with 0.4572 / 26% for RoboHarness V2, a comparable general-purpose agent), and an average of 70.5 across five dimensions on RobotAgentBench, ranking first.
 
 </details>
 
@@ -1488,17 +1466,6 @@ MobileRUA lets a general-purpose multimodal large model (GPT-6.2-sol) directly s
 <summary>Summary</summary>
 
 Echo-RoboWorld fine-tunes the MiniMax H3 video generation model to the robot's head-camera viewpoint, taking as input the dual-arm end-effector (EEF) targets projected into the image. Based on the known actions in real or simulated demonstrations, it regenerates a head-camera video, then packages it together with the original commanded actions into a traceable "H-pack" that is not labeled with task success or failure. The paper uses these data for two purposes: first, world-action pretraining, where after enlarging the data pool the held-out action loss decreases monotonically (0.0256→0.0078); second, RoboTwin policy fine-tuning, where replacing 20% of the head-view data yields clean Elo +52. This suggests that a single world model can supply data for both pretraining and fine-tuning, but the current evidence consists only of proxy metrics plus small-scale, single-seed pilots.
-
-</details>
-
-
-**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16918_slides.en.pdf?v=c444e34890d16be4>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.16918_slides.pdf?v=17e2d2e953f11040>) · [arXiv](<https://arxiv.org/abs/2612.16918>) · [Code](<https://github.com/Weiyu0726/MiDiVLA>) · [HF](<https://huggingface.co/papers/2612.16918>) · 38 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-MiDiVLA uses multi-scale residual quantization to build a hierarchy for "video latent actions": a "degradation constraint" compresses action information into the coarsest first scale (9 tokens), and a "temporal composition" constraint then turns it into additive, reusable dynamics, while fine-grained appearance details are left to the finer scales; only the first-scale tokens are used as pseudo-labels for VLA pretraining. With pretraining on EgoDex, the average success rate on SimplerEnv rises from 52.1% (LAPA) to 64.6%, and on a real Franka robot from 38.7% to 61.7%.
 
 </details>
 
@@ -1515,7 +1482,7 @@ MiDiVLA uses multi-scale residual quantization to build a hierarchy for "video l
 
 
 **SuperArt: Articulated Object Decomposition with Consistent Superquadrics**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.en.pdf?v=88290ddb61156fee>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.pdf?v=df73eda8b9d607cb>) · [arXiv](<https://arxiv.org/abs/2612.10413>) · Code · [HF](<https://huggingface.co/papers/2612.10413>) · 30 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.en.pdf?v=88290ddb61156fee>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.pdf?v=df73eda8b9d607cb>) · [arXiv](<https://arxiv.org/abs/2612.10413>) · Code · [HF](<https://huggingface.co/papers/2612.10413>) · 31 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1532,6 +1499,39 @@ SuperArt takes as input unordered point clouds of the same articulated object in
 <summary>Summary</summary>
 
 \*\*CoGrow places a "VLM-written skill tree (planner)" and an "RL-trained low-level policy (controller)" in the same closed loop so that they evolve together. Concretely: it first identifies the bottleneck skill that is blocking the whole task, then trains that skill's controller in a targeted way with PPO, starting from the skill's real entry states; if training stalls and failures persist, it has the VLM decompose the skill into sequential sub-skills (SeqAnd) or conditional branches (Xor). In this way, skill granularity automatically adjusts to the controller's capability. The paper reports improvements of 9.3%, 76.9%, and 21.4% over the strongest baseline on Minecraft, Craftax, and RoboCasa, respectively.\*\*
+
+</details>
+
+
+**LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.18693_slides.en.pdf?v=ae19bf09a962da1e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.18693_slides.pdf?v=747b90ce363dd8d7>) · [arXiv](<https://arxiv.org/abs/2612.18693>) · [Code](<https://github.com/YoungbeomYoo/LiveSpace>) · [HF](<https://huggingface.co/papers/2612.18693>) · 21 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*LiveSpace does not train any model. As the video streams in, it uses off-the-shelf depth/pose estimation, detection, captioning, and embedding models to update, every second, a spatial memory consisting of "persistent 3D objects + camera trajectory + temporal index". When a question is asked, it follows a three-step "plan -&gt; retrieve -&gt; answer" process, selecting and reading out only the temporal segments and spatial memory needed for that question, and hands them to a frozen Qwen3.5-9B. Within a 12k-token input limit, it is 5.5 points higher than 32-frame uniform sampling on UCS-Bench (41.3 -&gt; 46.8) and 7.9 points higher on OVO-S-Bench (46.00 -&gt; 53.88), producing an answer in about 1 second on average.\*\*
+
+</details>
+
+
+**Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13193_slides.en.pdf?v=f9f82f05e7f77a45>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13193_slides.pdf?v=a10a72d410b0f3ab>) · [arXiv](<https://arxiv.org/abs/2612.13193>) · [Code](<https://github.com/robota-ai/robota>) · [HF](<https://huggingface.co/papers/2612.13193>) · 18 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+Robota-RSI freezes model weights and has coding agents evolve the robot harness based on execution feedback. Through three stages (pre-training, consolidation, and post-training), it raises Opus 5.5's success rate on RoboDojo from 9.1% to 49.4%, reduces execution cost, and transfers directly to other models and platforms.
+
+</details>
+
+
+**PhysHow: Grounding Procedural Knowledge into Physical Experience**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17324_slides.en.pdf?v=e611d39b03d303f8>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17324_slides.pdf?v=0cc3123cc467ca6c>) · [arXiv](<https://arxiv.org/abs/2612.17324>) · [Code](<https://github.com/PhysHow/PhysHow>) · [HF](<https://huggingface.co/papers/2612.17324>) · 18 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*PhysHow has coding agents "compile" textual how-to guides such as those from wikiHow into MuJoCo simulation environments (scene distributions, goal predicates, safety constraints, physical transition rules, and closed-loop expert policies), and then automatically validates them with a "physical fail-to-pass" check: the goal must not be satisfied when the robot does not move, and the expert must succeed in every sampled scene. With this pipeline, the authors produced 500 verifiable environments (PhysHow-Studio) without manual inspection, with a physical validity rate above 90%; the experience and expert demonstrations gathered in these environments improve agent policies' performance on unseen tasks and on real robots, and also improve VLA policies.\*\*
 
 </details>
 
@@ -1584,7 +1584,7 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 
 
 **PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 100 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 101 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1617,7 +1617,7 @@ The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving l
 
 
 **From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 77 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 79 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1639,7 +1639,7 @@ WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLM
 
 
 **ArcheOne-3D: Grounding Any 3D Object in the Wild**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19038_slides.en.pdf?v=84776733c1ff1369>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19038_slides.pdf?v=e367c75079c92dad>) · [arXiv](<https://arxiv.org/abs/2612.19038>) · [Code](<https://github.com/ArcheOne-AI/ArcheOne-3D>) · [HF](<https://huggingface.co/papers/2612.19038>) · 71 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19038_slides.en.pdf?v=84776733c1ff1369>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19038_slides.pdf?v=e367c75079c92dad>) · [arXiv](<https://arxiv.org/abs/2612.19038>) · [Code](<https://github.com/ArcheOne-AI/ArcheOne-3D>) · [HF](<https://huggingface.co/papers/2612.19038>) · 73 HF upvotes
 
 <details>
 <summary>Summary</summary>
