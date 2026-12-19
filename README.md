@@ -1398,14 +1398,14 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-18 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-19 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
 
 
 **From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 79 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 78 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1438,7 +1438,7 @@ The authors first used GPT-6 Astra to survey "through what interface a VLM contr
 
 
 **AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21728_slides.en.pdf?v=492a86802987e84d>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21728_slides.pdf?v=179f4dda1e31bdce>) · [arXiv](<https://arxiv.org/abs/2612.21728>) · Code · [HF](<https://huggingface.co/papers/2612.21728>) · 49 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21728_slides.en.pdf?v=492a86802987e84d>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21728_slides.pdf?v=179f4dda1e31bdce>) · [arXiv](<https://arxiv.org/abs/2612.21728>) · Code · [HF](<https://huggingface.co/papers/2612.21728>) · 48 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1482,7 +1482,7 @@ Echo-RoboWorld fine-tunes the MiniMax H3 video generation model to the robot's h
 
 
 **SuperArt: Articulated Object Decomposition with Consistent Superquadrics**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.en.pdf?v=88290ddb61156fee>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.pdf?v=df73eda8b9d607cb>) · [arXiv](<https://arxiv.org/abs/2612.10413>) · Code · [HF](<https://huggingface.co/papers/2612.10413>) · 31 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.en.pdf?v=88290ddb61156fee>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.pdf?v=df73eda8b9d607cb>) · [arXiv](<https://arxiv.org/abs/2612.10413>) · Code · [HF](<https://huggingface.co/papers/2612.10413>) · 30 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1540,7 +1540,7 @@ Robota-RSI freezes model weights and has coding agents evolve the robot harness 
 
 
 **Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.en.pdf?v=4a00de0ee349d7ef>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.pdf?v=78c2fa9663041e57>) · [arXiv](<https://arxiv.org/abs/2611.29897>) · [Code](<https://github.com/AIGeeksGroup/MotionMamba2.0>) · [HF](<https://huggingface.co/papers/2611.29897>) · 235 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.en.pdf?v=4a00de0ee349d7ef>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.pdf?v=78c2fa9663041e57>) · [arXiv](<https://arxiv.org/abs/2611.29897>) · [Code](<https://github.com/AIGeeksGroup/MotionMamba2.0>) · [HF](<https://huggingface.co/papers/2611.29897>) · 234 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1584,23 +1584,12 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 
 
 **PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 101 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 100 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 \*\*PyRUA-Coder 1.0 no longer has the model write thousands of tokens of chain-of-thought before each action; instead, it directly writes Python code as the action, with only line-by-line "residual context comments" (RCR) embedded in the code. As a result, an open-source 27B model trained only in simulation (Qwen3.8-27B, SFT distillation + binary-reward GRPO) outperforms PEAR, a reasoning-based EEF agent of the same size, on all 5 simulation benchmarks, using 18-45x fewer tokens at about 1 second per turn (single RTX 4090 GPU); it reaches 57.1% on the unseen RoboTwin 2.0 (3.8 times the strongest VLA/WAM), and can zero-shot control an unseen real dual-arm Franka in real time.\*\*
-
-</details>
-
-
-**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 90 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
 
 </details>
 
@@ -1617,23 +1606,12 @@ The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving l
 
 
 **From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 79 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 78 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 \*\*OpenSauce lets coding agents distill the experience accumulated while getting a task working on one robot into platform-agnostic "task skills" (like recipes). A coding agent in another lab then uses an "environment MCP" that describes its local platform (like a kitchen) to rewrite the skill into a program that runs directly on its own robot. The entire process collects no demonstration data and trains no models. Across three types of transfer (sim-to-sim, sim-to-real, and real-to-real), test success rates rise from about 30–41% to 89–94%, and adaptation time drops by 33–47%. On cross-platform transfer, at an API cost of $0.88 it beats π0.5 / FastWAM, which required about $192 of GPU training.\*\*
-
-</details>
-
-
-**WorldLeague: Benchmarking Physical Agency**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.en.pdf?v=818c3ccc9ded286c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.pdf?v=2b5726befa6c8747>) · [arXiv](<https://arxiv.org/abs/2611.30989>) · [Code](<https://github.com/xyangzhou/WorldLeague>) · [HF](<https://huggingface.co/papers/2611.30989>) · 75 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLMs, VLAs, and WAMs, uniformly along 6 capability dimensions: the score only considers whether the robot's trajectory actually achieves the physical goal. Even the strongest system, Claude Fable 5.2, obtains only 28.58/100 on the Interactive Score, completing 13/60 tasks; among episodes in which a VLM answered all the final-state questions correctly, 71.8% received a physical manipulation score of 0. In other words, there is a wide gap between "understanding and answering correctly" and "actually getting it done".
 
 </details>
 
@@ -1645,6 +1623,28 @@ WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLM
 <summary>Summary</summary>
 
 The authors first build a monocular 3D grounding dataset with 858K images and 8.50M instructions, then perform full-parameter fine-tuning on Qwen3.5-4B to obtain ArcheOne-3D: it takes an image and a natural-language instruction (a depth map is optional) and, \*\*without any intermediate 2D step, directly outputs the metric 3D box of the referred object in the camera coordinate frame as text JSON\*\*. Across 7 categories of instruction tasks, it outperforms specialized 3D detectors and spatially aware MLLMs; using it to initialize a VLA raises the RoboTwin2.0 success rate by 4.2 percentage points.
+
+</details>
+
+
+**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.en.pdf?v=38a03f2c3526886b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.05701_slides.pdf?v=9f21e3170c088243>) · [arXiv](<https://arxiv.org/abs/2612.05701>) · [Code](<https://github.com/Roban-AI/levels-of-embodied-intelligence>) · [HF](<https://huggingface.co/papers/2612.05701>) · 71 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving learning itself), which separates "how many things a robot can do" (capability breadth) and "whether it can keep getting stronger from its own experience after deployment" (learning autonomy) into two independent dimensions for evaluation. Qualifying for higher levels requires a rigorous set of tests: held-out tasks, repeated measurements across multiple operating periods, matched controls, and recording of human assistance. Auditing 24 public systems against these tests, \*\*none\*\* could provide complete L3 evidence.
+
+</details>
+
+
+**WorldLeague: Benchmarking Physical Agency**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.en.pdf?v=818c3ccc9ded286c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.30989_slides.pdf?v=2b5726befa6c8747>) · [arXiv](<https://arxiv.org/abs/2611.30989>) · [Code](<https://github.com/xyangzhou/WorldLeague>) · [HF](<https://huggingface.co/papers/2611.30989>) · 70 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLMs, VLAs, and WAMs, uniformly along 6 capability dimensions: the score only considers whether the robot's trajectory actually achieves the physical goal. Even the strongest system, Claude Fable 5.2, obtains only 28.58/100 on the Interactive Score, completing 13/60 tasks; among episodes in which a VLM answered all the final-state questions correctly, 71.8% received a physical manipulation score of 0. In other words, there is a wide gap between "understanding and answering correctly" and "actually getting it done".
 
 </details>
 
@@ -1661,7 +1661,7 @@ The authors first build a monocular 3D grounding dataset with 858K images and 8.
 
 
 **Non-penetrating World Models**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.27963_slides.en.pdf?v=ee8b94620140d29e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.27963_slides.pdf?v=19aaad01b7c17c23>) · [arXiv](<https://arxiv.org/abs/2611.27963>) · [Code](<https://github.com/yuhangdai427/NoPeWorld>) · [HF](<https://huggingface.co/papers/2611.27963>) · 65 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.27963_slides.en.pdf?v=ee8b94620140d29e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.27963_slides.pdf?v=19aaad01b7c17c23>) · [arXiv](<https://arxiv.org/abs/2611.27963>) · [Code](<https://github.com/yuhangdai427/NoPeWorld>) · [HF](<https://huggingface.co/papers/2611.27963>) · 64 HF upvotes
 
 <details>
 <summary>Summary</summary>
