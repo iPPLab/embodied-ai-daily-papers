@@ -14,6 +14,208 @@ Daily embodied AI papers from Hugging Face, with paper summaries and reading sli
 Dates refer to the first Hugging Face daily listing. Each paper appears once in the monthly archive.
 
 
+### December 18, 2026
+
+**AMoMo: The Future as a Query for World Motion Models**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29449_slides.en.pdf?v=e08ac7386611b507>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29449_slides.pdf?v=d3c2eca660ef598b>) · [arXiv](<https://arxiv.org/abs/2612.29449>) · Code · [HF](<https://huggingface.co/papers/2612.29449>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*AMoMo uses the pretrained video diffusion model Wan2.2 as a "motion prior querier": it places a pure-noise frame of "future tokens" in the DiT, performs only a single forward pass, reads the future tokens' attention to the current frame along with the current frame's features, then uses a pixel-aligned decoder to predict a heatmap and depth for each waypoint, and finally back-projects these into contact points plus metric 3D trajectories. The whole process does not generate any future frames. Across 7 test sets, the average absolute ADE drops from 24.7 cm for the strongest baseline to 13.8 cm, with 0.35 s per inference.\*\*
+
+</details>
+
+**Benchmarking Embodied Fluid Intelligence**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29393_slides.en.pdf?v=7770ad6cfe6b18bd>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29393_slides.pdf?v=3aaa6e58d808b21f>) · [arXiv](<https://arxiv.org/abs/2612.29393>) · Code · [HF](<https://huggingface.co/papers/2612.29393>)
+
+<details>
+<summary>Summary</summary>
+
+The authors used coding agents to build environments in bulk, then hardened them adversarially and verified them manually, producing \*\*Flint\*\*: 283 first-person 3D physics puzzle environments. Agents are not told the goal; they must explore on their own using vision alone, infer the goal and the mechanism, and then complete the task. In testing, the failure rate of frontier multimodal large models dropped within half a year from 74.4% (Claude Opus 4.8) to 1.9% (Gemini 4 Neon), a reduction of about 39x, and their solve rate has caught up with or even surpassed that of humans (92.9%). However, their cost efficiency is only about half that of humans (highest SCE of 0.51). The progress comes mainly from "understanding and making good use of parts already found", rather than from "being better at finding parts".
+
+</details>
+
+**DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29367_slides.en.pdf?v=83f2ab56f99d9b5c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29367_slides.pdf?v=4c48585580498b83>) · [arXiv](<https://arxiv.org/abs/2612.29367>) · Code · [HF](<https://huggingface.co/papers/2612.29367>)
+
+<details>
+<summary>Summary</summary>
+
+The authors first have a world model specifically learn to "cause accidents" (DemonWorld), turning a small number of real accident videos from different distributions into dangerous continuations of nominal PAI driving scenarios. After VLM filtering, these are used to train DangerWorld, whose generation can be controlled via \`safe/dangerous\` labels. They then reconstruct BEV trajectories from the generated videos to build a safety evaluation set and a "counterfactual safe trajectory" training set. After fine-tuning 6 existing end-to-end driving policies with it, both open-loop and closed-loop safety metrics improve markedly, with the single Overlap metric dropping by up to about 80%, while regular driving performance is essentially unaffected.
+
+</details>
+
+**EMCoP: Efficient Multi-Task Cooperative Perception**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29142_slides.en.pdf?v=74f8d91f49bd4fef>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29142_slides.pdf?v=823aa2870012eaa1>) · [arXiv](<https://arxiv.org/abs/2612.29142>) · Code · [HF](<https://huggingface.co/papers/2612.29142>)
+
+<details>
+<summary>Summary</summary>
+
+EMCoP trains only a single reinforcement learning policy that, using "how good the ego trajectory produced by a frozen planner is" as its criterion, decides in a unified way how much of each of three kinds of features (detection, segmentation, and motion prediction) to send between vehicles, and which groups to send. It further saves bandwidth with a "skip retransmission while the cache is still fresh" rule fitted from offline paired trials. On V2X-Sim, using only 26.61% of the bytes of full broadcast, it retains 92.44% of the ADE improvement that full sharing achieves over single-vehicle perception.
+
+</details>
+
+**PEAR-Go: Learning to Use Robots Efficiently**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29072_slides.en.pdf?v=ca99ecac5472a40a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29072_slides.pdf?v=4e5e4816891291ae>) · [arXiv](<https://arxiv.org/abs/2612.29072>) · Code · [HF](<https://huggingface.co/papers/2612.29072>)
+
+<details>
+<summary>Summary</summary>
+
+PEAR-Go handles separately the two kinds of waste caused by binary success rewards: it uses demonstration trajectories to cut out verifiable "atomic tasks" so that learning signals appear earlier, and it uses a "per-turn thinking budget" that penalizes only thinking beyond the budget, making rollouts shorter. At inference time, it also discards the history of completed subtasks based on gripper actions. As a result, the cost of RL training for using a reasoning model to directly control a robot drops by more than 80% (33k H100 GPU-hours → 3k B200 GPU-hours), reasoning tokens are reduced by about 80%, and the LIBERO success rate even rises from 73.4% to 76.5%.
+
+</details>
+
+**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29037_slides.en.pdf?v=e48c6daaf7be908f>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29037_slides.pdf?v=1c95f3a34f98356b>) · [arXiv](<https://arxiv.org/abs/2612.29037>) · Code · [HF](<https://huggingface.co/papers/2612.29037>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*DirectAct does not change the network architecture of the flow-matching action expert in a WAM/VLA. It only zeroes out the action content embedding and switches the supervision target from the "velocity field" to "the demonstrated action chunk itself", which lets the model directly output the entire action chunk in a single forward pass. On RoboTwin, LIBERO, and four real-world Franka tasks, its success rates are on par with ten-step flow matching (e.g., 91.03% vs 91.26% on RoboTwin), while the action expert is sped up 7.74–9.47x and the full policy is sped up 1.19–1.98x.\*\*
+
+</details>
+
+**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28983_slides.en.pdf?v=390edb9e3bc3f8b1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28983_slides.pdf?v=c2e4b421e551aeea>) · [arXiv](<https://arxiv.org/abs/2612.28983>) · Code · [HF](<https://huggingface.co/papers/2612.28983>)
+
+<details>
+<summary>Summary</summary>
+
+Pelican-Sim 2.0 renders chassis paths and arm actions as video aligned with the frames, and uses a three-stream diffusion model, three-stage training, and keyframe memory to simulate navigation, driving, and mobile manipulation in a unified way. It ranks first on the key metrics of all four benchmarks, but it is fine-tuned separately for each benchmark, and its control calibration is relatively weak.
+
+</details>
+
+**PhyState: From RGB to Physics-Grounded 4D Latent World Models**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28870_slides.en.pdf?v=c8bc9b6f10e77e2a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28870_slides.pdf?v=7032bc16a9b436fa>) · [arXiv](<https://arxiv.org/abs/2612.28870>) · Code · [HF](<https://huggingface.co/papers/2612.28870>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*PhyState does not predict pixels: it compresses the features of a pretrained visual encoder (DINOv3 fine-tuned for 4D) into a compact 16×16×32 latent state, uses a diffusion/flow-matching Transformer to roll forward in this space, and then uses a D4RT-style query decoder to read out future 3D point trajectories, velocities, and collisions from the rolled-out latents. Through a systematic comparison of five encoders, the paper also finds two things: perceiving well does not mean predicting well, and latent spaces trained with 4D physical supervision (rather than RGB reconstruction) are better.\*\*
+
+</details>
+
+**ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.en.pdf?v=d3a2860ced9d4203>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.pdf?v=a0a6b2804d376989>) · [arXiv](<https://arxiv.org/abs/2612.28817>) · Code · [HF](<https://huggingface.co/papers/2612.28817>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*ARC-AGI-3D brings ARC-AGI-3-style "discovering the rules while interacting" into 12 physics-based everyday 3D scenes: each of the 48 tasks comes with one standard instruction and one abstract instruction, and the tasks are split into two control tracks, high-level and native. On the high-level track, the best agent system (GPT-6 Astra + VISTA) completes only 45.8% of tasks, versus 88.1% for humans on their first attempt; only 4 of 240 unexpected-event (L4) trials succeeded. The native track has so far only shown, via privileged-state replay, that 48/48 tasks are solvable, and there are no evaluation results yet for any autonomous policy.\*\*
+
+</details>
+
+**RoboForcing: Streaming Action-Conditioned World Models across Embodiments**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28590_slides.en.pdf?v=b17da157970034c4>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28590_slides.pdf?v=def3a47dcc55d400>) · [arXiv](<https://arxiv.org/abs/2612.28590>) · Code · [HF](<https://huggingface.co/papers/2612.28590>)
+
+<details>
+<summary>Summary</summary>
+
+RoboForcing unifies human and robot actions using 2D keypoint heatmaps plus camera geometry, trains a 30B MoE video model, and through two-step distillation obtains a streaming world model that uses 4 steps per chunk. Its PSNR exceeds that of the 40-step teacher by 0.45 dB, and its hand keypoint error is about 70% lower than Cosmos3's.
+
+</details>
+
+**A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28528_slides.en.pdf?v=46d755ddf0247a4f>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28528_slides.pdf?v=57cafe1d913a0c96>) · [arXiv](<https://arxiv.org/abs/2612.28528>) · Code · [HF](<https://huggingface.co/papers/2612.28528>)
+
+<details>
+<summary>Summary</summary>
+
+A JEPA world model trained only on expert demonstrations learns "what the expert will do next" (continuation), rather than "what would happen with a different action" (consequences). A²-JEPA adds noise to the expert's actions during data collection and records the actually executed actions (action excitation), and during training adds an inverse dynamics head to predict these executed actions (action inference). The two are complementary: with the same amount of data, and without changing the model or the planner at deployment, it raises the average success rate on goals beyond the expert trajectories (shifted goals) across 7 Meta-World tasks from 23.9% to 71.9%.
+
+</details>
+
+**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.27404_slides.en.pdf?v=8eb3dec8e6b0cabf>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.27404_slides.pdf?v=4c22bc67ca267cc7>) · [arXiv](<https://arxiv.org/abs/2612.27404>) · Code · [HF](<https://huggingface.co/papers/2612.27404>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*COOK-E is a human-robot collaboration benchmark containing 5 long-horizon kitchen tasks. It comes with an adaptive simulated human partner driven by a "VLM + rule-based state engine", and it evaluates three capabilities at once (manipulation, planning, and communication) under conditions that account for inference latency. The evaluation results: frontier embodied agents such as GPT-6 Astra, Gemini 4 Argon, and Claude Opus 5.5/Fable 5.2, as well as VLAs such as π0.5 and MolmoAct 2, all made the "human + robot" team slower and more tired than the human working alone, both in simulation and on real robots. The cause is three kinds of problems compounding: imprecise manipulation, insufficient planning, and overly slow inference. The robot's arm gets in the human's way, and it also makes mistakes that the human has to clean up.\*\*
+
+</details>
+
+**Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.26425_slides.en.pdf?v=c282cc2b9f0676f8>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.26425_slides.pdf?v=29665a88a6d92dd2>) · [arXiv](<https://arxiv.org/abs/2612.26425>) · Code · [HF](<https://huggingface.co/papers/2612.26425>)
+
+<details>
+<summary>Summary</summary>
+
+The authors designed the TwinTrial protocol: each world-model-imagined rollout is paired with a real trial, starting from the same initial frame and scored by the same judge calibrated on real videos. They found that although action-conditioned world models can rank policies correctly (τ=1), about half of the individual verdicts are wrong, and almost all of these are "clean false failures": the real robot succeeded, but the task was not completed in the generated video. This is exactly the opposite of the previous claim that "world models are overly optimistic". Single-rollout trust signals also fail to catch these errors.
+
+</details>
+
+**SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.26210_slides.en.pdf?v=11f1749108e3b93c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.26210_slides.pdf?v=673fba592e22a835>) · [arXiv](<https://arxiv.org/abs/2612.26210>) · Code · [HF](<https://huggingface.co/papers/2612.26210>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*SceneCompiler no longer feeds an entire long video to the VLM. Based on the question, it selects a small number of keyframes and "compiles", only for the objects the question involves, a 3D scene made of simple geometric primitives that can be executed in Blender. It then renders a single image from the viewpoint that best shows the relationships among the targets and hands it to the VLM to answer. On the long-video subsets of ReVSI and MMSI-Video-Bench, it is more accurate than direct video QA across all three backbones (GPT, Gemini, and Qwen), with a weighted token cost of only about 1/4 to 2/3 of the highest-scoring direct QA setting. Its accuracy is on par with the strongest agent method, SpatialClaw, while using only about 1/25 of that method's tokens.\*\*
+
+</details>
+
+**ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.24235_slides.en.pdf?v=1ee5b21d3057e572>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.24235_slides.pdf?v=9a35d19ea806923e>) · [arXiv](<https://arxiv.org/abs/2612.24235>) · Code · [HF](<https://huggingface.co/papers/2612.24235>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*ARISE adds a VLM "rehearser" between a frozen VLA/WAM policy and the robot controller: before each action chunk is executed, it checks item by item against a "stage-structured skill tree" that self-evolves offline from rollout logs, combines this with 3D point queries to judge whether this TCP trajectory will lead to failure, and then decides whether to execute as usual or modify the trajectory. Without training any model, π0.5 improves from 76.8% to 94.2% on RoboTwin 2.0 Hard, and InternW0-Δ improves from 24.0% to 58.1% on RoboDojo; the same skill tree can also transfer zero-shot to other policies and to a real dual-arm Franka.\*\*
+
+</details>
+
+**Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.23820_slides.en.pdf?v=6e57f94687370018>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.23820_slides.pdf?v=cccae18ee42a34ad>) · [arXiv](<https://arxiv.org/abs/2612.23820>) · Code · [HF](<https://huggingface.co/papers/2612.23820>)
+
+<details>
+<summary>Summary</summary>
+
+This paper proposes RotSTHN, a rotation-aware thermal-to-satellite-image homography estimator. It is trained only within a ±45° range; at inference time, it rotates the satellite image to 4 candidate headings, takes the match with the lowest uncertainty, and passes it through a three-layer check of "uncertainty gate + χ² innovation gate + reacquisition" before feeding it into a Kalman filter. In this way, for GNSS-free, day-and-night thermal localization of UAVs, it can tolerate heading errors of ±180° (arbitrary), never losing track in closed-loop replay; at ±180°, its average state error is 51–93% lower than the best existing method.
+
+</details>
+
+**ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21677_slides.en.pdf?v=76a387308cdf31a7>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21677_slides.pdf?v=dc670a7e51a5a158>) · [arXiv](<https://arxiv.org/abs/2612.21677>) · Code · [HF](<https://huggingface.co/papers/2612.21677>)
+
+<details>
+<summary>Summary</summary>
+
+ActAlign adds an auxiliary branch used only during training: the VLM's CLS representation is linearly projected and fed into an action decoder \*\*shared\*\* with the diffusion action head, which regresses to reconstruct the ground-truth action trajectory. Without requiring any extra annotations, this pushes the VLM's originally "object-centric" representation toward a representation that "can distinguish actions". On LIBERO-Plus, the average OOD success rate rises from 74.1 to 78.4. The gains are most pronounced for action-related distribution shifts such as the robot's initial state and camera viewpoint. There is no additional overhead at inference time.
+
+</details>
+
+**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17766_slides.en.pdf?v=4924341c8fe6f726>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17766_slides.pdf?v=a8a4b5ccc8ecfba5>) · [arXiv](<https://arxiv.org/abs/2612.17766>) · Code · [HF](<https://huggingface.co/papers/2612.17766>)
+
+<details>
+<summary>Summary</summary>
+
+PACE-GRPO argues that the bottleneck in RL for diffusion robot policies is exploration: denoising is kept deterministic, and a persistent offset is added to the output actions only within short windows. Combined with GRPO updates, it significantly outperforms existing RL methods on three simulation benchmarks and on real robots.
+
+</details>
+
+**Dataset as Policy: Generalizing Dexterity through Agentic Composition**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14378_slides.en.pdf?v=4207e7bd0b94aca9>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.14378_slides.pdf?v=3e98bdd72db6c0f3>) · [arXiv](<https://arxiv.org/abs/2612.14378>) · Code · [HF](<https://huggingface.co/papers/2612.14378>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*DaP splits a 300-hour dexterous-hand teleoperation dataset by "contact changes" into about 210,000 reusable "contact segments" (grasp / manipulate / release), linked into a graph connected by the hand's object-holding state. It then has a coding agent (Claude Opus 5.5) plan paths on the graph, adapt segments to new objects using stereo vision and fingertip tactile sensing, and write on its own the actions that are not in the data. In this way, without training a policy or collecting new demonstrations, it completes tasks on a real robot with unseen objects, unseen lighting, and new long-horizon tasks, with an 80% success rate (versus 18% for code-as-policy without segments and 0% for π0.5 fine-tuned on the same data). Its successful executions can in turn serve as training data to teach a VLA new tasks.\*\*
+
+</details>
+
+**Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.06836_slides.en.pdf?v=350068b91de41666>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.06836_slides.pdf?v=7199dddb84d0b508>) · [arXiv](<https://arxiv.org/abs/2612.06836>) · Code · [HF](<https://huggingface.co/papers/2612.06836>)
+
+<details>
+<summary>Summary</summary>
+
+Φ-WAM builds on UniVLA by adding a latent-space world model that "predicts only control-relevant changes": the VLM first predicts 4 discrete control-relevant transition tokens, from which a frozen forward dynamics model infers the future representation at the end of the action chunk in DINO feature space; then a residual gate, supervised by "student/teacher prediction consistency", merges this prediction into the current observation features according to its reliability. It achieves an average of 98.5% on LIBERO, 55.0% zero-shot on LIBERO-Plus Long (15.1 points higher than UniVLA), and an average of 75.6% on real robots (20 points higher than the strongest baseline, VLA-JEPA).
+
+</details>
+
 ### December 15, 2026
 
 **Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy**  
@@ -27,7 +229,7 @@ Dates refer to the first Hugging Face daily listing. Each paper appears once in 
 </details>
 
 **Direct Text-Driven Humanoid Control as Motion Diffusion**  
-Slides (EN) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.22772_slides.pdf?v=6cc68d77e5c4206d>) · [arXiv](<https://arxiv.org/abs/2612.22772>) · [Code](<https://github.com/neu-3dvi/DIRECT>) · [HF](<https://huggingface.co/papers/2612.22772>)
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.22772_slides.en.pdf?v=7c8bbb8b41276f74>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.22772_slides.pdf?v=6cc68d77e5c4206d>) · [arXiv](<https://arxiv.org/abs/2612.22772>) · [Code](<https://github.com/neu-3dvi/DIRECT>) · [HF](<https://huggingface.co/papers/2612.22772>)
 
 <details>
 <summary>Summary</summary>
@@ -37,7 +239,7 @@ DIRECT combines a "denoising Transformer + closed-loop proprioceptive action hea
 </details>
 
 **ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling**  
-Slides (EN) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.22746_slides.pdf?v=0aa2ebc8d65a74a6>) · [arXiv](<https://arxiv.org/abs/2612.22746>) · [Code](<https://github.com/AFARI-Research/ReWAM>) · [HF](<https://huggingface.co/papers/2612.22746>)
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.22746_slides.en.pdf?v=bd3bc3e94cccf8d4>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.22746_slides.pdf?v=0aa2ebc8d65a74a6>) · [arXiv](<https://arxiv.org/abs/2612.22746>) · [Code](<https://github.com/AFARI-Research/ReWAM>) · [HF](<https://huggingface.co/papers/2612.22746>)
 
 <details>
 <summary>Summary</summary>
@@ -67,7 +269,7 @@ Instead of having a world action model generate pixels, ScaleMore learns an "obj
 </details>
 
 **Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models**  
-Slides (EN) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.20272_slides.pdf?v=abc4ce6b00e29e47>) · [arXiv](<https://arxiv.org/abs/2612.20272>) · [Code](<https://github.com/DanHrmti/TeLAWM>) · [HF](<https://huggingface.co/papers/2612.20272>)
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.20272_slides.en.pdf?v=5ab093e06a280953>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.20272_slides.pdf?v=abc4ce6b00e29e47>) · [arXiv](<https://arxiv.org/abs/2612.20272>) · [Code](<https://github.com/DanHrmti/TeLAWM>) · [HF](<https://huggingface.co/papers/2612.20272>)
 
 <details>
 <summary>Summary</summary>
@@ -87,7 +289,7 @@ The authors train a latent action world model that "spans K steps" (Te-LAWM): us
 </details>
 
 **Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data**  
-Slides (EN) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19892_slides.pdf?v=4c9f32808c1db9ae>) · [arXiv](<https://arxiv.org/abs/2612.19892>) · Code · [HF](<https://huggingface.co/papers/2612.19892>)
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19892_slides.en.pdf?v=224afc3fab9a7949>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.19892_slides.pdf?v=4c9f32808c1db9ae>) · [arXiv](<https://arxiv.org/abs/2612.19892>) · Code · [HF](<https://huggingface.co/papers/2612.19892>)
 
 <details>
 <summary>Summary</summary>
@@ -249,7 +451,7 @@ SuperArt takes as input unordered point clouds of the same articulated object in
 </details>
 
 **JEV-WAM: In-Context Learning from Human Ego Demonstrations**  
-Slides (EN) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09104_slides.pdf?v=8a05df3b7b3641ef>) · [arXiv](<https://arxiv.org/abs/2612.09104>) · [Code](<https://github.com/primorLee/JEV-WAM>) · [HF](<https://huggingface.co/papers/2612.09104>)
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09104_slides.en.pdf?v=3cb1c19b5499b7c5>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.09104_slides.pdf?v=8a05df3b7b3641ef>) · [arXiv](<https://arxiv.org/abs/2612.09104>) · [Code](<https://github.com/primorLee/JEV-WAM>) · [HF](<https://huggingface.co/papers/2612.09104>)
 
 <details>
 <summary>Summary</summary>
@@ -1398,14 +1600,25 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-19 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-20 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
 
 
+**ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.en.pdf?v=d3a2860ced9d4203>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.pdf?v=a0a6b2804d376989>) · [arXiv](<https://arxiv.org/abs/2612.28817>) · Code · [HF](<https://huggingface.co/papers/2612.28817>) · 83 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*ARC-AGI-3D brings ARC-AGI-3-style "discovering the rules while interacting" into 12 physics-based everyday 3D scenes: each of the 48 tasks comes with one standard instruction and one abstract instruction, and the tasks are split into two control tracks, high-level and native. On the high-level track, the best agent system (GPT-6 Astra + VISTA) completes only 45.8% of tasks, versus 88.1% for humans on their first attempt; only 4 of 240 unexpected-event (L4) trials succeeded. The native track has so far only shown, via privileged-state replay, that 48/48 tasks are solvable, and there are no evaluation results yet for any autonomous policy.\*\*
+
+</details>
+
+
 **From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 78 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 79 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1437,6 +1650,17 @@ The authors first used GPT-6 Astra to survey "through what interface a VLM contr
 </details>
 
 
+**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.27404_slides.en.pdf?v=8eb3dec8e6b0cabf>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.27404_slides.pdf?v=4c22bc67ca267cc7>) · [arXiv](<https://arxiv.org/abs/2612.27404>) · Code · [HF](<https://huggingface.co/papers/2612.27404>) · 50 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*COOK-E is a human-robot collaboration benchmark containing 5 long-horizon kitchen tasks. It comes with an adaptive simulated human partner driven by a "VLM + rule-based state engine", and it evaluates three capabilities at once (manipulation, planning, and communication) under conditions that account for inference latency. The evaluation results: frontier embodied agents such as GPT-6 Astra, Gemini 4 Argon, and Claude Opus 5.5/Fable 5.2, as well as VLAs such as π0.5 and MolmoAct 2, all made the "human + robot" team slower and more tired than the human working alone, both in simulation and on real robots. The cause is three kinds of problems compounding: imprecise manipulation, insufficient planning, and overly slow inference. The robot's arm gets in the human's way, and it also makes mistakes that the human has to clean up.\*\*
+
+</details>
+
+
 **AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21728_slides.en.pdf?v=492a86802987e84d>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21728_slides.pdf?v=179f4dda1e31bdce>) · [arXiv](<https://arxiv.org/abs/2612.21728>) · Code · [HF](<https://huggingface.co/papers/2612.21728>) · 48 HF upvotes
 
@@ -1444,6 +1668,17 @@ The authors first used GPT-6 Astra to survey "through what interface a VLM contr
 <summary>Summary</summary>
 
 \*\*When training a world action model (WAM), AuxGeoWAM attaches an additional Geometry DiT that reads the video features and denoises XYZ point maps for the current frame and future frames. The attention is one-directional: the geometry branch can read the video, but the video and actions cannot read the geometry. As a result, the geometry loss shapes the backbone's visual features only through gradients, and at inference time the entire branch is removed, so deployment requires neither depth nor any change to the original inference pipeline. Experimental results: 99.25% on LIBERO, 93.17% on RoboTwin 2.0, 6.35 points higher than Fast-WAM-Joint on LIBERO-Plus, and a 75% success rate on four real-robot pick-and-place tasks, 22.5 points higher than the strongest baseline.\*\*
+
+</details>
+
+
+**PEAR-Go: Learning to Use Robots Efficiently**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29072_slides.en.pdf?v=ca99ecac5472a40a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29072_slides.pdf?v=4e5e4816891291ae>) · [arXiv](<https://arxiv.org/abs/2612.29072>) · Code · [HF](<https://huggingface.co/papers/2612.29072>) · 47 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+PEAR-Go handles separately the two kinds of waste caused by binary success rewards: it uses demonstration trajectories to cut out verifiable "atomic tasks" so that learning signals appear earlier, and it uses a "per-turn thinking budget" that penalizes only thinking beyond the budget, making rollouts shorter. At inference time, it also discards the history of completed subtasks based on gripper actions. As a result, the cost of RL training for using a reasoning model to directly control a robot drops by more than 80% (33k H100 GPU-hours → 3k B200 GPU-hours), reasoning tokens are reduced by about 80%, and the LIBERO success rate even rises from 73.4% to 76.5%.
 
 </details>
 
@@ -1482,7 +1717,7 @@ Echo-RoboWorld fine-tunes the MiniMax H3 video generation model to the robot's h
 
 
 **SuperArt: Articulated Object Decomposition with Consistent Superquadrics**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.en.pdf?v=88290ddb61156fee>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.pdf?v=df73eda8b9d607cb>) · [arXiv](<https://arxiv.org/abs/2612.10413>) · Code · [HF](<https://huggingface.co/papers/2612.10413>) · 30 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.en.pdf?v=88290ddb61156fee>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.10413_slides.pdf?v=df73eda8b9d607cb>) · [arXiv](<https://arxiv.org/abs/2612.10413>) · Code · [HF](<https://huggingface.co/papers/2612.10413>) · 31 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1499,39 +1734,6 @@ SuperArt takes as input unordered point clouds of the same articulated object in
 <summary>Summary</summary>
 
 \*\*CoGrow places a "VLM-written skill tree (planner)" and an "RL-trained low-level policy (controller)" in the same closed loop so that they evolve together. Concretely: it first identifies the bottleneck skill that is blocking the whole task, then trains that skill's controller in a targeted way with PPO, starting from the skill's real entry states; if training stalls and failures persist, it has the VLM decompose the skill into sequential sub-skills (SeqAnd) or conditional branches (Xor). In this way, skill granularity automatically adjusts to the controller's capability. The paper reports improvements of 9.3%, 76.9%, and 21.4% over the strongest baseline on Minecraft, Craftax, and RoboCasa, respectively.\*\*
-
-</details>
-
-
-**LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.18693_slides.en.pdf?v=ae19bf09a962da1e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.18693_slides.pdf?v=747b90ce363dd8d7>) · [arXiv](<https://arxiv.org/abs/2612.18693>) · [Code](<https://github.com/YoungbeomYoo/LiveSpace>) · [HF](<https://huggingface.co/papers/2612.18693>) · 21 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-\*\*LiveSpace does not train any model. As the video streams in, it uses off-the-shelf depth/pose estimation, detection, captioning, and embedding models to update, every second, a spatial memory consisting of "persistent 3D objects + camera trajectory + temporal index". When a question is asked, it follows a three-step "plan -&gt; retrieve -&gt; answer" process, selecting and reading out only the temporal segments and spatial memory needed for that question, and hands them to a frozen Qwen3.5-9B. Within a 12k-token input limit, it is 5.5 points higher than 32-frame uniform sampling on UCS-Bench (41.3 -&gt; 46.8) and 7.9 points higher on OVO-S-Bench (46.00 -&gt; 53.88), producing an answer in about 1 second on average.\*\*
-
-</details>
-
-
-**Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13193_slides.en.pdf?v=f9f82f05e7f77a45>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.13193_slides.pdf?v=a10a72d410b0f3ab>) · [arXiv](<https://arxiv.org/abs/2612.13193>) · [Code](<https://github.com/robota-ai/robota>) · [HF](<https://huggingface.co/papers/2612.13193>) · 18 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-Robota-RSI freezes model weights and has coding agents evolve the robot harness based on execution feedback. Through three stages (pre-training, consolidation, and post-training), it raises Opus 5.5's success rate on RoboDojo from 9.1% to 49.4%, reduces execution cost, and transfers directly to other models and platforms.
-
-</details>
-
-
-**PhysHow: Grounding Procedural Knowledge into Physical Experience**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17324_slides.en.pdf?v=e611d39b03d303f8>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17324_slides.pdf?v=0cc3123cc467ca6c>) · [arXiv](<https://arxiv.org/abs/2612.17324>) · [Code](<https://github.com/PhysHow/PhysHow>) · [HF](<https://huggingface.co/papers/2612.17324>) · 18 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-\*\*PhysHow has coding agents "compile" textual how-to guides such as those from wikiHow into MuJoCo simulation environments (scene distributions, goal predicates, safety constraints, physical transition rules, and closed-loop expert policies), and then automatically validates them with a "physical fail-to-pass" check: the goal must not be satisfied when the robot does not move, and the expert must succeed in every sampled scene. With this pipeline, the authors produced 500 verifiable environments (PhysHow-Studio) without manual inspection, with a physical validity rate above 90%; the experience and expert demonstrations gathered in these environments improve agent policies' performance on unseen tasks and on real robots, and also improve VLA policies.\*\*
 
 </details>
 
@@ -1584,7 +1786,7 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 
 
 **PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 100 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 101 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1605,8 +1807,19 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 </details>
 
 
+**ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.en.pdf?v=d3a2860ced9d4203>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.pdf?v=a0a6b2804d376989>) · [arXiv](<https://arxiv.org/abs/2612.28817>) · Code · [HF](<https://huggingface.co/papers/2612.28817>) · 83 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*ARC-AGI-3D brings ARC-AGI-3-style "discovering the rules while interacting" into 12 physics-based everyday 3D scenes: each of the 48 tasks comes with one standard instruction and one abstract instruction, and the tasks are split into two control tracks, high-level and native. On the high-level track, the best agent system (GPT-6 Astra + VISTA) completes only 45.8% of tasks, versus 88.1% for humans on their first attempt; only 4 of 240 unexpected-event (L4) trials succeeded. The native track has so far only shown, via privileged-state replay, that 48/48 tasks are solvable, and there are no evaluation results yet for any autonomous policy.\*\*
+
+</details>
+
+
 **From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 78 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 79 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1660,21 +1873,10 @@ WorldLeague uses 60 simulated robot tasks to score three classes of systems, VLM
 </details>
 
 
-**Non-penetrating World Models**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.27963_slides.en.pdf?v=ee8b94620140d29e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.27963_slides.pdf?v=19aaad01b7c17c23>) · [arXiv](<https://arxiv.org/abs/2611.27963>) · [Code](<https://github.com/yuhangdai427/NoPeWorld>) · [HF](<https://huggingface.co/papers/2611.27963>) · 64 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-When commanded to run into a wall, most existing interactive video world models simply "pass through the wall". The authors find that a frozen DiT, before it renders the next video segment, already contains in its hidden states information about "whether this action will cause a collision". They therefore attach a prediction head with fewer than 2M parameters to the DiT, which scores 34 candidate motions before generation and replaces dangerous commands with a stop or a wall-sliding motion that best matches the user's intent. Without modifying any of the generator's weights, the average penetration rate across six open-source world models drops from 74% to 16%, and the approach transfers zero-shot to open-domain images, third-person viewpoints, and moving obstacles.
-
-</details>
-
-
 ## Monthly Archive
 
 
-- [December 2026](papers/2026-12.md) — 136 papers
+- [December 2026](papers/2026-12.md) — 156 papers
 
 - [November 2026](papers/2026-11.md) — 155 papers
 
