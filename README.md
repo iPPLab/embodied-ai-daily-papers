@@ -14,6 +14,58 @@ Daily embodied AI papers from Hugging Face, with paper summaries and reading sli
 Dates refer to the first Hugging Face daily listing. Each paper appears once in the monthly archive.
 
 
+### December 23, 2026
+
+**EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37754_slides.en.pdf?v=55e16204b2c8eb2b>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37754_slides.pdf?v=640e61aae2a33749>) · [arXiv](<https://arxiv.org/abs/2612.37754>) · [Code](<https://github.com/KyungWonCho/EgoUniVerse>) · [HF](<https://huggingface.co/papers/2612.37754>)
+
+<details>
+<summary>Summary</summary>
+
+EgoUniVerse "renders" both the head-camera trajectory and full-body pose into 2D maps laid out in the same way as video (raymap + a humanoid-unwrapped canonical body map + first-person body rendering), hands them to an "embodiment tower" copied from a pretrained video DiT for processing, and applies noising on the pose manifold rather than per pixel. This way a single model can do three things: given only the first frame and text, jointly generate video, a metric-scale camera trajectory, and gravity-aligned full-body motion; reconstruct camera and body from video; and synthesize video according to given actions. On NymeriaPlus and Ego-Exo4D, its world-coordinate joint error is roughly half that of the strongest specialized estimator.
+
+</details>
+
+**Mira-Action: Canonical Visual Action Maps for Robotic World Models**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.36781_slides.en.pdf?v=9ec20ec01e1a48ad>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.36781_slides.pdf?v=3988752b370ea5c5>) · [arXiv](<https://arxiv.org/abs/2612.36781>) · Code · [HF](<https://huggingface.co/papers/2612.36781>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*Mira-Action represents robot actions with "Canonical Coordinate Maps" (CCM): each robot pixel stores the normalized 3D coordinates of that surface point under a fixed reference pose. This turns actions into a "video" that is pixel-aligned with the video, appearance-agnostic, and maintains correspondence across time and viewpoints, so it can be placed directly into a pretrained video diffusion model (Wan2.2) as both condition and generation target; the generated CCM can be converted into executable actions with a neural decoder, or used to recover joint angles with a training-free geometric solver (FK + differentiable rendering). The paper outperforms two visual action representations, RGB-mask and pointmap, across four categories of tasks: world modeling, inferring actions from video, policy execution, and cross-embodiment transfer.\*\*
+
+</details>
+
+**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35514_slides.en.pdf?v=5774315b42b86980>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35514_slides.pdf?v=c218f02f756779ba>) · [arXiv](<https://arxiv.org/abs/2612.35514>) · [Code](<https://github.com/amazon-far/SIMON-Agent>) · [HF](<https://huggingface.co/papers/2612.35514>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*SIMON has a coding agent (LLM) "write" 50 Hz humanoid whole-body motion reference trajectories in Python code, which are handed to a pretrained controller capable of world-frame tracking, HERO-S, for execution in physics; the agent compares the "planned trajectory" with the "actually executed trajectory" to identify the causes of failure and revises the code, then distills verified lessons and skills into plain-text context, and the entire process does not update any model weights. In simulation, starting from scratch (no motion priors, no walking policy), it solved 98.4% of 1,856 scenarios. Its skills can also be compiled into LLM-free data generators used to train vision-language planners that can be deployed on real robots; it can also learn by trial directly on a real G1 robot.\*\*
+
+</details>
+
+**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31345_slides.en.pdf?v=2dac6b84528a636c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31345_slides.pdf?v=31b27eae4d03545f>) · [arXiv](<https://arxiv.org/abs/2612.31345>) · [Code](<https://github.com/ruili3/auro-rua>) · [HF](<https://huggingface.co/papers/2612.31345>)
+
+<details>
+<summary>Summary</summary>
+
+AuroRUA trains Qwen3.8-27B into an open-source agent that operates robots by calling tools, relying on two things: first, a toolset whose tools are functionally complementary and mutually substitutable; second, "Reflective Fine-Tuning" (ReF2T). ReF2T has an auditing agent identify the turn in a failed trajectory where the root cause lies, write a reflection, and then restore from the simulator snapshot at that turn to retry, using only successful trajectories for training. The model is trained only in the LIBERO simulation environment with a single Franka arm, yet achieves 80.9% on LIBERO-PRO and 53.8% on ManiSkill3, both surpassing previously trained open-source methods; inference is 5-50 times faster; and it can also transfer zero-shot to real AgileX Piper single-arm and dual-arm platforms.
+
+</details>
+
+**AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.30173_slides.en.pdf?v=9424ff926be4c39e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.30173_slides.pdf?v=0ef1bc40a040ff1e>) · [arXiv](<https://arxiv.org/abs/2612.30173>) · Code · [HF](<https://huggingface.co/papers/2612.30173>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*AstraBrain-Agent is a system that leaves the foundation model untouched and changes only the runtime architecture: using a dual-rate structure of "S1 real-time dialogue/safety + S2 asynchronous role reasoning," together with a bounded event-sourced context, revocable output leases, and stale-decision checks, it lets a robot "stand duty" for long periods (greeting, guiding tours, attracting customers) in venues with constant foot traffic and an ever-changing environment, while being interruptible by people at any moment and handling changed requests at any time without things going wrong.\*\*
+
+</details>
+
 ### December 22, 2026
 
 **Keep Moving, Robot**  
@@ -36,6 +88,16 @@ Dates refer to the first Hugging Face daily listing. Each paper appears once in 
 
 </details>
 
+**Measuring progress in embodied AI for autonomous scientific experimentation**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35038_slides.en.pdf?v=1e77317a4b25b87e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35038_slides.pdf?v=1547158e60a64919>) · [arXiv](<https://arxiv.org/abs/2612.35038>) · [Code](<https://github.com/CSU-JPG/LabAtlas>) · [HF](<https://huggingface.co/papers/2612.35038>)
+
+<details>
+<summary>Summary</summary>
+
+LabAtlas is a physics-simulation-based embodied scientific experimentation benchmark containing 45 experiments across 8 disciplines. Testing 8 frontier coding agents on it, the authors find that even the strongest, GPT-6.3 Astra, fully completes only 57.8% of the experiments; more importantly, there is an "execution-evidence gap": a robot performing all the operations correctly does not mean it has obtained valid observations capable of answering the scientific question.
+
+</details>
+
 **CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34071_slides.en.pdf?v=f3589b50d0828ec8>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34071_slides.pdf?v=d474a95a83ddac53>) · [arXiv](<https://arxiv.org/abs/2612.34071>) · [Code](<https://github.com/cyw-3d/CoSiT>) · [HF](<https://huggingface.co/papers/2612.34071>)
 
@@ -46,6 +108,26 @@ CoSiT handles "physical correctness" and "looking realistic" separately: a VLM w
 
 </details>
 
+**Experience Prompting: In-context Adaptation to Object Physics in Video Models**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34022_slides.en.pdf?v=ce8130cc6e3ca7a7>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34022_slides.pdf?v=e5a6cdf626a4170a>) · [arXiv](<https://arxiv.org/abs/2612.34022>) · [Code](<https://github.com/eliahuhorwitz/Academic-project-page-template>) · [HF](<https://huggingface.co/papers/2612.34022>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*This paper proposes a new task, "in-context physics adaptation," and the Experience Prompting method: one or two raw reference videos of "how an object was previously struck, squeezed, or dropped" are fed, via a ControlNet with dual V-JEPA 2 + VAE encoding and then through supervised cross-attention, into a frozen Wan2.2-5B. Trained only on synthetic data, the model can predict whether the same object will bounce back, deform, or shatter across real scenes, different actions, and different actors (human hands, feet, tools, robots). On a small-scale human-evaluation benchmark, single-reference accuracy is 96.7% and multi-reference accuracy is 82.5%. When it is used as a world model for robot "bridge-building/stacking" planning, video plan accuracy is above 90% in all cases.\*\*
+
+</details>
+
+**Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.33998_slides.en.pdf?v=7d85ba0e34693c40>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.33998_slides.pdf?v=acbf5eab045bf334>) · [arXiv](<https://arxiv.org/abs/2612.33998>) · [Code](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [HF](<https://huggingface.co/papers/2612.33998>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*This survey treats the "runtime system" layer surrounding foundation models (i.e., the embodied agent harness) as an independent object of study. It uses the closed loop of "context construction -&gt; capability scheduling -&gt; state update" to connect System 2 (reasoning), System 1 (skills), and System 0 (real-time control), and organizes the design space through three gaps: action grounding, sustained interaction, and experience transformation. The core argument is that for robots to move from lab demos to long-term reliable deployment, the bottleneck lies at the system level, requiring models and harnesses to evolve together.\*\*
+
+</details>
+
 **Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.33569_slides.en.pdf?v=7057ec249ce85a65>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.33569_slides.pdf?v=d571b019c6691076>) · [arXiv](<https://arxiv.org/abs/2612.33569>) · [Code](<https://github.com/YS-IMTech/EmbodiedStudio>) · [HF](<https://huggingface.co/papers/2612.33569>)
 
@@ -53,6 +135,16 @@ CoSiT handles "physical correctness" and "looking realistic" separately: a VLM w
 <summary>Summary</summary>
 
 The paper proposes \*\*Embodied Studio\*\*: a user describes a task with text, reference images, and grading rules; based on this, a coding agent writes the scene, physical mechanisms, robot control, and deterministic scoring code itself in Blender and Isaac Sim, which are then repeatedly vetted by two independent reviewers for appearance and task quality, and finally an editable task package is exported. The authors used it to build \*\*RoboCha-40\*\*, a set of 40 tasks, to test how well multimodal large models perform when used directly as "robot-use agents" (RUAs). The results show that the strongest model, GPT-6.3 Astra, achieves an overall success rate of only 55%; on collaborative tasks, no model exceeds 30%; and VLA/WAM models such as π0.5 failed to complete a single task.
+
+</details>
+
+**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.en.pdf?v=8983ca22b403d941>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.pdf?v=aa49e9b66ce6e78a>) · [arXiv](<https://arxiv.org/abs/2612.31362>) · [Code](<https://github.com/spatial-agi/awesome-spatial-intelligence>) · [HF](<https://huggingface.co/papers/2612.31362>)
+
+<details>
+<summary>Summary</summary>
+
+This is a "handbook of spatial intelligence" co-written by about 40 authors from institutions including Oxford, NUS, NTU, Imperial, Stanford, MIT, and Microsoft. It places SLAM, 3D vision, neural rendering, spatial language, GIS, robotics, and cognitive science within a single "representation-centric" framework: the system maintains a world-centric spatial representation R; perception writes into it, reasoning and prediction operate on it, action reads from it, and an update function Ψ keeps it correct over time. The core judgment is that current systems are already quite strong at perception or action at a single moment; what truly remains unsolved is \*\*maintaining, over long periods and amid movement, occlusion, and environmental change, a world state that is consistent, correctable, and usable for action\*\*.
 
 </details>
 
@@ -1075,7 +1167,7 @@ The authors built a manipulation-oriented VLM capability benchmark (VLM-VLA-Benc
 </details>
 
 **PAT: A Local Physical Agent That Teaches Its Own VLA**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.04896_slides.en.pdf?v=64a085928bc63435>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.04896_slides.pdf?v=44be81fdb6ba1cde>) · [arXiv](<https://arxiv.org/abs/2612.04896>) · Code · [HF](<https://huggingface.co/papers/2612.04896>)
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.04896_slides.en.pdf?v=64a085928bc63435>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.04896_slides.pdf?v=44be81fdb6ba1cde>) · [arXiv](<https://arxiv.org/abs/2612.04896>) · [Code](<https://github.com/LukeLIN-web/PAT>) · [HF](<https://huggingface.co/papers/2612.04896>)
 
 <details>
 <summary>Summary</summary>
@@ -1734,7 +1826,7 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-22 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-23 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
@@ -1747,6 +1839,17 @@ Snapshot: 2026-12-22 (Asia/Shanghai). Ranked by current cumulative Hugging Face 
 <summary>Summary</summary>
 
 \*\*ARC-AGI-3D brings ARC-AGI-3-style "discovering the rules while interacting" into 12 physics-based everyday 3D scenes: each of the 48 tasks comes with one standard instruction and one abstract instruction, and the tasks are split into two control tracks, high-level and native. On the high-level track, the best agent system (GPT-6 Astra + VISTA) completes only 45.8% of tasks, versus 88.1% for humans on their first attempt; only 4 of 240 unexpected-event (L4) trials succeeded. The native track has so far only shown, via privileged-state replay, that 48/48 tasks are solvable, and there are no evaluation results yet for any autonomous policy.\*\*
+
+</details>
+
+
+**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35514_slides.en.pdf?v=5774315b42b86980>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35514_slides.pdf?v=c218f02f756779ba>) · [arXiv](<https://arxiv.org/abs/2612.35514>) · [Code](<https://github.com/amazon-far/SIMON-Agent>) · [HF](<https://huggingface.co/papers/2612.35514>) · 69 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*SIMON has a coding agent (LLM) "write" 50 Hz humanoid whole-body motion reference trajectories in Python code, which are handed to a pretrained controller capable of world-frame tracking, HERO-S, for execution in physics; the agent compares the "planned trajectory" with the "actually executed trajectory" to identify the causes of failure and revises the code, then distills verified lessons and skills into plain-text context, and the entire process does not update any model weights. In simulation, starting from scratch (no motion priors, no walking policy), it solved 98.4% of 1,856 scenarios. Its skills can also be compiled into LLM-free data generators used to train vision-language planners that can be deployed on real robots; it can also learn by trial directly on a real G1 robot.\*\*
 
 </details>
 
@@ -1773,8 +1876,41 @@ PEAR-Go handles separately the two kinds of waste caused by binary success rewar
 </details>
 
 
+**Keep Moving, Robot**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35234_slides.en.pdf?v=d2a591c7be4da002>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35234_slides.pdf?v=6ca04f1fe4645ffb>) · [arXiv](<https://arxiv.org/abs/2612.35234>) · [Code](<https://github.com/SuhZhang/AsyncRUA>) · [HF](<https://huggingface.co/papers/2612.35234>) · 43 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*AsyncRUA lets a VLM robot agent that "outputs only one end-effector (EEF) command per inference" predict the next command while the robot is still executing the current action (speculative prediction). When the robot reaches the next observation, it immediately executes this predicted command, while the VLM uses the new observation to treat the prediction as a speculative decoding draft for fast verification and correction (command correction); when the directions of two adjacent action segments are close, the controller also switches targets early and blends them mid-motion (motion blending). The entire method requires no training. On LIBERO / LIBERO-Plus / LIBERO-PRO, the average episode time is reduced to 1/1.45, 1/1.36, and 1/1.28 of the original (i.e., speedups of 1.45×/1.36×/1.28×), with success rates essentially unchanged.\*\*
+
+</details>
+
+
+**CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34071_slides.en.pdf?v=f3589b50d0828ec8>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34071_slides.pdf?v=d474a95a83ddac53>) · [arXiv](<https://arxiv.org/abs/2612.34071>) · [Code](<https://github.com/cyw-3d/CoSiT>) · [HF](<https://huggingface.co/papers/2612.34071>) · 39 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+CoSiT handles "physical correctness" and "looking realistic" separately: a VLM writes code to build a physical scene with only simplified geometry, a physics engine computes the outcomes of interactions, and then a video diffusion renderer conditioned on a "physical proxy video" renders those outcomes into photorealistic multi-view imagery. A VLM agent first repeatedly tries and fails in this simulation, recording which approaches work, and then carries this trial-and-error record as context onto the real robot. As a result, across four real-robot tasks, the total number of action segments is reduced by 62.0% and the total execution time is reduced by 39.7%.
+
+</details>
+
+
+**AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.30173_slides.en.pdf?v=9424ff926be4c39e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.30173_slides.pdf?v=0ef1bc40a040ff1e>) · [arXiv](<https://arxiv.org/abs/2612.30173>) · Code · [HF](<https://huggingface.co/papers/2612.30173>) · 36 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*AstraBrain-Agent is a system that leaves the foundation model untouched and changes only the runtime architecture: using a dual-rate structure of "S1 real-time dialogue/safety + S2 asynchronous role reasoning," together with a bounded event-sourced context, revocable output leases, and stale-decision checks, it lets a robot "stand duty" for long periods (greeting, guiding tours, attracting customers) in venues with constant foot traffic and an ever-changing environment, while being interruptible by people at any moment and handling changed requests at any time without things going wrong.\*\*
+
+</details>
+
+
 **SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29342_slides.en.pdf?v=085e1b5f37821110>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29342_slides.pdf?v=5ad15ab6955268f3>) · [arXiv](<https://arxiv.org/abs/2612.29342>) · [Code](<https://github.com/DAGroup-PKU/SwiftWAM>) · [HF](<https://huggingface.co/papers/2612.29342>) · 31 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29342_slides.en.pdf?v=085e1b5f37821110>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29342_slides.pdf?v=5ad15ab6955268f3>) · [arXiv](<https://arxiv.org/abs/2612.29342>) · [Code](<https://github.com/DAGroup-PKU/SwiftWAM>) · [HF](<https://huggingface.co/papers/2612.29342>) · 35 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1784,13 +1920,24 @@ SwiftWAM trains a "world-action model" of under 0.5B parameters from scratch in 
 </details>
 
 
-**CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34071_slides.en.pdf?v=f3589b50d0828ec8>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34071_slides.pdf?v=d474a95a83ddac53>) · [arXiv](<https://arxiv.org/abs/2612.34071>) · [Code](<https://github.com/cyw-3d/CoSiT>) · [HF](<https://huggingface.co/papers/2612.34071>) · 31 HF upvotes
+**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.en.pdf?v=8983ca22b403d941>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.pdf?v=aa49e9b66ce6e78a>) · [arXiv](<https://arxiv.org/abs/2612.31362>) · [Code](<https://github.com/spatial-agi/awesome-spatial-intelligence>) · [HF](<https://huggingface.co/papers/2612.31362>) · 35 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
-CoSiT handles "physical correctness" and "looking realistic" separately: a VLM writes code to build a physical scene with only simplified geometry, a physics engine computes the outcomes of interactions, and then a video diffusion renderer conditioned on a "physical proxy video" renders those outcomes into photorealistic multi-view imagery. A VLM agent first repeatedly tries and fails in this simulation, recording which approaches work, and then carries this trial-and-error record as context onto the real robot. As a result, across four real-robot tasks, the total number of action segments is reduced by 62.0% and the total execution time is reduced by 39.7%.
+This is a "handbook of spatial intelligence" co-written by about 40 authors from institutions including Oxford, NUS, NTU, Imperial, Stanford, MIT, and Microsoft. It places SLAM, 3D vision, neural rendering, spatial language, GIS, robotics, and cognitive science within a single "representation-centric" framework: the system maintains a world-centric spatial representation R; perception writes into it, reasoning and prediction operate on it, action reads from it, and an update function Ψ keeps it correct over time. The core judgment is that current systems are already quite strong at perception or action at a single moment; what truly remains unsolved is \*\*maintaining, over long periods and amid movement, occlusion, and environmental change, a world state that is consistent, correctable, and usable for action\*\*.
+
+</details>
+
+
+**Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.33998_slides.en.pdf?v=7d85ba0e34693c40>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.33998_slides.pdf?v=acbf5eab045bf334>) · [arXiv](<https://arxiv.org/abs/2612.33998>) · [Code](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [HF](<https://huggingface.co/papers/2612.33998>) · 24 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*This survey treats the "runtime system" layer surrounding foundation models (i.e., the embodied agent harness) as an independent object of study. It uses the closed loop of "context construction -&gt; capability scheduling -&gt; state update" to connect System 2 (reasoning), System 1 (skills), and System 0 (real-time control), and organizes the design space through three gaps: action grounding, sustained interaction, and experience transformation. The core argument is that for robots to move from lab demos to long-term reliable deployment, the bottleneck lies at the system level, requiring models and harnesses to evolve together.\*\*
 
 </details>
 
@@ -1817,66 +1964,11 @@ RoboForcing unifies human and robot actions using 2D keypoint heatmaps plus came
 </details>
 
 
-**SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.26210_slides.en.pdf?v=11f1749108e3b93c>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.26210_slides.pdf?v=673fba592e22a835>) · [arXiv](<https://arxiv.org/abs/2612.26210>) · [Code](<https://github.com/Visionary-Laboratory/SceneCompiler>) · [HF](<https://huggingface.co/papers/2612.26210>) · 21 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-\*\*SceneCompiler no longer feeds an entire long video to the VLM. Based on the question, it selects a small number of keyframes and "compiles", only for the objects the question involves, a 3D scene made of simple geometric primitives that can be executed in Blender. It then renders a single image from the viewpoint that best shows the relationships among the targets and hands it to the VLM to answer. On the long-video subsets of ReVSI and MMSI-Video-Bench, it is more accurate than direct video QA across all three backbones (GPT, Gemini, and Qwen), with a weighted token cost of only about 1/4 to 2/3 of the highest-scoring direct QA setting. Its accuracy is on par with the strongest agent method, SpatialClaw, while using only about 1/25 of that method's tokens.\*\*
-
-</details>
-
-
-**Native-RUA: Learning to Use Robots Beyond Action Policies**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28879_slides.en.pdf?v=956b9c000cebe03f>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28879_slides.pdf?v=1fe0c1e85a22562f>) · [arXiv](<https://arxiv.org/abs/2612.28879>) · [Code](<https://github.com/WZDTHU/NativeRUA>) · [HF](<https://huggingface.co/papers/2612.28879>) · 21 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-Native-RUA post-trains an open-source 9B VLM into a robot-use agent: the model only points on RGB images and writes object-anchored Python subgoal code, with 3D computed from calibrated geometry, and it reasons again when contact events occur. Requiring no depth and no external modules, it outperforms mainstream action policies on RoboDojo, RoboTwin, and LIBERO.
-
-</details>
-
-
-**ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21677_slides.en.pdf?v=76a387308cdf31a7>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.21677_slides.pdf?v=dc670a7e51a5a158>) · [arXiv](<https://arxiv.org/abs/2612.21677>) · [Code](<https://github.com/Lydia-yang/ActAlign>) · [HF](<https://huggingface.co/papers/2612.21677>) · 20 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-ActAlign adds an auxiliary branch used only during training: the VLM's CLS representation is linearly projected and fed into an action decoder \*\*shared\*\* with the diffusion action head, which regresses to reconstruct the ground-truth action trajectory. Without requiring any extra annotations, this pushes the VLM's originally "object-centric" representation toward a representation that "can distinguish actions". On LIBERO-Plus, the average OOD success rate rises from 74.1 to 78.4. The gains are most pronounced for action-related distribution shifts such as the robot's initial state and camera viewpoint. There is no additional overhead at inference time.
-
-</details>
-
-
-**EMCoP: Efficient Multi-Task Cooperative Perception**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29142_slides.en.pdf?v=74f8d91f49bd4fef>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.29142_slides.pdf?v=823aa2870012eaa1>) · [arXiv](<https://arxiv.org/abs/2612.29142>) · [Code](<https://github.com/UCR-Vision-and-Learning-Group/EMCoP>) · [HF](<https://huggingface.co/papers/2612.29142>) · 17 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-EMCoP trains only a single reinforcement learning policy that, using "how good the ego trajectory produced by a frozen planner is" as its criterion, decides in a unified way how much of each of three kinds of features (detection, segmentation, and motion prediction) to send between vehicles, and which groups to send. It further saves bandwidth with a "skip retransmission while the cache is still fresh" rule fitted from offline paired trials. On V2X-Sim, using only 26.61% of the bytes of full broadcast, it retains 92.44% of the ADE improvement that full sharing achieves over single-vehicle perception.
-
-</details>
-
-
-**Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.26425_slides.en.pdf?v=c282cc2b9f0676f8>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.26425_slides.pdf?v=29665a88a6d92dd2>) · [arXiv](<https://arxiv.org/abs/2612.26425>) · Code · [HF](<https://huggingface.co/papers/2612.26425>) · 14 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-The authors designed the TwinTrial protocol: each world-model-imagined rollout is paired with a real trial, starting from the same initial frame and scored by the same judge calibrated on real videos. They found that although action-conditioned world models can rank policies correctly (τ=1), about half of the individual verdicts are wrong, and almost all of these are "clean false failures": the real robot succeeded, but the task was not completed in the generated video. This is exactly the opposite of the previous claim that "world models are overly optimistic". Single-rollout trust signals also fail to catch these errors.
-
-</details>
-
-
 ### Last 30 Days
 
 
 **Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.en.pdf?v=4a00de0ee349d7ef>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.pdf?v=78c2fa9663041e57>) · [arXiv](<https://arxiv.org/abs/2611.29897>) · [Code](<https://github.com/AIGeeksGroup/MotionMamba2.0>) · [HF](<https://huggingface.co/papers/2611.29897>) · 235 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.en.pdf?v=4a00de0ee349d7ef>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.29897_slides.pdf?v=78c2fa9663041e57>) · [arXiv](<https://arxiv.org/abs/2611.29897>) · [Code](<https://github.com/AIGeeksGroup/MotionMamba2.0>) · [HF](<https://huggingface.co/papers/2611.29897>) · 236 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1887,7 +1979,7 @@ The authors designed the TwinTrial protocol: each world-model-imagined rollout i
 
 
 **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 122 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 123 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1898,7 +1990,7 @@ SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows i
 
 
 **EponaX: Recipes for Training and Deploying World-Action Models in the Real World**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.35081_slides.en.pdf?v=d49e2991645935be>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.35081_slides.pdf?v=dc71625835c8cd3f>) · [arXiv](<https://arxiv.org/abs/2611.35081>) · [Code](<https://github.com/GarlicBa/EponaX>) · [HF](<https://huggingface.co/papers/2611.35081>) · 118 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.35081_slides.en.pdf?v=d49e2991645935be>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.35081_slides.pdf?v=dc71625835c8cd3f>) · [arXiv](<https://arxiv.org/abs/2611.35081>) · [Code](<https://github.com/GarlicBa/EponaX>) · [HF](<https://huggingface.co/papers/2611.35081>) · 119 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1920,7 +2012,7 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 
 
 **PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 101 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 102 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -1953,7 +2045,7 @@ The authors have frontier multimodal large models such as GPT-6-Astra act direct
 
 
 **From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 79 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.en.pdf?v=45bcfaa7a4af72d2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17072_slides.pdf?v=36d4c077ea029f75>) · [arXiv](<https://arxiv.org/abs/2612.17072>) · Code · [HF](<https://huggingface.co/papers/2612.17072>) · 80 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -2010,7 +2102,7 @@ The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving l
 ## Monthly Archive
 
 
-- [December 2026](papers/2026-12.md) — 169 papers
+- [December 2026](papers/2026-12.md) — 178 papers
 
 - [November 2026](papers/2026-11.md) — 155 papers
 
