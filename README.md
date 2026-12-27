@@ -96,6 +96,16 @@ DreamTamer finds that changing the seed of an action-conditioned world model cha
 
 </details>
 
+**SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.30876_slides.en.pdf?v=c98442928f50fa9f>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.30876_slides.pdf?v=54fab5ecc3df4396>) · [arXiv](<https://arxiv.org/abs/2612.30876>) · [Code](<https://github.com/HVision-NKU/SpaceNeXt>) · [HF](<https://huggingface.co/papers/2612.30876>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*SpaceNeXt has the VLM do only one thing: find the objects mentioned in the question within the video, and give the frames in which they appear and where their bounding boxes are. It then uses frozen SAM 3.1 and DA3 to lift these objects into a single shared metric 3D space, and uses fixed geometric functions to compute answers such as distance, size, and direction. This design structurally guarantees that "the answer is consistent with the geometry". The 4B model, trained on only 17K grounding/counting samples, scores 76.5 on ReVSI, 18.2 higher than the strongest open-source baseline.\*\*
+
+</details>
+
 ### December 24, 2026
 
 **The Geometry of Action-Induced Change in World Models**  
@@ -2010,25 +2020,14 @@ RoboRecast first has an LLM agent extract from real demonstrations (human or rob
 ## Popular Papers
 
 
-Snapshot: 2026-12-26 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2026-12-27 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
 
 
-**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.en.pdf?v=8983ca22b403d941>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.pdf?v=aa49e9b66ce6e78a>) · [arXiv](<https://arxiv.org/abs/2612.31362>) · [Code](<https://github.com/spatial-agi/awesome-spatial-intelligence>) · [HF](<https://huggingface.co/papers/2612.31362>) · 157 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-This is a "handbook of spatial intelligence" co-written by about 40 authors from institutions including Oxford, NUS, NTU, Imperial, Stanford, MIT, and Microsoft. It places SLAM, 3D vision, neural rendering, spatial language, GIS, robotics, and cognitive science within a single "representation-centric" framework: the system maintains a world-centric spatial representation R; perception writes into it, reasoning and prediction operate on it, action reads from it, and an update function Ψ keeps it correct over time. The core judgment is that current systems are already quite strong at perception or action at a single moment; what truly remains unsolved is \*\*maintaining, over long periods and amid movement, occlusion, and environmental change, a world state that is consistent, correctable, and usable for action\*\*.
-
-</details>
-
-
 **Parallelizing Flows for One-Pass Action Generation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.en.pdf?v=7e5bc202a5cdf607>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.pdf?v=96f02bff9e5261fb>) · [arXiv](<https://arxiv.org/abs/2612.37079>) · [Code](<https://github.com/ky-ji/OneFlow>) · [HF](<https://huggingface.co/papers/2612.37079>) · 94 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.en.pdf?v=7e5bc202a5cdf607>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.pdf?v=96f02bff9e5261fb>) · [arXiv](<https://arxiv.org/abs/2612.37079>) · [Code](<https://github.com/ky-ji/OneFlow>) · [HF](<https://huggingface.co/papers/2612.37079>) · 91 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -2060,6 +2059,17 @@ This is a "handbook of spatial intelligence" co-written by about 40 authors from
 </details>
 
 
+**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.en.pdf?v=8983ca22b403d941>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.pdf?v=aa49e9b66ce6e78a>) · [arXiv](<https://arxiv.org/abs/2612.31362>) · [Code](<https://github.com/spatial-agi/awesome-spatial-intelligence>) · [HF](<https://huggingface.co/papers/2612.31362>) · 43 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+This is a "handbook of spatial intelligence" co-written by about 40 authors from institutions including Oxford, NUS, NTU, Imperial, Stanford, MIT, and Microsoft. It places SLAM, 3D vision, neural rendering, spatial language, GIS, robotics, and cognitive science within a single "representation-centric" framework: the system maintains a world-centric spatial representation R; perception writes into it, reasoning and prediction operate on it, action reads from it, and an update function Ψ keeps it correct over time. The core judgment is that current systems are already quite strong at perception or action at a single moment; what truly remains unsolved is \*\*maintaining, over long periods and amid movement, occlusion, and environmental change, a world state that is consistent, correctable, and usable for action\*\*.
+
+</details>
+
+
 **EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34004_slides.en.pdf?v=56e378232bc56a96>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.34004_slides.pdf?v=4953f742ca8545fa>) · [arXiv](<https://arxiv.org/abs/2612.34004>) · [Code](<https://github.com/meituan-longcat/EmbodiGrade>) · [HF](<https://huggingface.co/papers/2612.34004>) · 39 HF upvotes
 
@@ -2083,7 +2093,7 @@ CoSiT handles "physical correctness" and "looking realistic" separately: a VLM w
 
 
 **Keep Moving, Robot**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35234_slides.en.pdf?v=d2a591c7be4da002>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35234_slides.pdf?v=6ca04f1fe4645ffb>) · [arXiv](<https://arxiv.org/abs/2612.35234>) · [Code](<https://github.com/SuhZhang/AsyncRUA>) · [HF](<https://huggingface.co/papers/2612.35234>) · 39 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35234_slides.en.pdf?v=d2a591c7be4da002>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.35234_slides.pdf?v=6ca04f1fe4645ffb>) · [arXiv](<https://arxiv.org/abs/2612.35234>) · [Code](<https://github.com/SuhZhang/AsyncRUA>) · [HF](<https://huggingface.co/papers/2612.35234>) · 38 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -2105,7 +2115,7 @@ SwiftWAM trains a "world-action model" of under 0.5B parameters from scratch in 
 
 
 **Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37032_slides.en.pdf?v=566b73b5b6119545>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37032_slides.pdf?v=34c567f9e503bccd>) · [arXiv](<https://arxiv.org/abs/2612.37032>) · [Code](<https://github.com/ant-research/Touch-AoE>) · [HF](<https://huggingface.co/papers/2612.37032>) · 33 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37032_slides.en.pdf?v=566b73b5b6119545>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37032_slides.pdf?v=34c567f9e503bccd>) · [arXiv](<https://arxiv.org/abs/2612.37032>) · [Code](<https://github.com/ant-research/Touch-AoE>) · [HF](<https://huggingface.co/papers/2612.37032>) · 34 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -2151,17 +2161,6 @@ Native-RUA post-trains an open-source 9B VLM into a robot-use agent: the model o
 ### Last 30 Days
 
 
-**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.en.pdf?v=8983ca22b403d941>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.31362_slides.pdf?v=aa49e9b66ce6e78a>) · [arXiv](<https://arxiv.org/abs/2612.31362>) · [Code](<https://github.com/spatial-agi/awesome-spatial-intelligence>) · [HF](<https://huggingface.co/papers/2612.31362>) · 157 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-This is a "handbook of spatial intelligence" co-written by about 40 authors from institutions including Oxford, NUS, NTU, Imperial, Stanford, MIT, and Microsoft. It places SLAM, 3D vision, neural rendering, spatial language, GIS, robotics, and cognitive science within a single "representation-centric" framework: the system maintains a world-centric spatial representation R; perception writes into it, reasoning and prediction operate on it, action reads from it, and an update function Ψ keeps it correct over time. The core judgment is that current systems are already quite strong at perception or action at a single moment; what truly remains unsolved is \*\*maintaining, over long periods and amid movement, occlusion, and environmental change, a world state that is consistent, correctable, and usable for action\*\*.
-
-</details>
-
-
 **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.en.pdf?v=5ec2750f9f3ea7d1>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.11222_slides.pdf?v=833b8c2013c4cddf>) · [arXiv](<https://arxiv.org/abs/2612.11222>) · [Code](<https://github.com/naver-ai/seoul-drive-model>) · [HF](<https://huggingface.co/papers/2612.11222>) · 123 HF upvotes
 
@@ -2196,7 +2195,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **Parallelizing Flows for One-Pass Action Generation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.en.pdf?v=7e5bc202a5cdf607>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.pdf?v=96f02bff9e5261fb>) · [arXiv](<https://arxiv.org/abs/2612.37079>) · [Code](<https://github.com/ky-ji/OneFlow>) · [HF](<https://huggingface.co/papers/2612.37079>) · 94 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.en.pdf?v=7e5bc202a5cdf607>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.pdf?v=96f02bff9e5261fb>) · [arXiv](<https://arxiv.org/abs/2612.37079>) · [Code](<https://github.com/ky-ji/OneFlow>) · [HF](<https://huggingface.co/papers/2612.37079>) · 91 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -2207,7 +2206,7 @@ EponaX takes high-definition front-view, compressed surround-view, and language-
 
 
 **EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.en.pdf?v=8d1bb9498713a9ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.pdf?v=35f5b25c5c778227>) · [arXiv](<https://arxiv.org/abs/2611.36464>) · [Code](<https://github.com/NJU-LINK/EmbodiedExploreGym>) · [HF](<https://huggingface.co/papers/2611.36464>) · 89 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.en.pdf?v=8d1bb9498713a9ac>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2611.36464_slides.pdf?v=35f5b25c5c778227>) · [arXiv](<https://arxiv.org/abs/2611.36464>) · [Code](<https://github.com/NJU-LINK/EmbodiedExploreGym>) · [HF](<https://huggingface.co/papers/2611.36464>) · 90 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -2251,7 +2250,7 @@ The paper proposes LoEI, a six-level framework (L0 scripted -&gt; L5 improving l
 
 
 **ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.en.pdf?v=d3a2860ced9d4203>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.pdf?v=a0a6b2804d376989>) · [arXiv](<https://arxiv.org/abs/2612.28817>) · [Code](<https://github.com/Tulirous/ARC-AGI-3D>) · [HF](<https://huggingface.co/papers/2612.28817>) · 70 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.en.pdf?v=d3a2860ced9d4203>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.28817_slides.pdf?v=a0a6b2804d376989>) · [arXiv](<https://arxiv.org/abs/2612.28817>) · [Code](<https://github.com/Tulirous/ARC-AGI-3D>) · [HF](<https://huggingface.co/papers/2612.28817>) · 69 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -2283,10 +2282,21 @@ The authors first used GPT-6 Astra to survey "through what interface a VLM contr
 </details>
 
 
+**LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.en.pdf?v=4cb710b2e259f495>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-11/pdfs/2611.37375_slides.pdf?v=c541fc233e680422>) · [arXiv](<https://arxiv.org/abs/2611.37375>) · [Code](<https://github.com/LightDecision/lightdecision-1>) · [HF](<https://huggingface.co/papers/2611.37375>) · 55 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*LightDecision-1 adds a "decision head" on top of a Qwen3.5 multimodal backbone: the image and question are encoded only once, each natural-language option follows its own parallel branch after the shared prefix, and the options are then compared against each other through two layers of set attention without positional encoding, so a single forward pass outputs a probability distribution over all options, and changing the order of the options does not change the result. Training has two steps: first SFT, then RLCD, the latter being a binary-feedback reinforcement learning method based on strictly proper scoring rules with unbiased gradient estimates, used to calibrate the probabilities. The 27B version surpasses existing decision models and GPT-5.5 (with reasoning turned off) on interactive tasks such as GameWorld and EmbodiedBench, with sub-second latency.\*\*
+
+</details>
+
+
 ## Monthly Archive
 
 
-- [December 2026](papers/2026-12.md) — 196 papers
+- [December 2026](papers/2026-12.md) — 197 papers
 
 - [November 2026](papers/2026-11.md) — 155 papers
 
