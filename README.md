@@ -26,6 +26,16 @@ DreamOne lets a unified world-action model (unified WAM) "dream" on its own for 
 
 </details>
 
+**It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.51119_slides.en.pdf?v=cc1b8d142423d44d>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.51119_slides.pdf?v=2fff8b98b124b125>) · [arXiv](<https://arxiv.org/abs/2612.51119>) · [Code](<https://github.com/wozengyi/RoboITT>) · [HF](<https://huggingface.co/papers/2612.51119>)
+
+<details>
+<summary>Summary</summary>
+
+RoboITT replays each failure recording of a VLA policy and takes over at two moments: before the error occurs (proactive, teaching "prevention") and right as the error appears (reactive, teaching "recovery"). The takeover agent is a frozen policy or a state-aware program in simulation, and a frozen policy or a human on the real robot. During training, the replayed prefix and local defects are masked out so that only the valid correction segments are supervised, and the model is then iteratively fine-tuned together with the original demonstrations and historical corrections. After two rounds, π0.5 on the 50 tasks of RoboTwin 2.0 rises from 70.68%/43.74% (Clean/Random) to 83.28%/57.14%, and the average success rate on 5 real-robot tasks rises from 14% to 84%.
+
+</details>
+
 **Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.47935_slides.en.pdf?v=61df2c2135618fbd>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.47935_slides.pdf?v=2f777cd83924fa77>) · [arXiv](<https://arxiv.org/abs/2612.47935>) · Code · [HF](<https://huggingface.co/papers/2612.47935>)
 
@@ -36,18 +46,28 @@ Reflex-RUA has a frontier VLM handle only planning, while routine manipulation i
 
 </details>
 
+**Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.36489_slides.en.pdf?v=b9a68109d21b7666>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.36489_slides.pdf?v=6a0eeb4e3c183b8b>) · [arXiv](<https://arxiv.org/abs/2612.36489>) · Code · [HF](<https://huggingface.co/papers/2612.36489>)
+
+<details>
+<summary>Summary</summary>
+
+\*\*Many demonstrations labeled "successful" in datasets only succeeded by luck: they fail if the object is slightly heavier or the friction changes slightly. Before training a policy, the authors replay each demonstration in closed loop under randomized mass × friction conditions and compute a physical robustness score S to give the data a "health check"; they then use the "human-source lineage" of MimicGen-style generators to choose, for each flagged demonstration, whether to "reuse the original source" or "switch the source", regenerate it in place, and re-check it. On Square–IIWA, this pipeline raises the success rate of the BC policy under physical perturbations from 58.0% to 80.3%.\*\*
+
+</details>
+
 
 ## Popular Papers
 
 
-Snapshot: 2027-01-01 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
+Snapshot: 2027-01-02 (Asia/Shanghai). Ranked by current cumulative Hugging Face upvotes; updated with the daily publication.
 
 
 ### Last 7 Days
 
 
 **WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.47164_slides.en.pdf?v=29f950025371b756>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.47164_slides.pdf?v=6abf9df39d569809>) · [arXiv](<https://arxiv.org/abs/2612.47164>) · [Code](<https://github.com/worv-ai/WoRV-0>) · [HF](<https://huggingface.co/papers/2612.47164>) · 109 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.47164_slides.en.pdf?v=29f950025371b756>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.47164_slides.pdf?v=6abf9df39d569809>) · [arXiv](<https://arxiv.org/abs/2612.47164>) · [Code](<https://github.com/worv-ai/WoRV-0>) · [HF](<https://huggingface.co/papers/2612.47164>) · 120 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -58,12 +78,23 @@ WoRV-0 uses memory, reasoning, and action data recorded step by step by simulate
 
 
 **One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.41456_slides.en.pdf?v=59c097b1cdc33af6>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.41456_slides.pdf?v=bf20402c21ae4ccd>) · [arXiv](<https://arxiv.org/abs/2612.41456>) · [Code](<https://github.com/H-EmbodVis/Uspace>) · [HF](<https://huggingface.co/papers/2612.41456>) · 101 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.41456_slides.en.pdf?v=59c097b1cdc33af6>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.41456_slides.pdf?v=bf20402c21ae4ccd>) · [arXiv](<https://arxiv.org/abs/2612.41456>) · [Code](<https://github.com/H-EmbodVis/Uspace>) · [HF](<https://huggingface.co/papers/2612.41456>) · 114 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
 \*\*Uspace builds a "native" streaming multimodal large model on Qwen3.5: video is fed in causally, frame by frame, and the model decodes each frame's dense depth, camera pose, and scale directly from the LLM's own hidden states; the same states are also used to answer spatial questions and to decide when to speak. It requires no external 3D module. The 4B model matches the streaming reconstruction model CUT3R on camera pose and does better on video depth; it scores 74.2 on VSI-Bench and 96.1% answer-timing accuracy on Stream3D-Bench, at about 33 ms per frame.\*\*
+
+</details>
+
+
+**DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.51192_slides.en.pdf?v=092a7e330da5106a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.51192_slides.pdf?v=27847c749d3e78ed>) · [arXiv](<https://arxiv.org/abs/2612.51192>) · [Code](<https://github.com/jyzhang1208/DreamOne>) · [HF](<https://huggingface.co/papers/2612.51192>) · 40 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+DreamOne lets a unified world-action model (unified WAM) "dream" on its own for tasks it has never seen: it first generates a large number of future videos, then uses its own video understanding ability to pick out the successful ones, and finally performs test-time fine-tuning \*\*using only these videos (no action labels, no real-robot interaction)\*\*. On LIBERO-OOD, Cosmos3-Nano's average success rate rises from 5.0% to 38.3% (two iterations); on unseen tasks with a real Franka, it rises from 29.1% to 69.1%. The paper therefore argues that "teaching the model to imagine the correct videos" by itself can bring better action generalization.
 
 </details>
 
@@ -90,13 +121,13 @@ WoRV-0 uses memory, reasoning, and action data recorded step by step by simulate
 </details>
 
 
-**DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.51192_slides.en.pdf?v=092a7e330da5106a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.51192_slides.pdf?v=27847c749d3e78ed>) · [arXiv](<https://arxiv.org/abs/2612.51192>) · [Code](<https://github.com/jyzhang1208/DreamOne>) · [HF](<https://huggingface.co/papers/2612.51192>) · 23 HF upvotes
+**It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.51119_slides.en.pdf?v=cc1b8d142423d44d>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.51119_slides.pdf?v=2fff8b98b124b125>) · [arXiv](<https://arxiv.org/abs/2612.51119>) · [Code](<https://github.com/wozengyi/RoboITT>) · [HF](<https://huggingface.co/papers/2612.51119>) · 22 HF upvotes
 
 <details>
 <summary>Summary</summary>
 
-DreamOne lets a unified world-action model (unified WAM) "dream" on its own for tasks it has never seen: it first generates a large number of future videos, then uses its own video understanding ability to pick out the successful ones, and finally performs test-time fine-tuning \*\*using only these videos (no action labels, no real-robot interaction)\*\*. On LIBERO-OOD, Cosmos3-Nano's average success rate rises from 5.0% to 38.3% (two iterations); on unseen tasks with a real Franka, it rises from 29.1% to 69.1%. The paper therefore argues that "teaching the model to imagine the correct videos" by itself can bring better action generalization.
+RoboITT replays each failure recording of a VLA policy and takes over at two moments: before the error occurs (proactive, teaching "prevention") and right as the error appears (reactive, teaching "recovery"). The takeover agent is a frozen policy or a state-aware program in simulation, and a frozen policy or a human on the real robot. During training, the replayed prefix and local defects are masked out so that only the valid correction segments are supervised, and the model is then iteratively fine-tuned together with the original demonstrations and historical corrections. After two rounds, π0.5 on the 50 tasks of RoboTwin 2.0 rises from 70.68%/43.74% (Clean/Random) to 83.28%/57.14%, and the average success rate on 5 real-robot tasks rises from 14% to 84%.
 
 </details>
 
@@ -113,7 +144,7 @@ DreamOne lets a unified world-action model (unified WAM) "dream" on its own for 
 
 
 **VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.48731_slides.en.pdf?v=61635f03333e864e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.48731_slides.pdf?v=c90d81671487d6e6>) · [arXiv](<https://arxiv.org/abs/2612.48731>) · Code · [HF](<https://huggingface.co/papers/2612.48731>) · 14 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.48731_slides.en.pdf?v=61635f03333e864e>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.48731_slides.pdf?v=c90d81671487d6e6>) · [arXiv](<https://arxiv.org/abs/2612.48731>) · Code · [HF](<https://huggingface.co/papers/2612.48731>) · 15 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -134,6 +165,17 @@ DreamOne lets a unified world-action model (unified WAM) "dream" on its own for 
 </details>
 
 
+**Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.47935_slides.en.pdf?v=61df2c2135618fbd>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2027-01/pdfs/2612.47935_slides.pdf?v=2f777cd83924fa77>) · [arXiv](<https://arxiv.org/abs/2612.47935>) · Code · [HF](<https://huggingface.co/papers/2612.47935>) · 13 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+Reflex-RUA has a frontier VLM handle only planning, while routine manipulation is delegated to the world-action model ReflexWAM; difficult cases are taken over by the VLM via 3D waypoints, and two local small models are used to reduce calls. On RoboDojo it achieves an 80.1% success rate across five dimensions, at a cost 31.9% lower than HexaShell, but it still lags behind in precision on four dimensions.
+
+</details>
+
+
 **Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback**  
 [Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.40783_slides.en.pdf?v=82d705d285eb3efc>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.40783_slides.pdf?v=a3ebe33185c6bcc6>) · [arXiv](<https://arxiv.org/abs/2612.40783>) · Code · [HF](<https://huggingface.co/papers/2612.40783>) · 12 HF upvotes
 
@@ -145,30 +187,8 @@ DreamOne lets a unified world-action model (unified WAM) "dream" on its own for 
 </details>
 
 
-**Improving Generalist Policies via Contrastive Flow at Test-Time**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.27445_slides.en.pdf?v=dde25edb79eba5b2>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.27445_slides.pdf?v=27327918dbd2b783>) · [arXiv](<https://arxiv.org/abs/2612.27445>) · [Code](<https://github.com/dwipddalal/ContrastFlow>) · [HF](<https://huggingface.co/papers/2612.27445>) · 11 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-\*\*The text-to-vision attention of generalist robot policies actually already "looks at the right places," but the actions do not follow through. At test time, ContrastFlow masks out these high-attention visual tokens so that the same frozen policy produces a "negative reference" velocity, and then, during flow-matching integration, amplifies the difference between the two velocity predictions "with/without this visual evidence." In this way, without any training and without external models, it makes the actions of 5 policies, including π0.5 and Cosmos3, better fit the current scene. On simulated OOD benchmarks, success rates improve by about 4–7 percentage points; on real-robot fine-alignment tasks, success rates more than double, with only a slight increase in inference latency.\*\*
-
-</details>
-
-
-**Gamma-Zero (γ\_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.44265_slides.en.pdf?v=84aacc2d1e5fb3fb>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.44265_slides.pdf?v=3115d21b6c208950>) · [arXiv](<https://arxiv.org/abs/2612.44265>) · [Code](<https://github.com/Gamma-Robot/Gamma-Zero>) · [HF](<https://huggingface.co/papers/2612.44265>) · 11 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-γ₀ first learns hand-object interaction from ten thousand hours of human first-person video, then, via unidirectional attention, generates humanoid whole-body actions conditioned solely on the interaction latent states and tracks them at high frequency. It ranks first in overall success rate on LocoManiLab, HumanoidArena, and the real robot, with the largest advantage on compositional tasks.
-
-</details>
-
-
 **GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.44628_slides.en.pdf?v=e037c5e0d398badb>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.44628_slides.pdf?v=4c203bd23ebf55b9>) · [arXiv](<https://arxiv.org/abs/2612.44628>) · Code · [HF](<https://huggingface.co/papers/2612.44628>) · 11 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.44628_slides.en.pdf?v=e037c5e0d398badb>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.44628_slides.pdf?v=4c203bd23ebf55b9>) · [arXiv](<https://arxiv.org/abs/2612.44628>) · Code · [HF](<https://huggingface.co/papers/2612.44628>) · 12 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -193,7 +213,7 @@ SDM turns Seoul's real lane-level maps, traffic signal data, and traffic flows i
 
 
 **WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.47164_slides.en.pdf?v=29f950025371b756>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.47164_slides.pdf?v=6abf9df39d569809>) · [arXiv](<https://arxiv.org/abs/2612.47164>) · [Code](<https://github.com/worv-ai/WoRV-0>) · [HF](<https://huggingface.co/papers/2612.47164>) · 109 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.47164_slides.en.pdf?v=29f950025371b756>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.47164_slides.pdf?v=6abf9df39d569809>) · [arXiv](<https://arxiv.org/abs/2612.47164>) · [Code](<https://github.com/worv-ai/WoRV-0>) · [HF](<https://huggingface.co/papers/2612.47164>) · 120 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -203,19 +223,8 @@ WoRV-0 uses memory, reasoning, and action data recorded step by step by simulate
 </details>
 
 
-**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 104 HF upvotes
-
-<details>
-<summary>Summary</summary>
-
-\*\*PyRUA-Coder 1.0 no longer has the model write thousands of tokens of chain-of-thought before each action; instead, it directly writes Python code as the action, with only line-by-line "residual context comments" (RCR) embedded in the code. As a result, an open-source 27B model trained only in simulation (Qwen3.8-27B, SFT distillation + binary-reward GRPO) outperforms PEAR, a reasoning-based EEF agent of the same size, on all 5 simulation benchmarks, using 18-45x fewer tokens at about 1 second per turn (single RTX 4090 GPU); it reaches 57.1% on the unseen RoboTwin 2.0 (3.8 times the strongest VLA/WAM), and can zero-shot control an unseen real dual-arm Franka in real time.\*\*
-
-</details>
-
-
 **One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.41456_slides.en.pdf?v=59c097b1cdc33af6>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.41456_slides.pdf?v=bf20402c21ae4ccd>) · [arXiv](<https://arxiv.org/abs/2612.41456>) · [Code](<https://github.com/H-EmbodVis/Uspace>) · [HF](<https://huggingface.co/papers/2612.41456>) · 101 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.41456_slides.en.pdf?v=59c097b1cdc33af6>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.41456_slides.pdf?v=bf20402c21ae4ccd>) · [arXiv](<https://arxiv.org/abs/2612.41456>) · [Code](<https://github.com/H-EmbodVis/Uspace>) · [HF](<https://huggingface.co/papers/2612.41456>) · 114 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -225,8 +234,19 @@ WoRV-0 uses memory, reasoning, and action data recorded step by step by simulate
 </details>
 
 
+**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**  
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.en.pdf?v=223e9a4593a5994a>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.17172_slides.pdf?v=a38745f46eecfdd9>) · [arXiv](<https://arxiv.org/abs/2612.17172>) · [Code](<https://github.com/DAGroup-PKU/PyRUA-Lean>) · [HF](<https://huggingface.co/papers/2612.17172>) · 111 HF upvotes
+
+<details>
+<summary>Summary</summary>
+
+\*\*PyRUA-Coder 1.0 no longer has the model write thousands of tokens of chain-of-thought before each action; instead, it directly writes Python code as the action, with only line-by-line "residual context comments" (RCR) embedded in the code. As a result, an open-source 27B model trained only in simulation (Qwen3.8-27B, SFT distillation + binary-reward GRPO) outperforms PEAR, a reasoning-based EEF agent of the same size, on all 5 simulation benchmarks, using 18-45x fewer tokens at about 1 second per turn (single RTX 4090 GPU); it reaches 57.1% on the unseen RoboTwin 2.0 (3.8 times the strongest VLA/WAM), and can zero-shot control an unseen real dual-arm Franka in real time.\*\*
+
+</details>
+
+
 **Parallelizing Flows for One-Pass Action Generation**  
-[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.en.pdf?v=7e5bc202a5cdf607>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.pdf?v=96f02bff9e5261fb>) · [arXiv](<https://arxiv.org/abs/2612.37079>) · [Code](<https://github.com/ky-ji/OneFlow>) · [HF](<https://huggingface.co/papers/2612.37079>) · 93 HF upvotes
+[Slides (EN)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.en.pdf?v=7e5bc202a5cdf607>) · [Slides (ZH)](<https://bjipppp.github.io/paper-pdfs-2026-12/pdfs/2612.37079_slides.pdf?v=96f02bff9e5261fb>) · [arXiv](<https://arxiv.org/abs/2612.37079>) · [Code](<https://github.com/ky-ji/OneFlow>) · [HF](<https://huggingface.co/papers/2612.37079>) · 106 HF upvotes
 
 <details>
 <summary>Summary</summary>
@@ -316,7 +336,7 @@ USDCraft v2 has a coding agent write "physics-typed" part programs: each part is
 ## Monthly Archive
 
 
-- [January 2027](papers/2027-01.md) — 2 papers
+- [January 2027](papers/2027-01.md) — 4 papers
 
 - [December 2026](papers/2026-12.md) — 228 papers
 
